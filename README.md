@@ -1,7 +1,10 @@
 # BALDR HEART translation and tool
 This is a fully AI-made translation of the eroge "Baldr Heart".  
 Non-H lines and images were translated using Claude Opus 5.6, H-lines needed Deepseek V4.1 Flash Abliterated for obvious reasons.  
+  
 Head to releases to download the patch file itself, then just place it in the Baldr Heart installation directory and launch the game.  
+
+Contributions are welcome!  
   
 ## How to translate
 
