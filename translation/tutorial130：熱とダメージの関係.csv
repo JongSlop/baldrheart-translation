@@ -1,0 +1,10 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+2,line,,たくさんの攻撃を出すとヒートゲージに熱が蓄積していきます。,"When you attack a lot, heat builds up in the Heat Gauge.",
+3,line,,熱が多く蓄積している時ほど、攻撃を受けた時のダメージが大きくなります。,"The more heat you have built up, the more damage you take when you're hit.",
+4,line,,熱が溜まっていない時の場合…,With no heat built up...,
+5,continued,,ダメージはこのくらいですが…。,the damage is about this much...,
+6,line,,熱が蓄積している場合…,But with a lot of heat built up...,
+7,continued,,ダメージが跳ね上がります。（矩形表示しているのが前のダメージ範囲です）,the damage shoots up. (The box shows the damage from before.),
+8,line,,敵の熱の溜まり具合を見て、多く溜まっている時を狙いましょう。,"Watch how much heat the enemy has, and strike when there's plenty of it.",
+9,line,,…もちろん、同じ事が自分にも言えます。,"...Of course, the same goes for you.",
+10,line,,豪快なコンボを決めて喜んでいたのも束の間、大量の熱が溜まっている時に攻撃をもらい大ダメージ…なんて事のないようにしましょう。,"Don't celebrate your flashy combo too soon, or you may be hit while you're full of heat and take massive damage.",

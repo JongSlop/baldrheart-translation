@@ -1,0 +1,8 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+2,line,,ヒートゲージに蓄積される熱は一定時間経過すると減少しますが…,"The heat in your Heat Gauge goes down after a while, but...",
+3,line,,その減少量は、機体の行動によって変化します。,how fast it goes down depends on what your unit is doing.,
+4,line,,動き回っている時は減りが遅く、ブーストダッシュをしている時はかなり遅くなります。,"It goes down slowly while you're moving around, and very slowly during a Boost Dash.",
+5,line,,逆に、じっとしていると素早く熱が減少します。,"If you stand still, on the other hand, it goes down quickly.",
+6,continued,,安全な場所まで逃げたらじっとしているのが得策でしょう。,It's a good idea to run somewhere safe and then stay put.,
+7,line,,攻撃を食らっている間は熱は下がりません。,Heat doesn't go down while you're being hit.,
+8,line,,熱が多い程ダメージが大きくなるので、これは危険です。,"This is dangerous, because more heat means more damage.",

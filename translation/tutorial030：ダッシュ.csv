@@ -1,0 +1,6 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+2,line,,ダッシュは最も基本となる移動方法です。,Dashing is the most basic way to move.,
+3,line,,方向キーを押すと機体がダッシュします。,Press a directional key and your unit will dash.,
+4,line,,方向キーを押し続けている間はダッシュし続けます。,It keeps dashing for as long as you hold the key.,
+5,continued,,方向キーの斜めを押す事で斜め移動もできます。,You can also move diagonally by pressing a diagonal direction.,
+6,line,,ちなみにデモプレイではメカが歩いたりしますが、プレイヤー操作で歩かせる事はできません。,"You may see units walk during demos, but you can't make your own unit walk.",

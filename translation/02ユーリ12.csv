@@ -1,0 +1,387 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+3,line,,親父が府嶽に向けて発した通達により、府嶽は一時的にだが撤退した。,"Because of the notice that my old man issued to Fugaku, Fugaku withdrew, if only for the time being.",
+4,line,,中立地帯で待機しているようだが、今すぐ侵攻してくる気配はない。,"They seem to be standing by in the neutral zone, but there's no sign that they'll invade right away.",
+5,line,,島を取り囲んでいた{現実|リアル}の軍艦群もその姿がかなり小さくなるくらい、島から距離を取っている。,"The warships in reality, too, which had surrounded the island, have moved so far away from it that they look quite small now.",
+6,line,,島の暴動も凪のおかげで収まって、小康状態になっていた。,"Thanks to Nagi, the riots on the island had settled down, too, and there was a lull.",
+8,line,茉緒,「これで一段落みたいね。危ないところだったけど、中佐のおかげで助かったわ」,"""It looks like this is over for now. That was a close call, but thanks to the Lieutenant Colonel, we were saved.""",
+9,line,,{仮想|ネット}と{現実|リアル}の両方で身柄を拘束された暮沼雄大は、海神の保安部に引き渡された。,"Kurenuma Yuudai, who had been taken into custody both on the net and in reality, was handed over to Watatsumi's security division.",
+10,line,,ひとまずの危機が去ったことを確認した俺たちは、久しぶりに学園に戻っていた。,"After making sure that the crisis had passed for the moment, we were back at the academy for the first time in a while.",
+11,line,茉緒,「府嶽の侵攻はこちらの混乱に乗じただけで、正当な理由はなかったわ。この事実を逆手に取れば、交渉を有利に運べるはずよ」,"""Fugaku only took advantage of the confusion here, they had no just reason to invade. If we turn that fact against them, we should have the upper hand in negotiations.""",
+13,line,蒼,「だといいんだけどな……」,"""I hope so, but...""",
+15,line,凪,「お話の意味が理解できません。今なんとおっしゃったのですか？」,"""I do not understand the meaning of what you are saying. What did you say just now?""",
+16,line,,通話を続けていた凪が声をあげる。,"Nagi, who had been on a call the whole time, raises her voice.",
+17,line,,通話の相手は親父だ。,The person on the other end is my old man.,
+18,line,蒼,「どうしたんだ？親父はなんて言っている？」,"""What's wrong? What is my old man saying?""",
+19,line,凪,「共有してよろしいですね？皆には聞く権利があると思います」,"""I may share this, may I not? I think that everyone has the right to hear it.""",
+20,line,,親父の了解を取った後、凪が俺たちにも通話を繋ぐ。,"After getting my old man's consent, Nagi connects us to the call, too.",
+22,line,ヴィルヘルム,《では、もう一度言いましょう》,《Then I will say it once again.》,
+23,line,ヴィルヘルム,《府嶽はあのタイミングで領域を侵犯してきました。それは工作の失敗を認識した上で、自己正当化を放棄し、強引な手段で海神を制圧しようとしたことを意味しています》,"《Fugaku violated our territory at that moment. It means that they knew their scheme had failed, gave up on justifying themselves, and tried to take control of Watatsumi by force.》",
+24,line,ヴィルヘルム,《今は退いていますが、目的を達成するために、必ず、再び侵攻してくるでしょう》,"《They have withdrawn for now, but to achieve their goal, they will surely invade again.》",
+25,line,ヴィルヘルム,《もはや猶予はありません。海神の{中核|コア}は破壊させていただきます》,《There is no time left. I will have to destroy Watatsumi's core.》,
+26,line,茉緒,「ちょ、,"""W-",
+27,continued,茉緒,ちょっと待ってください！いきなり何を言い出すんですか！？」,"Wait a minute, please! What are you saying, all of a sudden!?""",
+28,line,茉緒,「{中核|コア}が破壊されたら、海神はもうやっていけません！そのことを知らないわけじゃありませんよね！？」,"""If the core is destroyed, Watatsumi won't be able to go on! You must know that, don't you!?""",
+29,line,ヴィルヘルム,《…………》,《......》,
+30,line,凪,「ベオウルフは海神に雇われた身のはずです。私の指示には従っていただきます」,"""Beowulf should be in the employ of Watatsumi. I will have you follow my instructions.""",
+31,line,ヴィルヘルム,《申し訳ありませんが、姫様の命令には従えません》,"《I am terribly sorry, but I cannot obey your order, my lady.》",
+32,line,茉緒,「そ、そんな……いったい何を考えているんですか！？」,"""N-No... What on earth are you thinking!?""",
+33,line,ヴィルヘルム,《たとえ海神が衰退することになろうとも、それより優先すべきことがあるのだ》,"《Even if Watatsumi should decline, there is something that takes priority over that.》",
+34,line,蒼,「その話は俺にどこまで関係しているんだ？」,"""How much does this have to do with me?""",
+35,line,ヴィルヘルム,《蒼か……》,"《Sou, is it...?》",
+36,line,蒼,「もし府嶽が侵攻してきた原因の一つに俺が絡んでいるなら、黙っているわけにはいかない」,"""If I'm one of the reasons that Fugaku invaded, I can't keep quiet.""",
+37,line,蒼,「答えてくれ、親父。俺にはこの事態を食い止める義務があるんじゃないのか？」,"""Answer me, old man. Don't I have a duty to stop this?""",
+38,line,ヴィルヘルム,《……話はここまでだ。俺は{中核|コア}の破壊を止めるつもりはない》,《...This is as far as we talk. I have no intention of calling off the destruction of the core.》,
+39,line,,それだけ言うと、親父は一方的に通話を切った。,"With only those words, my old man ended the call one-sidedly.",
+40,line,茉緒,「う、ウソ……中佐がこんな事をするなんて……」,"""N-No way... I can't believe that the Lieutenant Colonel would do something like this...""",
+42,line,博巳,「これじゃもう、海神が滅びるのを防ぎようがないよ！」,"""Now there's no way to keep Watatsumi from falling!""",
+44,line,月詠,「ですが、海神よりも優先すべきこととは何なのでしょうか……？」,"""But what could it be that takes priority over Watatsumi...?""",
+46,line,奈々夏,「知らないよ！そんなものあるもんか！」,"""I dunno! There's no way that there's anything like that!""",
+47,line,蒼,「ユーリ、親父が何を考えているのか……心当たりはないか？」,"""Yuri, do you have any idea... what my old man is thinking?""",
+49,line,ユーリ,「ごめん……前にも言ったけど、あたしはベオウルフに所属してるわけじゃないから……」,"""Sorry... I told you before, but it's not like I belong to Beowulf...""",
+50,line,蒼,「そうか……」,"""I see...""",
+51,line,凪,「府嶽が{中核|コア}を必要としていることはわかるけど、だからと言って、それだけが理由で破壊するのは不自然ね……何か、他に理由があるんじゃないかしら……？」,"""I understand that Fugaku needs the core, but it is unnatural to destroy it for that reason alone... Is there not perhaps some other reason...?""",
+53,line,カンナ,「ひょっとして……」,"""Could it be...""",
+54,line,,カンナがふと思い出したように口を開く。,Kanna opens her mouth as if she had suddenly remembered something.,
+55,line,カンナ,「{中核|コア}で謎のプログラムが実行されていて、その演算能力がどこかで流れ出している。それが関係しているかも」,"""A mysterious program is running in the core, and its processing power is flowing out somewhere. That may have something to do with it.""",
+56,line,,茉緒がプログラムの停止を提案するが、それができたら苦労しないと、ばっさりと切り捨てられる。,"Mao suggests stopping the program, but Kanna flatly dismisses it, saying that if we could, we wouldn't have this trouble.",
+57,line,,正体不明のプログラムか……。,"An unidentified program, huh...?",
+58,line,蒼,「……わかった。凪、ここは俺に任せてくれないか？」,"""...All right. Nagi, will you leave this to me?""",
+59,line,凪,「……どうするつもり？」,"""...What do you mean to do?""",
+60,line,蒼,「俺一人で交渉に行かせてくれ。最悪の場合、力づくでも親父を止める」,"""Let me go and negotiate alone. If the worst comes to the worst, I'll stop my old man, even by force.""",
+61,line,,凪が少し迷う様子を見せるも、すぐに頷いてくれる。,"Nagi looks a little hesitant, but she soon nods for me.",
+62,line,ユーリ,「兄貴……中佐は強いよ……できればあたしもついていきたいけど、……ダメなんだよね？」,"""Aniki... The Lieutenant Colonel's strong... I'd wanna come along if I could, but... I can't, right?""",
+63,line,蒼,「悪いな。今回は俺のわがままを聞いてくれ」,"""Sorry. Let me have my way this time.""",
+65,line,ヴィルヘルム,「……来たのか」,"""...So you've come.""",
+66,line,,ベオウルフの妨害があるかと思ったが、意外にもすんなりと、俺は海神の{中枢|コア}――すなわち海神全体を制御する{人工無脳|バルドル・レプリカ}に到達し、親父と対峙した。,"I'd expected Beowulf to get in my way, but I easily reached Watatsumi's core, the Baldr replica that controls all of Watatsumi, and confronted my old man.",
+67,line,蒼,「親子水入らずで話したかったからな。みんなには遠慮してもらった」,"""I wanted to talk alone, just father and son. I had the others stay behind.""",
+68,line,,親父の説得に失敗しコアの破壊が強行された場合、皆を巻き込むことになってしまう。,"If I fail to persuade my old man and he forces the destruction of the core, I'd be dragging everyone else into it.",
+69,line,,だから俺一人で来たのだが、ベオウルフの妨害がなかったのもそういうことなのかもしれない。,"That's why I came alone, but maybe that's also the reason why Beowulf didn't get in my way.",
+70,line,,親父は一人で事件を収束させようとしている。,My old man is trying to bring this incident to an end all alone.,
+71,line,ヴィルヘルム,「何をしに来た。言った通り、{中核|コア}の破壊を止めるつもりはないぞ」,"""What have you come for? As I said, I have no intention of calling off the destruction of the core.""",
+72,line,蒼,「演算処理がどこかに流れているらしいな。親父が頑なな理由は、それが原因なんじゃないか？」,"""It seems that the processing power is flowing out somewhere. Isn't that the reason why you're so stubborn, old man?""",
+73,line,ヴィルヘルム,「……なぜそれを？」,"""...How do you know that?""",
+74,line,蒼,「こちらには{特級プログラマ|ウィザード}がついてるんでな。親父、プログラムの正体は掴めているのか？」,"""We have a wizard on our side. Old man, do you know what that program is?""",
+75,line,ヴィルヘルム,「……詳しいことは言えんが、それを早急に停止せねばならないのは確かだ」,"""...I can't tell you the details, but it is certain that it must be stopped as soon as possible.""",
+76,line,ヴィルヘルム,「プログラムそのものの停止が最良だが、もはやその段階にない。止めるには{中核|コア}を破壊するしかないのだ」,"""Stopping the program itself would be best, but we are past that stage. To stop it, there is no way but to destroy the core.""",
+77,line,ヴィルヘルム,「お前が言いたいことは分かっている。だが、どうしようもないのだ」,"""I know what you want to say. But there is nothing that can be done.""",
+78,line,カンナ,《――そうでもない》,《--That's not quite true.》,
+79,line,蒼,「……カンナか？俺一人で交渉すると言ったつもりだがな」,"""...Kanna? I thought I said that I'd negotiate alone.""",
+80,line,カンナ,《道案内させたくせに》,《When you had me show you the way.》,
+81,line,ヴィルヘルム,「君が{特級プログラマ|ウィザード}か？」,"""Are you the wizard?""",
+82,line,カンナ,《そう……中佐に分かりやすいように説明すると、ユーリの同郷。代案を思いついたから割り込んだ》,"《Right... To put it in a way that's easy for the Lieutenant Colonel to understand, I come from the same place as Yuri. I cut in because I thought of an alternative.》",
+83,line,カンナ,《プログラムを停止できる確率は低い。できたとしても相当な時間がかかる。府嶽の侵攻を考慮すれば、破壊はやむを得ない》,"《The probability that we can stop the program is low. Even if we could, it would take a lot of time. Considering Fugaku's invasion, destruction can't be helped.》",
+84,line,カンナ,《けど、それなら、接続そのものを切り離してしまえばいい》,"《But in that case, we can just cut off the connection itself.》",
+85,line,ヴィルヘルム,「止める方法があるというのか？」,"""Are you saying that there is a way to stop it?""",
+86,line,,カンナは小さく頷く。,Kanna gives a small nod.,
+87,line,カンナ,《バルドルの演算処理はすべて、屑鉄広場の{戦艦|ドレッドノート}内に送られている。あそこに何かの装置があるのは確か》,《All of Baldr's processing is being sent into the battleship in Scrap Iron Plaza. It's certain that there's some kind of device there.》,
+88,line,カンナ,《本来はあちら側にあるものを破壊すべき……でも、それはバルドルと処理を共有している》,"《By rights, we should destroy what's on that side... But it shares its processing with Baldr.》",
+89,line,カンナ,《{戦艦内の何か|それ}を破壊すれば{中枢|コア}を巻き込んでフリーズ。どのみち都市の機能は停止する》,"《If we destroy whatever is in the battleship, the core gets dragged into it and freezes. Either way, the city's functions would stop.》",
+90,line,カンナ,《なので、計画変更。一度{戦艦|ドレッドノート}を切り離してから破壊すれば、{中核|コア}の損害は最小限に抑えられる》,"《So, a change of plans. If we cut the battleship loose first and then destroy it, we can keep the damage to the core to a minimum.》",
+91,line,ヴィルヘルム,「……無謀だな」,"""...That's reckless.""",
+92,line,ヴィルヘルム,「{戦艦|ドレッドノート}の内部では、既に亡霊が発生している。それらを退けた上で破壊できると思っているのか？」,"""Ghosts have already appeared inside the battleship. Do you think that you can repel them and destroy it?""",
+93,line,ヴィルヘルム,「切り離しには危険も伴うし、失敗はできない。それよりは{中核|コア}を破壊した方が確実だ」,"""Cutting it loose is dangerous, too, and you cannot afford to fail. It is more certain to destroy the core.""",
+94,line,カンナ,《中佐の言う通り……でも、私は可能性を提示しただけ》,《The Lieutenant Colonel is right... But I only presented a possibility.》,
+95,line,カンナ,《蒼たちは海神を守ろうとしている。だったら、その手助けをする》,《Sou and the others are trying to protect Watatsumi. Then I'll help them do it.》,
+96,line,蒼,「親父は全部知ってるんだろ？俺が何者で、何のために造られたのか。府嶽が何をしようとしてるのかも……」,"""You know everything, right, old man? Who I am and what I was made for. And what Fugaku is trying to do, too...""",
+97,line,蒼,「親父に拾われてからも、俺にとって故郷は記憶の中のあの場所だけだった。学園にいた頃のことなんて、ほとんど覚えちゃいない」,"""Even after you picked me up, that place in my memory was the only hometown I had. I hardly remember anything from when I was at the academy.""",
+98,line,蒼,「だけど、ここに戻ってきてから変わったよ。いろいろとあったし、今も問題を抱えたままだけど、海神を第二の故郷だと思えるようになった」,"""But that changed after I came back here. A lot has happened, and I still have my problems, but I've come to think of Watatsumi as my second hometown.""",
+99,line,ヴィルヘルム,「そうか……」,"""I see...""",
+100,line,蒼,「何を隠しているのか知らないが、親父の考えはきっと正しいんだろう。それでも可能性があるなら俺は賭けたい」,"""I don't know what you're hiding, but I'm sure that you're right, old man. Even so, if there's a possibility, I want to bet on it.""",
+101,line,蒼,「海神を終わらせたくはないんだ」,"""I don't want Watatsumi to end.""",
+102,line,ヴィルヘルム,「志は立派だ。だが、力が伴わなければ可能性も活かせはしない」,"""Your aspirations are admirable. But without the strength to match, you can't make use of a possibility.""",
+103,line,ヴィルヘルム,「お前は全ての敵を退け、目的を果たす事ができるのか？もしもできるというのなら……」,"""Can you repel all of the enemies and achieve your goal? If you say that you can...""",
+104,line,ヴィルヘルム,「今この場で、お前の力を見せてみろ」,"""Then show me your strength, here and now.""",
+105,line,蒼,「ああ、いいとも……」,"""Yeah, all right...""",
+106,line,蒼,「久しぶりの親子ゲンカだ！全力で暴れさせてもらうぞ！」,"""It's been a while since our last father-and-son fight! I'll go all out!""",
+110,line,,親父の機体が膝をつき、動きを止める。,My old man's unit falls to its knees and stops moving.,
+111,line,ヴィルヘルム,「……撃たないのか？」,"""...Aren't you going to shoot?""",
+112,line,蒼,「どうして？もう勝負は付いたはずだろ」,"""Why? The match is already decided, isn't it?""",
+113,line,ヴィルヘルム,「俺がお前を殺そうとしたことは知っているんだろう？お前が恨んでいてもおかしくない」,"""You know that I tried to kill you, don't you? It wouldn't be strange if you hated me.""",
+114,line,蒼,「……勘弁してくれよ」,"""...Give me a break.""",
+115,line,蒼,「そりゃいろいろと思うことはある。シュミクラムでなけりゃ胸ぐらを掴んでるかもしれないけど、親父を殺そうなんて思っちゃいない」,"""Of course I have my own thoughts about it. If we weren't in simulacrums, I might grab you by the collar, but I don't want to kill you, old man.""",
+116,line,蒼,「親父は俺にとって一つの目標だったんだ。初めて勝てて気分がいいんだから、水を差さないでくれよ」,"""You were a goal for me, old man. I'm in a good mood because I beat you for the first time, so don't throw cold water on it.""",
+117,line,ヴィルヘルム,「強くなったな……{1}いや、俺が弱気になっていただけか……」,"""You've become strong...{1} No, was it only that I'd become weak-hearted...?""",
+118,line,蒼,「親父は強いよ。自分の故郷を犠牲にしてまで、何かを守ろうとしたんだからな」,"""You're strong, old man. You were trying to protect something, even if you had to sacrifice your own hometown.""",
+119,line,蒼,「だけど、今回は俺の勝ちだ。俺たちのプランに乗ってくれ」,"""But this time, I win. Go along with our plan.""",
+120,line,,ログアウトした俺は、現在の状況とカンナのプランを皆に伝えた。,"After logging out, I told everyone about the present situation and Kanna's plan.",
+121,line,凪,「中佐が、味方でいてくれたのは安心したわ……でも、あまり時間はないのね？」,"""I am relieved that the Lieutenant Colonel is on our side... But we do not have much time, do we?""",
+122,line,蒼,「そうらしい。カンナが、バルドルの演算処理が流れ込んでいる{戦艦|ドレッドノート}とその周辺で、異常な反応を検知している」,"""It seems so. Kanna is detecting abnormal readings in the battleship, where Baldr's processing is flowing, and in the area around it.""",
+123,line,ヴィルヘルム,《これを何とかしなければ、どのみち海神に未来はありません》,"《If we don't do something about this, Watatsumi has no future either way.》",
+124,line,茉緒,「なら、すぐに動かないとね」,"""Then we have to act right away.""",
+125,line,,全員が作戦のために準備をはじめる。,Everyone begins to prepare for the operation.,
+126,line,ユーリ,「兄貴、大丈夫なの？」,"""Aniki, are you all right?""",
+127,line,蒼,「多少体が痛むだけだ。そう心配しなくてもいい」,"""My body just hurts a little. You don't have to worry that much.""",
+128,line,ユーリ,「兄貴は爆弾も抱えてるんだよ。強がりは止めて素直に申告しなよ」,"""You're carrying a bomb inside you, too, aniki. Stop acting tough and report it honestly.""",
+129,line,蒼,「分かってる。何かあれば、お前には頼らせてもらうさ」,"""I know. If anything happens, I'll be relying on you.""",
+130,line,ヴィルヘルム,《……兵長には苦労をさせたな。本当は気が進まなかっただろうに》,"《...I've put you through a lot, lance corporal. You must not have been keen on it at all.》",
+131,line,ユーリ,「あ、そういうのはいいよ。他の奴には任せたくなかったし、{1}{2}結局、約束は破っちゃったしね」,"""Oh, never mind that. I didn't wanna leave it to anybody else,{1}{2} and I ended up breaking my promise anyway.""",
+132,line,ユーリ,「でも、中佐は秘密主義すぎるよ。今だって、もっと説明してくれればあたしたちにもできることがあったのに」,"""But you're too secretive, Lieutenant Colonel. If you'd explained more, there would've been things that we could do, too.""",
+133,line,ヴィルヘルム,《明かせないわけがあるのだ……だが、俺が伝えられる範囲で事実を話そう》,"《There is a reason why I can't reveal it... But I'll tell you the facts, as far as I can share them.》",
+134,line,蒼,「{戦艦|ドレッドノート}の中には何があるんだ？バルドルの処理が必要になるなんて、よほど大がかりな事なんだろうが……」,"""What's inside the battleship? If it needs Baldr's processing, it must be something on a really large scale...""",
+135,line,ヴィルヘルム,《……『アカシック計画』だ》,《...It is the 'Akashic' project.》,
+136,line,ヴィルヘルム,《お前たちには話した方がいいだろう。三十年前に何が行われていたかを……》,《I'd probably better tell you. About what was being done thirty years ago...》,
+137,line,ヴィルヘルム,《三十年前、海神のバイオ部門と府嶽は、秘密裏にアカシック計画というプロジェクトを進めていた》,"《Thirty years ago, Watatsumi's bio division and Fugaku were secretly carrying out a project called the 'Akashic' project.》",
+138,line,蒼,「ひょっとして、それが天本博士の研究なのか？」,"""Could it be that this was Dr. Amamoto's research?""",
+139,line,,通話の向こうで親父が頷く。,"On the other end of the call, my old man nods.",
+140,line,ヴィルヘルム,《計画には二つの段階があった。一つ目は消滅した電子体を再構成させる技術……》,《The project had two stages. The first was the technology to reconstruct an avatar that had vanished...》,
+141,line,ヴィルヘルム,《そして二つ目は、『殻』と呼ばれる{複製体|クローン}を使って、その電子体を肉体に蘇らせる技術だ》,"《And the second was the technology to revive that avatar in a body, using a clone that was called the 'shell'.》",
+142,line,ヴィルヘルム,《誰を蘇らせようとしていたのかは分からない。ただ、その当時の研究は失敗に終わったはずだったのだ……》,"《I don't know who it was that they were trying to revive. However, the research at that time should have ended in failure...》",
+143,line,,それ以上は聞かなくても分かった。,I understood without hearing any more than that.,
+144,line,,その失敗した研究が丘埜村の施設に場所を変えて続けられ、そこでの実験の末に生まれた、誰かを蘇らせるための『殻』が俺なんだろう……。,"The failed research was moved to the facility in Okanomura and went on there, and the 'shell' to revive someone, which was born from those experiments, must be me...",
+145,line,ヴィルヘルム,《調査によると、計画には府嶽のトップよりもさらに上位の存在が絡んでいた》,"《According to our investigation, someone even higher up than Fugaku's leaders was involved in the project.》",
+146,line,ヴィルヘルム,《本来は証拠を集めた上で研究の違法性を追及するだけでよかった。だが、事はそう簡単ではなかったのだ》,"《By rights, it should have been enough to gather evidence and then go after the illegality of the research. But things were not that simple.》",
+147,line,蒼,「亡霊か……」,"""The ghosts, huh...?""",
+148,line,,府嶽で聞いた言葉を呟くと、親父は頷いた。,"When I murmured the word that I had heard in Fugaku, my old man nodded.",
+149,line,ヴィルヘルム,《海神で起こっている異常な現象は、すべてアカシック計画が原因だ。亡霊の出現は顕著な例と言っていい》,《The abnormal phenomena that are happening in Watatsumi are all due to the 'Akashic' project. The appearance of the ghosts is the most striking example.》,
+150,line,蒼,「つまり、{戦艦|ドレッドノート}の中にあるのはその計画にまつわる装置で、それが今バルドルの演算処理を使って起動しているんだな？」,"""In other words, what's in the battleship is a device that belongs to that project, and now it's running on Baldr's processing, right?""",
+151,line,ヴィルヘルム,《そうだ。このまま放置すれば、今までの比ではない大惨事が起こるだろう》,"《That's right. If we leave it like this, there will be a catastrophe beyond anything that has happened so far.》",
+152,line,蒼,「なるほどな……そういうことだったのか……」,"""I see... So that's how it was...""",
+153,line,,府嶽幹部らの言っていた話と繋がった。天本博士の遺した装置は{戦艦|ドレッドノート}内にあったのだ。,It connected with what Fugaku's executives had said. The device that Dr. Amamoto left behind was inside the battleship.,
+154,line,蒼,「しかし……俺がその計画のために造られた存在だとしたら、俺が死ねば事件は解決するんじゃないのか？」,"""But... if I was made for that project, wouldn't the incident be solved if I died?""",
+155,line,ユーリ,「兄貴！　何を言い出すんだよ！」,"""Aniki! What are you saying!?""",
+156,line,蒼,「府嶽は俺を必要としていた……だがそれが、再開した計画を止めるためではなく、計画の実行そのものに必要なのだとしたら……」,"""Fugaku needed me... But what if that isn't to stop the resumed project, but because I'm needed to carry out the project itself...?""",
+157,line,,府嶽は装置を停止したいとは言っていたが、破壊するつもりはなかったようだった。,"Fugaku said that they wanted to stop the device, but it seemed that they didn't mean to destroy it.",
+158,line,,おそらくその理由は海神を滅ぼさないためなどではない。,And the reason for that probably isn't to keep Watatsumi from falling or anything like that.,
+159,line,蒼,「やつらが俺を伴い海神に乗り込もうとしていたのも、本当はそのためだったとは考えられないか？」,"""Couldn't it be that this is really why they wanted to go into Watatsumi with me along, too?""",
+160,line,ヴィルヘルム,《……{1}可能性はなくはない》,《...{1}The possibility isn't zero.》,
+161,line,蒼,「なら、俺さえいなくなってしまえば、最大の目的が果たせなくなるはずだ」,"""Then if only I were gone, they shouldn't be able to achieve their main goal.""",
+162,line,ヴィルヘルム,《だがそれは最後の手段だ。俺とてアカシック計画の全容までを把握しているわけではない》,《But that is the last resort. Even I don't have a grasp of the whole picture of the 'Akashic' project.》,
+163,line,蒼,「結局、俺の正体は分からないわけか……」,"""So in the end, we don't know what I really am...""",
+164,line,ヴィルヘルム,《蒼……それは違うぞ》,《Sou... That's not true.》,
+165,line,ヴィルヘルム,《お前はお前だ。他の誰かではない。……そう考えたからこそ、俺はあの時、お前を育てる決意をしたのだ》,《You are you. You're not anyone else. ...It is because I thought so that I made up my mind to raise you back then.》,
+166,line,蒼,「親父……」,"""Old man...""",
+167,line,ヴィルヘルム,《お前は自らの意思で、これまでの人生を歩んできた。その道程は何者であろうと否定できない》,"《You have walked through your life until now by your own will. No one, whoever they are, can deny the path that you've taken.》",
+168,line,ヴィルヘルム,《お前はお前で在り続けろ。そうしている限り、俺はお前の父親だ》,"《Go on being yourself. As long as you do that, I am your father.》",
+169,line,蒼,「……分かった」,"""...All right.""",
+170,line,,俺は本来、親父が見つけた時に死ぬ運命だったんだろう。,"By rights, I must have been fated to die when my old man found me.",
+171,line,,だけど、今もこうして瀧沢蒼としての人生を歩んでいる。,"But even now, I'm walking through life like this as Takizawa Sou.",
+172,line,,何かあった時には命を断たなければいけないが、俺が自分を保っている限り、こうして見守ってくれるんだろう。,"If something happens, he has to take my life, but as long as I stay myself, he'll probably watch over me like this.",
+173,line,,それ以上に求めるものはない。,I won't ask for anything more than that.,
+174,line,ヴィルヘルム,《今はできることに全力であたる事を考えろ。だが、いずれにせよ、どんな作戦を立てようが成功率は高くない。参加する者は肝に銘じておけ》,"《For now, think about doing what you can with all your strength. But whatever plan you make, the chance of success isn't high. Everyone who takes part, keep that in mind.》",
+175,line,,かくして作戦が決定された。,And so the operation was decided.,
+176,line,,生還の望みの薄い危険な作戦なため、限られたメンバーだけが参加する事になった。,"Because it's a dangerous operation with little hope of returning alive, only a limited number of members were to take part.",
+177,line,,あとは明朝、作戦の決行を待つだけだ。,All that's left is to wait for the operation to start tomorrow at dawn.,
+178,line,,選抜メンバーは最後の休息を迎えていた。,The chosen members were having their last rest.,
+179,line,,そして、俺たちも……。,And so were we...,
+182,line,蒼,「ぐっ、うぅ……」,"""Ngh, uuh...""",
+184,line,ユーリ,「兄貴、しっかりしなよ。今すぐ血を分けてあげるからさ」,"""Aniki, hang in there. I'll give you some of my blood right away.""",
+185,line,,俺の体には再び自壊キーの影響が出てきた。,The effects of the self-destruction key had shown up in my body again.,
+186,line,,周りに気づかれる前に退席できたものの、立っていられなくなるとは予想外だった。,"I was able to leave before the others noticed, but I hadn't expected that I wouldn't even be able to stand anymore.",
+187,line,,ユーリの肩を借りてここまで戻って来たが、気を失わないようにするだけで精一杯だ。,"I came back here leaning on Yuri's shoulder, but it's all I can do not to lose consciousness.",
+188,line,蒼,「無理、しなくていいんだぞ……」,"""You don't have to... overdo it...""",
+189,line,ユーリ,「死にそうな顔で何を言ってるのさ。そういう冗談は元気な時に言いなよ」,"""What are you saying, looking like you're about to die? Make jokes like that when you're well.""",
+190,line,蒼,「だけど、ユーリだって輸血しすぎてるんじゃ……」,"""But haven't you been giving too much blood yourself, Yuri...?""",
+191,line,,ユーリは輸血の準備をしているが、まるで貧血に陥ったように視界がぼやけている。,"Yuri is preparing the transfusion, but my vision is blurry, as if I had fallen into anemia.",
+192,line,ユーリ,「あたしの体は丈夫にできてるんだよ。今は自分の身だけ考えていな」,"""My body's built tough. Think only about yourself for now.""",
+194,line,,俺の体にユーリの血が入り、ようやく体が楽になってくる。,"Yuri's blood enters my body, and at last I begin to feel better.",
+195,line,,今までより状態が悪かったのか、元に戻るまでに時間がかかってしまった。,Maybe my condition was worse than before. It took me some time to get back to normal.,
+196,line,,進行は明らかに早まっている。,It's clearly progressing faster.,
+197,line,,輸血のおかげで死は免れているものの、臓器に何の損傷もないとは言い切れない。,"Thanks to the transfusions, I've escaped death, but I can't say for sure that my organs haven't been damaged at all.",
+198,line,,どうやら俺の寿命はそう長くないようだ。,It seems that I don't have that long to live.,
+199,line,蒼,「すまないな……本当は無理してるんだろ？毎回これだけ抜いたら、倒れない方がおかしい」,"""I'm sorry... You're really overdoing it, aren't you? If you have this much drawn every time, it'd be strange if you didn't collapse.""",
+200,line,ユーリ,「だから何なのさ。これ以上無理したくないから、兄貴を見殺しにしますって言わせたいわけ？」,"""So what? Do you wanna make me say that I don't wanna overdo it any more than this, so I'll let you die, aniki?""",
+201,line,ユーリ,「兄貴は誰にでも優しいかもしれないけど、あたしは兄貴限定なんだ。最後の一滴まで捧げるよ」,"""You may be kind to everybody, aniki, but I'm like that only to you. I'll give you every last drop.""",
+202,line,蒼,「気持ちはありがたいが――」,"""I'm grateful that you feel that way, but--""",
+203,line,ユーリ,「あたしはさ、感謝してるんだよ」,"""You see, I'm thankful.""",
+204,line,,ユーリは俺の言葉を遮るように話す。,Yuri talks as if to cut me off.,
+205,line,ユーリ,「あの施設から脱走するって決めた時、内心は不安だった。外の世界は情報で知ってるだけだから、実際にやっていけるか分からなかったしね」,"""When I decided to escape from that facility, I was worried inside. I only knew the outside world from information, so I didn't know if I could really make it.""",
+206,line,ユーリ,「外で生き抜くには何でもするしかないと思ってた。あたしは{愛玩用被造子|セクサドール}だし、毎日“そうする”しかないのかって考えてたよ」,"""I thought that I'd have to do anything to survive outside. I'm a sexdoll, so I was wondering if I'd have no choice but to 'do that' every day.""",
+207,line,ユーリ,「でも、こうしてそれなりの人生を送れた。自分を殺そうとした相手を受け入れるお人好しの隣でね」,"""But I got to live a decent enough life like this. By the side of a softhearted guy who takes back somebody who tried to kill him.""",
+208,line,ユーリ,「だからさ、あたしの体なんてどうでもいいんだよ。兄貴さえ無事なら構わないんだ」,"""That's why I don't care about my body. As long as you're safe, aniki, I don't mind.""",
+209,line,,ユーリは真剣な表情で話を続ける。,Yuri goes on with an earnest look on her face.,
+210,line,ユーリ,「あたしの体液が自壊キーを無効化できるのは、あたしの肝臓が、プロテクトへの抗体を分泌するように改変されているかららしい」,"""It seems that my body fluids can neutralize the self-destruction key because my liver has been modified to secrete antibodies against the protection.""",
+211,line,ユーリ,「明日はどんな結果に終わるか分からないでしょ？だから、もしあたしの身に何かあったら、肝臓を兄貴の体にさ……」,"""We don't know how things will end tomorrow, right? So if anything happens to me, put my liver into your body, aniki...""",
+212,line,蒼,「馬鹿だな」,"""You're an idiot.""",
+213,line,,今度は俺が言葉を遮る番だった。,"This time, it was my turn to cut her off.",
+214,line,ユーリ,「ば、馬鹿って何さ！{1}{2}あたしは兄貴のためを思って……」,"""Wh-What do you mean, idiot!?{1}{2} I was thinking of you, aniki...""",
+215,line,蒼,「縁起の悪い話を続けるなら怒るぞ？俺は生きることを諦めたわけじゃない」,"""If you go on with that ominous talk, I'll get angry, you know? I haven't given up on living.""",
+216,line,蒼,「たとえば……そうだな。親父を真似して{全身義体|フルサイボーグ}も有りじゃないか？」,"""For example... Let's see. Couldn't I also copy my old man and go for a full prosthetic body?""",
+217,line,蒼,「俺はユーリと一緒に生きたい。もしものことなんて考えないでくれ」,"""I want to live together with you, Yuri. So don't think about what might happen.""",
+218,line,,部屋の外は静かだった。,It was quiet outside the room.,
+219,line,,島民の暴動も収まって、府嶽とは膠着状態にある。,"The islanders' riots have settled down, too, and we're in a deadlock with Fugaku.",
+220,line,,明日{仮想|ネット}で起こる事も知らず、一応の平穏を取り戻そうとしている。,"Without knowing what will happen on the net tomorrow, the island is about to regain its peace, for the time being.",
+221,line,,作戦の成否次第で、海神の今後が決まってしまうだろう。,Watatsumi's future will probably be decided by the success or failure of the operation.,
+224,line,ユーリ,「ありがとう……{1}{2}でも、{全身義体|フルサイボーグ}はなしかな」,"""Thank you...{1}{2} But no full prosthetic body, I guess.""",
+225,line,ユーリ,「中佐には悪いけど、カッコ悪いからさ。兄貴がモテなくなったらかわいそうだもの」,"""Sorry to the Lieutenant Colonel, but it's not cool. I'd feel sorry for you if you weren't popular with girls anymore, aniki.""",
+226,line,,ユーリは冗談めかしてそう言う。,Yuri says this jokingly.,
+227,line,,今の俺には、いつもと変わらぬユーリのそんな態度がありがたかった。,"Right now, I was grateful for that manner of hers, which was the same as always.",
+230,line,ユーリ,「一つお願いしていい？」,"""Can I ask you for one thing?""",
+231,line,蒼,「……何だ？」,"""...What is it?""",
+232,line,ユーリ,「{全身義体|フルサイボーグ}はなしで。そんなことをされたら兄貴の遺伝子が残せなくなるよ」,"""No full prosthetic body. If you did that, you couldn't leave your genes behind anymore, aniki.""",
+233,line,蒼,「ははっ、違いないな」,"""Haha, that's true.""",
+234,line,,俺たちもまた、明日の作戦次第では生きて帰れない。,"Depending on tomorrow's operation, we may not come back alive, either.",
+235,line,,だからこそ、悔いが残らないように過ごしたい。,That's exactly why I want to spend this time so that we'll have no regrets.,
+236,line,ユーリ,「あたしも……兄貴の子供が欲しいし、さ……」,"""I... want to have your children, too, aniki...""",
+237,line,蒼,「ユーリ……」,"""Yuri...""",
+238,line,ユーリ,「男一人女一人ぐらいで、目元はあたしに似てるとか、口元は兄貴に似てるとかそんなどうでもいいようなことを毎日話してさ……」,"""One boy and one girl or so, and every day, we'd talk about things that don't matter, like their eyes look like mine, or their mouth looks like yours...""",
+239,line,ユーリ,「そうやって一緒に年を取りたい……ありきたりでどこにでもあるような……普通の家庭を築いていきたいんだ……」,"""I want to grow old together like that... I want to build a normal family... an ordinary one, like you can find anywhere...""",
+240,line,,俺は答えを返すように抱き寄せた。,"As if to give her my answer, I drew her close to me.",
+241,line,,お互いの距離は自然と縮まっていき、ユーリは頬を赤らめながら目を閉じる。,,"FLAG: left in Japanese, review by hand"
+242,line,,残りの時間で愛し合うため、俺たちはゆっくりと体を倒していった。,,"FLAG: left in Japanese, review by hand"
+243,line,,俺たちはまどろむようなキスを繰り返し、残り少ない時間を逃すまいとするように衣服を脱ぐ。,,"FLAG: left in Japanese, review by hand"
+244,line,,そして直接触れ合う体温に幸福感を覚え、より強く抱き合う。,,"FLAG: left in Japanese, review by hand"
+245,line,ユーリ,「ちゅっ……はふっ、んっ……あっ、んんっ……」,,"FLAG: left in Japanese, review by hand"
+246,line,,どれだけそうしただろうか。,,"FLAG: left in Japanese, review by hand"
+247,line,,ユーリは俺の耳元で恥ずかしそうに呟いて、ソファーベッドに座らせる。,,"FLAG: left in Japanese, review by hand"
+248,line,ユーリ,「兄貴はじっとしてていいよ……」,,"FLAG: left in Japanese, review by hand"
+249,line,,ユーリは俺の前に座り込むと、逸物を胸の谷間で挟んだ。,,"FLAG: left in Japanese, review by hand"
+250,line,,こぼれ落ちそうなほどに大きいからか、逸物は根元まですっぽりと収まってしまう。,,"FLAG: left in Japanese, review by hand"
+251,line,ユーリ,「うわっ、中で暴れてる……兄貴ってば、もう興奮してたりする？」,,"FLAG: left in Japanese, review by hand"
+252,line,蒼,「今の状況でそうならなかったら逆におかしい。ユーリに、だしな」,,"FLAG: left in Japanese, review by hand"
+253,line,ユーリ,「本当は好きじゃなかったんだけどね。こうやって自分の特徴を武器にするのは、さ」,,"FLAG: left in Japanese, review by hand"
+254,line,ユーリ,「でも、悪くないね……好きな男が夢中になってくれるのならさ……」,,"FLAG: left in Japanese, review by hand"
+255,line,,ユーリははにかみながら微笑んだ後、体を上下に揺らす。,,"FLAG: left in Japanese, review by hand"
+256,line,ユーリ,「ふぅっ……ふっ、はっ……」,,"FLAG: left in Japanese, review by hand"
+257,line,,胸はユーリの両手で挟み込むように圧迫されて、谷間があっという間に消える。,,"FLAG: left in Japanese, review by hand"
+258,line,ユーリ,「兄貴が女の子になったみたい……あたしの中にすっぽり隠れてるよ……」,,"FLAG: left in Japanese, review by hand"
+259,line,,既に汗ばんでいるせいか、肌に引っ張られるような抵抗感はない。,,"FLAG: left in Japanese, review by hand"
+260,line,,ただただ柔らかく、それでいて温かな空間に包まれ、俺の快感を引き出そうとしている。,,"FLAG: left in Japanese, review by hand"
+261,line,ユーリ,「{初心者|ルーキー}でも、やり方は分かってるんだ……兄貴の気持ちいいところだって、全部……」,,"FLAG: left in Japanese, review by hand"
+262,line,,ユーリは逸物の根元を押さえるように力を込めて、そのまま引っ張り上げる。,,"FLAG: left in Japanese, review by hand"
+263,line,蒼,「くっ、やけに大胆だな……」,,"FLAG: left in Japanese, review by hand"
+264,line,,俺は思わず射精しそうになったところを耐える。,,"FLAG: left in Japanese, review by hand"
+265,line,ユーリ,「…………だって、最後かもしれないし……」,,"FLAG: left in Japanese, review by hand"
+266,line,ユーリ,「もしものことがあっても、兄貴に覚えてほしいからさ……こういうことは得意分野だから簡単かなって……」,,"FLAG: left in Japanese, review by hand"
+267,line,蒼,「お前はどうしてそう……」,,"FLAG: left in Japanese, review by hand"
+268,line,,俺は喉元まで出かかった言葉を打ち切って、,,"FLAG: left in Japanese, review by hand"
+269,continued,,その代わりにユーリの頬を撫でる。,,"FLAG: left in Japanese, review by hand"
+270,line,蒼,「俺はユーリと一緒に長生きしたいんだ。可能性の話でも持ち出さないでくれ」,,"FLAG: left in Japanese, review by hand"
+271,line,ユーリ,「ん、ごめん……」,,"FLAG: left in Japanese, review by hand"
+272,line,,俺が何を言いたいのか理解したのか、ユーリは素直に謝る。,,"FLAG: left in Japanese, review by hand"
+273,line,ユーリ,「兄貴の、元気がなくなってる……お詫びの印に……{1}んっ……」,,"FLAG: left in Japanese, review by hand"
+274,line,,そして胸の位置を下げ、谷間から頭を覗かせた逸物を舐める。,,"FLAG: left in Japanese, review by hand"
+275,line,ユーリ,「んっ、兄貴の味がする……しょっぱくて、でも……ぺろっ……」,,"FLAG: left in Japanese, review by hand"
+276,line,,舌がこちらの反応を確かめるように動いて、ざらついた面を亀頭にこすりつける。,,"FLAG: left in Japanese, review by hand"
+277,line,,ぎこちないのは最初だけ……まるでスポンジが水を吸うようにコツを掴んでいく。,,"FLAG: left in Japanese, review by hand"
+278,line,ユーリ,「れろっ……んっ、んぁっ……んっ……」,,"FLAG: left in Japanese, review by hand"
+279,line,,時には裏側の血管を刺激するように舐め回し。,,"FLAG: left in Japanese, review by hand"
+280,line,ユーリ,「くすっ、逃がさないよ……{食虫植物|ウツボカズラ}の異名は伊達じゃ……{1}ちゅっ……」,,"FLAG: left in Japanese, review by hand"
+281,line,,逸物が跳ねて谷間から逃れようとすれば、亀頭にキスしてから吸い上げて。,,"FLAG: left in Japanese, review by hand"
+282,line,ユーリ,「先っぽから汁が垂れてる……{1}ちゅっ、ちぅぅぅぅっ……ぷあっ……」,,"FLAG: left in Japanese, review by hand"
+283,line,,胸による上下運動と舌での奉仕を交互に加え、ユーリは絶え間なく繰り返す。,,"FLAG: left in Japanese, review by hand"
+284,line,蒼,「はぁ……はっ、はぁ……」,,"FLAG: left in Japanese, review by hand"
+285,line,ユーリ,「兄貴、余裕なさそう……我慢できないのなら、すぐに出してもいいよ？」,,"FLAG: left in Japanese, review by hand"
+286,line,蒼,「そんな風に言われると、逆に頑張りたくなるな……」,,"FLAG: left in Japanese, review by hand"
+287,line,ユーリ,「あたしは何度でもしてあげるのに……この体は兄貴のためにあるって思ってるから……」,,"FLAG: left in Japanese, review by hand"
+288,line,,我慢汁が亀頭から漏れているためか、胸はてかてかと光って、淫猥な輝きを放っていた。,,"FLAG: left in Japanese, review by hand"
+289,line,,ユーリが漏らす吐息も色っぽく、上目遣いで見る素振りが相乗効果になる。,,"FLAG: left in Japanese, review by hand"
+290,line,ユーリ,「ううん、我慢できなくなっていい……あたしの胸で兄貴を……あたし、兄貴に汚されたい……」,,"FLAG: left in Japanese, review by hand"
+291,line,,背筋に甘い痺れを走らせる声を漏らし、ユーリは蕩けきった表情で逸物に奉仕する。,,"FLAG: left in Japanese, review by hand"
+292,line,ユーリ,「ぺろっ、ちゅっ……れろぉ……んっ……！」,,"FLAG: left in Japanese, review by hand"
+293,line,蒼,「ゆ、ユーリっ……」,,"FLAG: left in Japanese, review by hand"
+294,line,ユーリ,「ちゅぱっ、このままでいいよ……好きなところでも、いいけど……？」,,"FLAG: left in Japanese, review by hand"
+295,line,蒼,「そこまで考える余裕は、ないっ……」,,"FLAG: left in Japanese, review by hand"
+296,line,,本当に射精しなければ収まりそうにないが、こちらの興奮も高ぶるばかりだ。,,"FLAG: left in Japanese, review by hand"
+297,line,,男として為すがままには……なんて考えていたが、下半身は言うことを聞いてくれない。,,"FLAG: left in Japanese, review by hand"
+298,line,ユーリ,「ちゅっ、れろっ、れろっ……！　んっ、んぁっ、んっ……」,,"FLAG: left in Japanese, review by hand"
+299,line,ユーリ,「ぷあっ！　全部搾って、あげるよ……一回で萎えちゃうぐらい、たくさん、さっ……！」,,"FLAG: left in Japanese, review by hand"
+300,line,ユーリ,「だから、兄貴の可愛い顔を見せて……あたししか知らないのをいっぱいっ……！」,,"FLAG: left in Japanese, review by hand"
+301,line,,精液が迫り上がっているせいか、逸物の根元は焼けるように熱く、今にも爆発しそうなほどだった。,,"FLAG: left in Japanese, review by hand"
+302,line,,だけど、乳房で強く圧迫されているせいか、思うように射精まで至らない。,,"FLAG: left in Japanese, review by hand"
+303,line,ユーリ,「……いいよ」,,"FLAG: left in Japanese, review by hand"
+304,line,,ユーリはそれに気づいてか、ゆっくりと力を緩めて、俺を導いていく。,,"FLAG: left in Japanese, review by hand"
+305,line,ユーリ,「ぺろっ、ぺろっ……んっ、んぁっ……ふっ……！」,,"FLAG: left in Japanese, review by hand"
+306,line,ユーリ,「兄貴、来てっ……来てっ……！そこに溜まってるの、全部あたしにっ……！」,,"FLAG: left in Japanese, review by hand"
+307,line,蒼,「あ、ああっ！　ユーリ、にっ……,,"FLAG: left in Japanese, review by hand"
+308,continued,蒼,ううっ！」,,"FLAG: left in Japanese, review by hand"
+309,line,ユーリ,「きゃっ！」,,"FLAG: left in Japanese, review by hand"
+310,line,,頭の中が真っ白になり、せき止められた欲望が解放された。,,"FLAG: left in Japanese, review by hand"
+311,line,,精液が一瞬爆発したと思うほど飛び出し、そこから勢いを落としながらも、断続的に射精する。,,"FLAG: left in Japanese, review by hand"
+312,line,ユーリ,「くすっ、やっぱりいいな……それ、あたしだけが知ってる感じがして……んっ……」,,"FLAG: left in Japanese, review by hand"
+313,line,蒼,「うっ、ユーリっ……」,,"FLAG: left in Japanese, review by hand"
+314,line,ユーリ,「キレイにするからじっとして……床まで汚れちゃうとダメだから……」,,"FLAG: left in Japanese, review by hand"
+315,line,,ユーリは静まりかけた逸物に顔を近づけ、舌を這わせる。,,"FLAG: left in Japanese, review by hand"
+316,line,ユーリ,「ん、んんっ……んっ、ちゅっ、れろ……はふっ……」,,"FLAG: left in Japanese, review by hand"
+317,line,ユーリ,「まだ出てる……奥の方に溜まってる……じゅっ、じゅるぅぅ……ぅ……はっ……！」,,"FLAG: left in Japanese, review by hand"
+318,line,,逸物を舐め、尿道口から吸い上げて、ユーリは飛び散った精液で汚れないように後始末する。,,"FLAG: left in Japanese, review by hand"
+319,line,,その大半を舐め取った後で萎えるわけもなく、さっき以上に勃起した逸物が谷間で復活する。,,"FLAG: left in Japanese, review by hand"
+320,line,ユーリ,「兄貴、して……」,,"FLAG: left in Japanese, review by hand"
+321,line,,ユーリが甘えるように囁きかける。,,"FLAG: left in Japanese, review by hand"
+322,line,,俺は自分しか知らない恋人の顔を見つめながら、返事をするように口付けした。,,"FLAG: left in Japanese, review by hand"
+323,line,ユーリ,「んぁっ！　は、入ってぇぇぇ……！」,,"FLAG: left in Japanese, review by hand"
+324,line,ユーリ,「はぁっ……！　はっ、はっ……ふぅ……」,,"FLAG: left in Japanese, review by hand"
+325,line,,胸で奉仕しただけなのに、膣内は既に準備を終えていた。,,"FLAG: left in Japanese, review by hand"
+326,line,,愛液は逸物が挿入されるだけであふれ出して、あっという間に床を濡らしてしまう。,,"FLAG: left in Japanese, review by hand"
+327,line,ユーリ,「今のでイッたかも……」,,"FLAG: left in Japanese, review by hand"
+328,line,蒼,「そんな顔をしてる……ずっと我慢してたのか？」,,"FLAG: left in Japanese, review by hand"
+329,line,ユーリ,「早く入れてほしいって思ってたから…………兄貴、我慢しなくてもいいって言ってくれたし、さ……」,,"FLAG: left in Japanese, review by hand"
+330,line,,最後は消え入りそうな声で呟くユーリ。,,"FLAG: left in Japanese, review by hand"
+331,line,ユーリ,「は、恥ずかしいことを言わないでよ……まだ慣れてないんだからさ……」,,"FLAG: left in Japanese, review by hand"
+332,line,蒼,「少しずつ慣れたらいいさ……俺たちの関係は始まったばかりなんだから」,,"FLAG: left in Japanese, review by hand"
+333,line,,俺たちは密着したまま、ときおり思い出したようにキスをした。,,"FLAG: left in Japanese, review by hand"
+334,line,,最初に求めていたユーリも何も言わず、幸せそうに微笑みながら、その行為を受け入れる。,,"FLAG: left in Japanese, review by hand"
+335,line,,何かの拍子にバランスを崩しかけ、そのことに笑った後、どちらからでもなく動き始める。,,"FLAG: left in Japanese, review by hand"
+336,line,ユーリ,「んぁっ……はぁぁぁぁっ……ぁっ……」,,"FLAG: left in Japanese, review by hand"
+337,line,,引き抜くだけで、秘肉が逸物に絡みついてきた。,,"FLAG: left in Japanese, review by hand"
+338,line,,ねっとりと肌に張り付くように……思いっきり腰を引けば、めくれてしまいそうだ。,,"FLAG: left in Japanese, review by hand"
+339,line,ユーリ,「あたし、兄貴を離したくないみたい……」,,"FLAG: left in Japanese, review by hand"
+340,line,蒼,「俺もだけどな……ユーリみたいにはできない」,,"FLAG: left in Japanese, review by hand"
+341,line,ユーリ,「くすっ、普通にしてくれればいいよ……普通の子みたいに……それが一番嬉しいからさ……」,,"FLAG: left in Japanese, review by hand"
+342,line,蒼,「そういうことなら……」,,"FLAG: left in Japanese, review by hand"
+343,line,ユーリ,「んっ、あにっ……」,,"FLAG: left in Japanese, review by hand"
+344,line,,俺は唇を重ねたまま、腰を揺らす。,,"FLAG: left in Japanese, review by hand"
+345,line,ユーリ,「んぁっ、んふっ……んっ……ちゅっ、ぷぁ……」,,"FLAG: left in Japanese, review by hand"
+346,line,,逸物が根元まで挿入されたまま、こつんこつんと一番奥を突く。,,"FLAG: left in Japanese, review by hand"
+347,line,,今の状態では大きく抜き差しできないが、亀頭を最奥に擦る感覚が気持ちいい。,,"FLAG: left in Japanese, review by hand"
+348,line,ユーリ,「ぐりぐり……んっ、奥に当たってる……」,,"FLAG: left in Japanese, review by hand"
+349,line,蒼,「痛くはないか？」,,"FLAG: left in Japanese, review by hand"
+350,line,ユーリ,「ううん、全部兄貴のものになってるって……そう自覚できるから……」,,"FLAG: left in Japanese, review by hand"
+351,line,ユーリ,「あたしも、動くね……一緒に気持ちよくなりたいから……」,,"FLAG: left in Japanese, review by hand"
+352,line,,貪るのではなく、気持ちを通い合わせる行為。,,"FLAG: left in Japanese, review by hand"
+353,line,,快感自体はさほど強くないにも関わらず、俺たちは回数を重ねる度に満たされていく。,,"FLAG: left in Japanese, review by hand"
+354,line,ユーリ,「はぁっ……はっ、あ、ん、んんぅっ……」,,"FLAG: left in Japanese, review by hand"
+355,line,,そして、ユーリもまた俺の動きに合わせていた。,,"FLAG: left in Japanese, review by hand"
+356,line,,時には腰を円を描くように揺らし、時には前後左右に動かしていく。,,"FLAG: left in Japanese, review by hand"
+357,line,ユーリ,「いいっ、んっ……兄貴のっ……{1}ひうっ！　んっ、はぁああああっ……！」,,"FLAG: left in Japanese, review by hand"
+358,line,,逸物が膣内のあちこちにぶつかり、その度に不規則な収縮を見せる。,,"FLAG: left in Japanese, review by hand"
+359,line,,あの時とは違う刺激に高められて、ゆっくりではありながら上り詰めていく。,,"FLAG: left in Japanese, review by hand"
+360,line,ユーリ,「すごく……んんっ……！奥いいよっ……！　これだけでもうっ……！」,,"FLAG: left in Japanese, review by hand"
+361,line,,ユーリもまた、絶頂が近付きつつあることが分かる。,,"FLAG: left in Japanese, review by hand"
+362,line,,俺たちは自然と最後の瞬間を共に迎えようとして、気持ちだけではなく、呼吸まで重ねていく。,,"FLAG: left in Japanese, review by hand"
+363,line,ユーリ,「あぁんっ、はっ！　んっ、ま、また当たっ……！兄貴にこじ開けられ、そうっ……！」,,"FLAG: left in Japanese, review by hand"
+364,line,ユーリ,「あっ、ダメっ！　イッちゃうっ！兄貴と、兄貴と一緒にイキたいのにっ……！」,,"FLAG: left in Japanese, review by hand"
+365,line,蒼,「安心しろっ……俺も、これ以上はもうっ……！」,,"FLAG: left in Japanese, review by hand"
+366,line,,俺も衝動に突き動かされるように腰を突き上げる。,,"FLAG: left in Japanese, review by hand"
+367,line,ユーリ,「んっ、ならっ、ならならっ……！こっ、このままっ！　中にっ……！兄貴の精子、一番奥で射精してぇっ……！」,,"FLAG: left in Japanese, review by hand"
+368,line,ユーリ,「ひあぁっ！　あっ、あっ、あっ、ああっ……！あっ、兄貴っ！　兄貴っ！　兄貴ぃっ……！」,,"FLAG: left in Japanese, review by hand"
+369,line,ユーリ,「あっ！{1}　あぁぁああっ！,,"FLAG: left in Japanese, review by hand"
+370,continued,ユーリ,あっ、くぅぅぅぅぅぅぅぅ―――っ！」,,"FLAG: left in Japanese, review by hand"
+371,line,,頭の中で何かが弾け、その瞬間に射精した。,,"FLAG: left in Japanese, review by hand"
+372,line,,膣内が同時に締め付けてきて、隙間なく埋め尽くされた空間で溢れかえらんばかりの精液を流し込む。,,"FLAG: left in Japanese, review by hand"
+373,line,ユーリ,「せーえき、あついよ……びゅるびゅるって、ひとかたまりになって当たってる……」,,"FLAG: left in Japanese, review by hand"
+374,line,ユーリ,「兄貴の遺伝子、残されちゃってる……中で染みついて取れなくなっちゃうよ……」,,"FLAG: left in Japanese, review by hand"
+375,line,ユーリ,「はぁぁっ……あ、んんっ……ぁっ……んっ、全部溢れちゃう……」,,"FLAG: left in Japanese, review by hand"
+376,line,,射精が止まった後も密着し、俺たちは幸福感に満たされる。,,"FLAG: left in Japanese, review by hand"
+377,line,,飽きるまでキスを繰り返しながら、お互いの気持ちを確かめ合った。,,"FLAG: left in Japanese, review by hand"
+380,line,,まどろみの中、俺は夢を見た。,"In my slumber, I had a dream.",
+381,line,,あいつはいつも作り話を交えたおとぎ話を聞かせてくれた。,"She always told me fairy tales, mixed with stories that she had made up.",
+382,line,,だけど、今日はいつもと違っていた。,But today was different from always.,
+383,line,,永遠の別れを確信したあの時よりも悲しい表情で、俺の事を見つめていた……。,"With a look even sadder than back when I was sure that we were parting forever, she was gazing at me...",
+385,line,みさき,「蒼は悪い人に騙されたんだね……」,"""Sou, you've been deceived by bad people, haven't you...?""",
+386,line,みさき,「みんながあなたの優しさを知っているから……そこにつけ込んで、危険な事をさせようとしている……」,"""Because everyone knows how kind you are... they're taking advantage of it and trying to make you do something dangerous...""",
+387,line,みさき,「ひどいよね……体はもうボロボロなのに誰も休ませてあげないんだから……」,"""It's cruel, isn't it...? Your body is already worn out, and no one lets you rest...""",
+388,line,,これはいつの記憶だろう？なぜみさきはこんな話をしているんだ。,When is this memory from? Why is Misaki talking about something like this?,
+389,line,みさき,「でも、私は労ってあげる……蒼が頑張った事を誰よりも誉めてあげる……」,"""But I'll reward you for it... I'll praise you more than anyone for how hard you've tried, Sou...""",
+390,line,みさき,「無理に戦う必要なんてないんだよ……」,"""You don't have to force yourself to fight...""",
+391,line,,みさきは勘違いしてる。,Misaki has it wrong.,
+392,line,,俺は誰かに言われたわけじゃない。海神を守るため、自分の意思で戦おうと決めたんだよ。,"It's not that anyone told me to. I decided to fight by my own will, in order to protect Watatsumi.",
+396,line,,俺を強制的に目覚めさせたのは警告音だった。,What woke me by force was an alarm.,
+397,line,蒼,「何かあったみたいだな……」,"""It looks like something happened...""",
+398,line,ユーリ,「せっかく兄貴と一緒に迎える朝だったのに……気分よく出発ってわけにはいかないみたいだね」,"""And it was finally a morning that I got to greet together with you, aniki... Looks like we won't be setting out in a good mood.""",
+399,line,蒼,「カンナ、何があった？」,"""Kanna, what happened?""",
+400,line,,俺は状況を把握するために通信を送る。,I send a call to get a grasp of the situation.,
+402,line,カンナ,《……蒼に報告が二つある》,"《...I have two things to report to you, Sou.》",
+403,line,ユーリ,「いいニュースと悪いニュース？もったいぶらずに教えなよ」,"""Good news and bad news? Don't put on airs and tell us.""",
+404,line,,カンナは間を置き、気が重たそうな声で呟いた。,Kanna pauses and murmured in a heavy voice.,
+405,line,カンナ,《悪いニュースともっと悪いニュース》,《Bad news and even worse news.》,
+406,line,蒼,「……順番に話してくれ」,"""...Tell us one after the other.""",
+407,line,カンナ,《まずは悪いニュースから……{戦艦|ドレッドノート}内の異常な反応が活発化している》,"《First, the bad news... The abnormal readings inside the battleship are becoming more active.》",
+408,line,カンナ,《おそらく{亡霊|ゲシュペンスト}が大量発生。作戦の障害になるのは確実》,"《Probably, ghosts have appeared in great numbers. It's certain that they'll be an obstacle to the operation.》",
+409,line,ユーリ,「で、あと一つは？これ以上に悪いニュースって何なのさ」,"""And the other one? What news could be worse than that?""",
+410,line,カンナ,《…………蒼への伝言がある……》,"《......There's a message for you, Sou...》",
+411,line,カンナ,《再会したければ{戦艦|ドレッドノート}へ……そう伝えたら分かると言ってた……》,"《If you want to meet again, come to the battleship... He said that you'd understand if I told you that...》",
+412,line,,その言葉を聞いた瞬間、俺はある人物が頭を過ぎった。,"The moment I heard those words, a certain person crossed my mind.",
+413,line,蒼,「まさか……」,"""Don't tell me...""",
+414,line,,海神と府嶽が膠着状態に陥っている今、自由に動こうとする者は一人しかいない。,"Now that Watatsumi and Fugaku are in a deadlock, there's only one person who would try to move freely.",
+415,line,カンナ,《カトウが、姫の電子体を拉致した……》,《Katou has abducted the princess's avatar...》,
+416,notice,,セーブしますか？,Do you want to save?,

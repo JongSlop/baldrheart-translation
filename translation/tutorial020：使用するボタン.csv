@@ -1,0 +1,10 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+2,line,,バトルで使用するボタンは次の通りです。,These are the buttons used in battle.,
+3,line,,方向キー：機体の移動　【キーボード】　　テンキー、[↓][←][→][↑]　【ゲームパッド】　方向ボタン,Directional keys: Move your unit{n}Keyboard: Numpad or [↓][←][→][↑]{n}Controller: D-pad,
+4,line,,Ａボタン：攻撃１　【キーボード】　　[Z]　【ゲームパッド】　BUTTON1,A button: Attack 1{n}Keyboard: [Z]{n}Controller: BUTTON1,
+5,line,,Ｂボタン：攻撃２　【キーボード】　　[X]　【ゲームパッド】　BUTTON2,B button: Attack 2{n}Keyboard: [X]{n}Controller: BUTTON2,
+6,line,,Ｃボタン：攻撃３　【キーボード】　　[C]　【ゲームパッド】　BUTTON3,C button: Attack 3{n}Keyboard: [C]{n}Controller: BUTTON3,
+7,line,,Ｄボタン：ダッシュ　【キーボード】　　[Shift]、[Space]、[5]のいずれか　【ゲームパッド】　BUTTON4,"D button: Dash{n}Keyboard: [Shift], [Space] or [5]{n}Controller: BUTTON4",
+8,line,,Ｅボタン：FEI-アクション　【キーボード】　　[V]、[0]のいずれか　【ゲームパッド】　BUTTON5,E button: FEI-Action{n}Keyboard: [V] or [0]{n}Controller: BUTTON5,
+9,line,,ポーズボタン：バトルを一時停止させます。　【キーボード】　　[ESC]　【ゲームパッド】　START,Pause button: Pauses the battle{n}Keyboard: [ESC]{n}Controller: START,
+10,line,,ボタンはデフォルト設定時のものです。ボタン配置はコンフィグで自由に変更できます。,These are the default settings. You can change the buttons freely in the Config menu.,

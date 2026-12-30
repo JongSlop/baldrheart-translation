@@ -1,0 +1,567 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+5,line,,数時間後、俺達は山道を歩いていた。,"Several hours later, we were walking along a mountain path.",
+6,line,,俺の故郷は、府嶽の中心部からかなり離れたところにある。,My hometown is quite far away from the center of Fugaku.,
+7,line,,なるべく人目を避けて移動してきた事もあり、すっかり日が暮れてしまっていた。,"We had also been avoiding people's eyes as much as possible on the way, so it had gotten completely dark.",
+9,line,ユーリ,「本当に行くの？暗くなってきちゃったし、やっぱり止めにしない？」,"""Are we really going? It's gotten dark, too, so shouldn't we give it up after all?""",
+10,line,,ユーリは気乗りしない様子で聞いてきた。,Yuri asked me this as if she weren't keen on it.,
+12,line,蒼,「ここまで来たんだ。今さら引き返す方が大変だ」,"""We've come this far. It'd be harder to turn back now.""",
+13,line,ユーリ,「そうかもしれないけどさ……」,"""Maybe so, but...""",
+14,line,,故郷に帰ると決めてからずっとこの調子だ。,She's been like this the whole time since we decided to go back to my hometown.,
+15,line,ユーリ,「兄貴は定期的に輸血しないと死ぬんだよ。こんな場所で倒れたらどうするつもりなのさ」,"""You'll die if you don't get regular transfusions, aniki. What'll you do if you collapse in a place like this?""",
+16,line,蒼,「輸血してもらってすぐに出たんだ。しばらくは保つんじゃないか？」,"""We left right after I got a transfusion. Shouldn't it last for a while?""",
+17,line,ユーリ,「んもう！　なんでそんなに呑気なのさっ！？さっきもふらついてたけど、無茶はしないって約束じゃないの！？」,"""Geez! Why are you so easygoing!? You were staggering earlier, too! Didn't you promise not to overdo it!?""",
+18,line,蒼,「心配してくれるのはありがたいが、あれは石につまずいただけだ。それに、何度も血を分けてもらうわけにはいかないだろ？」,"""I'm grateful that you're worried about me, but I only tripped over a stone then. Besides, I can't have you give me your blood again and again, can I?""",
+19,line,ユーリ,「あたしなら大丈夫だよ。それくらいでどうにかなるほど柔な身体じゃない。{1}{2}……なんなら、そのためにずっと側にいてもいい」,"""I'm all right. My body isn't so soft that something like that would hurt me.{1}{2} ...If you like, I don't mind staying by your side forever for that.""",
+20,line,蒼,「これ以上借りを作るのは気が引ける。故郷に戻れば、体を治すヒントがあるかもしれないんだ。行ってみる価値はある」,"""I don't feel right owing you any more than this. If I go back to my hometown, there might be a hint on how to cure me. It's worth going there.""",
+21,line,,ユーリのことだから、本当にずっと俺に血を分けてくれるかもしれない。,"Knowing Yuri, she might really go on giving me her blood forever.",
+22,line,,しかし、さすがにそこまで負担はかけられないし、ユーリの人生を縛るわけにはいかない……。,"But I really can't burden her that much, and I can't tie down Yuri's life...",
+23,line,ユーリ,「兄貴、ストップ。またふらついたよ。今度は石につまずいたわけじゃないでしょ」,"""Aniki, stop. You staggered again. You didn't trip over a stone this time, did you?""",
+24,line,蒼,「……素直に休んだ方がよさそうだな」,"""...I guess I'd better be obedient and rest.""",
+25,line,,自壊キーのせいなのか、疲労が溜まりやすくなっている気はする。,,"FLAG: left in Japanese, review by hand"
+26,line,ユーリ,「ねえ兄貴、血を分けるって言ったけど、実はもっと簡単な方法もあるんだよ？」,,"FLAG: left in Japanese, review by hand"
+27,line,蒼,「その話は初耳だな。じゃあ、なんで輸血なんて方法を使ったんだ？」,,"FLAG: left in Japanese, review by hand"
+28,line,ユーリ,「所詮、応急処置的な効果しかないからね。{1}{2}でも、毎日少しずつでも続ければ、それなりに進行を遅らせられるはずだよ」,,"FLAG: left in Japanese, review by hand"
+29,line,蒼,「今の状況では最適だな。何なんだ、その方法ってのは？」,,"FLAG: left in Japanese, review by hand"
+30,line,ユーリ,「んー……」,,"FLAG: left in Japanese, review by hand"
+31,line,,ユーリが口を尖らせて、顔を突き出してくる。,,"FLAG: left in Japanese, review by hand"
+32,line,蒼,「ユーリ……」,"""Yuri...""",
+33,line,ユーリ,「何、呆れてるのさ。あたしは真面目だって。自壊キーを無効化する酵素は、あたしの体液に含まれているんだよ？」,,"FLAG: left in Japanese, review by hand"
+34,line,蒼,「それで……キスなのか？」,,"FLAG: left in Japanese, review by hand"
+35,line,ユーリ,「お手軽でしょ？{1}{2}あれ、まさかいやらしいこと考えてるんじゃないよね？これはあくまでも治療行為だよ」,,"FLAG: left in Japanese, review by hand"
+36,line,蒼,「それはそうかもしれないが……」,,"FLAG: left in Japanese, review by hand"
+37,line,,この胸のモヤモヤは何だろうか？俺はともかく、ユーリはそれでいいのか？,,"FLAG: left in Japanese, review by hand"
+38,line,ユーリ,「で、どっちからする？兄貴が緊張するって言うのなら、あたしがしてあげてもいいけど？」,,"FLAG: left in Japanese, review by hand"
+39,line,蒼,「その前に確認したい。本当に効果があるんだよな？」,,"FLAG: left in Japanese, review by hand"
+40,line,ユーリ,「まだそんな事を聞くんだ。空気が読めない男は嫌われちゃうよ」,,"FLAG: left in Japanese, review by hand"
+42,line,,ユーリはつま先を立て、唇がかする程度に口付けした。,,"FLAG: left in Japanese, review by hand"
+43,line,,まるで挨拶するような気楽さに不意を突かれてしまう。,,"FLAG: left in Japanese, review by hand"
+44,line,ユーリ,「小難しい事を考えるのはやめたら？あたしと兄貴の間には何もないんだからさ」,,"FLAG: left in Japanese, review by hand"
+45,line,,ユーリの言葉が胸の奥で引っかかる。,,"FLAG: left in Japanese, review by hand"
+46,line,,だが、今の俺には理由が分からなくて、ただ頷くしかなかった。,,"FLAG: left in Japanese, review by hand"
+47,line,ユーリ,「ちゅっ……んっ……」,,"FLAG: left in Japanese, review by hand"
+48,line,,ユーリは軽いノリでキスしてきた。,,"FLAG: left in Japanese, review by hand"
+49,line,ユーリ,「もしかして、キス程度で緊張してるの？」,,"FLAG: left in Japanese, review by hand"
+50,line,蒼,「そこまで子供じゃない。不意を突かれただけだ」,,"FLAG: left in Japanese, review by hand"
+51,line,ユーリ,「だったら楽しみなよ。女のリードの仕方が分からないのならあたしがレクチャーしてあげるから、さ」,,"FLAG: left in Japanese, review by hand"
+52,line,,ユーリはキスをせがむように、ツンと唇を尖らせて待つ。,,"FLAG: left in Japanese, review by hand"
+53,line,ユーリ,「ほらほら、童貞の兄貴にはいい練習になるんじゃない？」,,"FLAG: left in Japanese, review by hand"
+54,line,,胸の奥には割り切れない思いはあるが、ここまで挑発されては引き下がれない。,,"FLAG: left in Japanese, review by hand"
+55,line,,ただの治療行為だと頭を切り換えて、俺は唇を重ねた。,,"FLAG: left in Japanese, review by hand"
+57,line,ユーリ,「ん、兄貴……んんっ……」,,"FLAG: left in Japanese, review by hand"
+58,line,,唇から体液を得るには、その奥まで進まないといけない。,,"FLAG: left in Japanese, review by hand"
+59,line,,俺が口内に舌を差し入れようとすると、ユーリの歯がシャットアウトしてくる。,,"FLAG: left in Japanese, review by hand"
+60,line,ユーリ,「がっつきすぎだってば……そんなんじゃ好きな女も逃げちゃうよ……」,,"FLAG: left in Japanese, review by hand"
+61,line,蒼,「これは治療行為なんだろ？」,,"FLAG: left in Japanese, review by hand"
+62,line,ユーリ,「野暮な事は言わない……兄貴は据え膳すら食べないせいでいつまで経っても卒業できないんだから……」,,"FLAG: left in Japanese, review by hand"
+63,line,蒼,「ったく、余計なお世話だ……」,,"FLAG: left in Japanese, review by hand"
+64,line,,どうやらキスで合格点が取れないと、体液を摂取させてくれないらしい。,,"FLAG: left in Japanese, review by hand"
+65,line,,俺は訓練学校での勝負事を思い出しながら、その挑戦を受ける。,,"FLAG: left in Japanese, review by hand"
+66,line,ユーリ,「ちゅっ……んっ、んぁ……」,,"FLAG: left in Japanese, review by hand"
+67,line,,俺はユーリと密着し、隙間ができないように唇を重ねる。,,"FLAG: left in Japanese, review by hand"
+68,line,ユーリ,「んふっ……ん……んっ……」,,"FLAG: left in Japanese, review by hand"
+69,line,,口が塞がれては呼吸しづらくなって、固く閉じた扉も緩むはずだ。,,"FLAG: left in Japanese, review by hand"
+70,line,,俺の意図に気づいてか、ユーリは挑発的な笑みを浮かべた。,,"FLAG: left in Japanese, review by hand"
+71,line,ユーリ,「ぷあっ……はぁぁぁ……」,,"FLAG: left in Japanese, review by hand"
+72,line,,ほんの少しだけ歯に隙間が生まれる。,,"FLAG: left in Japanese, review by hand"
+73,line,,そこから舌を差し入れようとするが、ユーリの舌で逆に遮られてしまう。,,"FLAG: left in Japanese, review by hand"
+74,line,ユーリ,「兄貴ってわかりやすいよね……耐久レースより、こっちの方が楽しいよ……」,,"FLAG: left in Japanese, review by hand"
+75,line,,そう言って、舌先でツンとこちらを突っつく。,,"FLAG: left in Japanese, review by hand"
+76,line,ユーリ,「シュミクラム戦と同じ要領で、あたしの守りを破ってみなよ……」,,"FLAG: left in Japanese, review by hand"
+77,line,蒼,「俺の経験が浅いからって、余裕を見てたら痛い目を見るぞ」,,"FLAG: left in Japanese, review by hand"
+78,line,ユーリ,「そうそう。兄貴はそれぐらい強気な方がいいんだよ」,,"FLAG: left in Japanese, review by hand"
+79,line,,俺達はさっきと同じように唇を密着させて、口内での攻防を再開する。,,"FLAG: left in Japanese, review by hand"
+80,line,ユーリ,「ちゅっ……んぁっ、残念……力尽くじゃ、あたしは……んっ、んふっ……」,,"FLAG: left in Japanese, review by hand"
+81,line,,ユーリのガードは固く、隙間はきっちりと塞がれていた。,,"FLAG: left in Japanese, review by hand"
+82,line,,強引に突き入れようとすると、舌が蛇のように絡みついてそのまま押し戻されてしまう。,,"FLAG: left in Japanese, review by hand"
+83,line,ユーリ,「ぷぁっ、はっ……こうするんだよ、兄貴……」,,"FLAG: left in Japanese, review by hand"
+84,line,,かすかな隙間を掻き分けるようにして、ユーリの舌が俺の口内に入り込んだ。,,"FLAG: left in Japanese, review by hand"
+85,line,,遮る間もなく奥まで差し込まれて、粘膜が擦られる度、背筋がゾクゾクしてしまう。,,"FLAG: left in Japanese, review by hand"
+86,line,蒼,「ゆ、ユーリ……ちょっと待てって……」,,"FLAG: left in Japanese, review by hand"
+87,line,ユーリ,「やだ、待たないよ……今の顔、ん……可愛いし……」,,"FLAG: left in Japanese, review by hand"
+88,line,,俺の言葉も聞かず、ユーリは小悪魔のような表情で口内を蹂躙してくる。,,"FLAG: left in Japanese, review by hand"
+89,line,,舌を通して体液も伝わって、心なしか倦怠感もなくなってきた。,,"FLAG: left in Japanese, review by hand"
+90,line,ユーリ,「ちゅぅ……ん、んふっ……ぷは……ぁ……」,,"FLAG: left in Japanese, review by hand"
+91,line,,高ぶった感情を静めるためか、ユーリが顔を離した。,,"FLAG: left in Japanese, review by hand"
+92,line,,唇の間で唾液が長い糸を引き、湿り気を帯びた吐息に混じって、つぅーと地面に垂れていく。,,"FLAG: left in Japanese, review by hand"
+93,line,蒼,「はぁ……はっ……」,,"FLAG: left in Japanese, review by hand"
+94,line,,上気した顔が艶やかで、俺の瞳は吸い込まれていた。,,"FLAG: left in Japanese, review by hand"
+95,line,,今までそういう対象で見ていなかったのに目を離せず、より深く繋がりたいと思ってしまう。,,"FLAG: left in Japanese, review by hand"
+96,line,ユーリ,「男ならこれぐらいやらなくちゃね。{1}でも、兄貴には難しい注文……{2}ん、んんっ……！？」,,"FLAG: left in Japanese, review by hand"
+98,line,,悪ふざけをやめるつもりだったんだろうが、俺がその前にユーリの唇を塞いだ。,,"FLAG: left in Japanese, review by hand"
+99,line,,木の幹に押し付けるような体勢になって、今までよりも力強く貪る。,,"FLAG: left in Japanese, review by hand"
+100,line,ユーリ,「ぷぁっ、ちょっ……待っ……！ん、んんっ……んっ……！」,,"FLAG: left in Japanese, review by hand"
+101,line,,予想外の行動に動揺しているのか、ユーリは防戦一方になっていた。,,"FLAG: left in Japanese, review by hand"
+102,line,,最初こそ引き離そうとしていたが、徐々にその力が抜けていく。,,"FLAG: left in Japanese, review by hand"
+103,line,ユーリ,「んっ、ぷぁ……はっ……んふっ……！」,,"FLAG: left in Japanese, review by hand"
+104,line,,最初は遊びの延長のような軽いノリだったが、目的と手段が入れ替わっている。,,"FLAG: left in Japanese, review by hand"
+105,line,,俺もユーリもそのことには気づいていたけど、もはや止まらない。,,"FLAG: left in Japanese, review by hand"
+107,line,,俺はユーリを木にもたれかからせたまま、上着の裾をめくりあげて胸を露出させた。,,"FLAG: left in Japanese, review by hand"
+109,line,ユーリ,「こ、ここまでしてくるなんて……兄貴の事を侮ってたかも……」,,"FLAG: left in Japanese, review by hand"
+110,line,,ユーリが何かを呟くが、俺の耳には届かない。,,"FLAG: left in Japanese, review by hand"
+111,line,蒼,「今にもこぼれ落ちそうだな……」,,"FLAG: left in Japanese, review by hand"
+112,line,ユーリ,「……何言ってんのさ……今まで何度も見てるくせに……」,,"FLAG: left in Japanese, review by hand"
+113,line,,何か言いたげな表情をよそに、俺は手のひらで包み込むように触れる。,,"FLAG: left in Japanese, review by hand"
+114,line,ユーリ,「ふあぁっ……！」,,"FLAG: left in Japanese, review by hand"
+115,line,,びくりと、ユーリの体が震える。,,"FLAG: left in Japanese, review by hand"
+116,line,,発情はしていないが、この行為に対して体が反応しているのかもしれない。,,"FLAG: left in Japanese, review by hand"
+117,line,ユーリ,「そ、そんなに触らない方がいいよ……今汗でべとべとしてるからさ……」,,"FLAG: left in Japanese, review by hand"
+118,line,蒼,「へえ、ユーリでもそんなことを気にするのか」,,"FLAG: left in Japanese, review by hand"
+119,line,ユーリ,「デリカシーがないよ……あたしだって、こんな時ぐらいっ……{1}あっ……」,,"FLAG: left in Japanese, review by hand"
+120,line,,ユーリの乳房はつきたての餅のように柔らかく、なおかつ熱を帯びていた。,,"FLAG: left in Japanese, review by hand"
+121,line,,両手で包むように揉めば揉むほど弾力が生まれて、溶けそうなほどに熱くなる。,,"FLAG: left in Japanese, review by hand"
+122,line,ユーリ,「あはっ……あ、んふっ……っ……！」,,"FLAG: left in Japanese, review by hand"
+123,line,,最初は目立たなかった乳首が押し出されるように勃って、綺麗な桜色を見せてくれた。,,"FLAG: left in Japanese, review by hand"
+124,line,,俺が指の腹で擦るように動かすと、より大きく固くなる。,,"FLAG: left in Japanese, review by hand"
+125,line,ユーリ,「はぁ……はっ、ん、いっ……！あ、ま、待って……んっ、あぁっ……！」,,"FLAG: left in Japanese, review by hand"
+126,line,,ユーリは喘ぎ声を堪えるように下唇を噛み、俺を制止する。,,"FLAG: left in Japanese, review by hand"
+127,line,ユーリ,「せっかち過ぎ、だってば……そんな風にがっついたら、女の子に嫌われるよ……」,,"FLAG: left in Japanese, review by hand"
+128,line,蒼,「未経験の俺に無茶を言うなって……ユーリも同じ気持ちなのか？」,,"FLAG: left in Japanese, review by hand"
+129,line,ユーリ,「あたしの事なんてどうでもいいって……この体は何されても滾っちゃうしさ……」,,"FLAG: left in Japanese, review by hand"
+130,line,ユーリ,「でも、筋はいいと思うよ……最初はただの治療だったのに、こうやって男を見せてくれたんだから……」,,"FLAG: left in Japanese, review by hand"
+131,line,,及び腰になりながらも、俺の行為を受け入れている。,,"FLAG: left in Japanese, review by hand"
+132,line,,どういう意図があるのか考えていると、体の一部分が汗以外で湿っている事に気づいた。,,"FLAG: left in Japanese, review by hand"
+133,line,ユーリ,「はぁ……ぁ……ん、ふぅ……」,,"FLAG: left in Japanese, review by hand"
+134,line,,ユーリは全身を上気させて、とろんとした目で虚空を見つめていた。,,"FLAG: left in Japanese, review by hand"
+135,line,,俺はその状態から解放しようと手を添えて、別の体勢に導いていく。,,"FLAG: left in Japanese, review by hand"
+136,line,ユーリ,「な、何をするつもり……？」,,"FLAG: left in Japanese, review by hand"
+137,line,,ユーリは足に力が入りにくくなっていたのか、両手で木に抱き付いていた。,,"FLAG: left in Japanese, review by hand"
+138,line,,染み付きの下着が露わになっているせいか、普段は見せない恥じらいが見え隠れする。,,"FLAG: left in Japanese, review by hand"
+139,line,ユーリ,「んっ！　は、あぁあああっ……ぁ……」,,"FLAG: left in Japanese, review by hand"
+140,line,,俺が染みの中心を指先で押してみると、たいした抵抗もなく沈み込んだ。,,"FLAG: left in Japanese, review by hand"
+141,line,,関節まで押し込んだところで何か柔らかいものが包み込み、それ以上先まで進ませまいとする。,,"FLAG: left in Japanese, review by hand"
+142,line,蒼,「こんなに濡れてちゃ、穿いているのもつらそうだ」,,"FLAG: left in Japanese, review by hand"
+143,line,ユーリ,「あ、兄貴がいけないんだよ……最初は応急処置するだけだったのに……」,,"FLAG: left in Japanese, review by hand"
+144,line,蒼,「おかしいな。俺には誰かさんが挑発した記憶があるぞ」,,"FLAG: left in Japanese, review by hand"
+145,line,ユーリ,「そ、そりゃそうだけどさ……予想以上に踏み込んでくる、{1}かっ……{2}あぁっ……！」,,"FLAG: left in Japanese, review by hand"
+146,line,,本当はキスしている内に我慢できなくなったのだが、そこまで言葉にできない。,,"FLAG: left in Japanese, review by hand"
+147,line,,俺は下着越しに分かる双丘の間に指を当てて、上下に動かしていく。,,"FLAG: left in Japanese, review by hand"
+148,line,ユーリ,「せめて、言い終わるまで待ってってば……{1}せっかちなのは、{2}きらっ、{3}んっ、,,"FLAG: left in Japanese, review by hand"
+149,continued,ユーリ,あぁっ……！」,,"FLAG: left in Japanese, review by hand"
+150,line,蒼,「嫌われるんだろ？でも、今は止められそうにない」,,"FLAG: left in Japanese, review by hand"
+151,line,,誰よりも頼りになる戦友が女の部分をさらけ出し、今こうして艶めかしい姿を見せている。,,"FLAG: left in Japanese, review by hand"
+152,line,,俺もまた、普段なら受け流している言葉を真に受けて、布越しに秘所を愛撫していた。,,"FLAG: left in Japanese, review by hand"
+153,line,ユーリ,「ひゃっ、くぅっ……！そこっ、ひ、引っ掻いちゃダメだって……一番敏感なんだからっ、ん、んんっ……！」,,"FLAG: left in Japanese, review by hand"
+154,line,蒼,「じゃあ、こんな感じでいいか？」,,"FLAG: left in Japanese, review by hand"
+155,line,,この手の行為に慣れていないせいか、勝手が分からない。,,"FLAG: left in Japanese, review by hand"
+156,line,,俺はユーリの反応で力加減を調整しながら、秘所がどんな形をしているか確かめるようになぞる。,,"FLAG: left in Japanese, review by hand"
+157,line,ユーリ,「ん、んんっ……そんな感じっ……あっ、さっきよりも上手くなってる……！」,,"FLAG: left in Japanese, review by hand"
+158,line,,ぐちゅっ……ぐちゅっ……！,,"FLAG: left in Japanese, review by hand"
+159,line,ユーリ,「あぁっ！　はぁっ、はっ……ひぅんっ……！」,,"FLAG: left in Japanese, review by hand"
+160,line,,愛撫を続ける内、ユーリは快感を高めていた。,,"FLAG: left in Japanese, review by hand"
+161,line,,水気を含んだ音が大きくなる度、喘ぎ声には余裕が消えて、より甲高くなる。,,"FLAG: left in Japanese, review by hand"
+162,line,ユーリ,「あ、兄貴っ……んっ、兄貴ぃ……！そ、それっ！　それ以上されたらっ……！」,,"FLAG: left in Japanese, review by hand"
+163,line,,下着では吸いきれなくなった愛液は太股を伝い、ぽたぽたと足下の草花を濡らしていた。,,"FLAG: left in Japanese, review by hand"
+164,line,,手のひらで愛液を吸収しているおかげか、俺の体はより調子が良くなっていく。,,"FLAG: left in Japanese, review by hand"
+165,line,蒼,「心配しなくても、ここから体液を吸収してる。ユーリはそのまま感じてればいい」,,"FLAG: left in Japanese, review by hand"
+166,line,ユーリ,「で、でもっ……あたし、でもっ……！」,,"FLAG: left in Japanese, review by hand"
+167,line,,ユーリは迫り来る波に戸惑いながら、逆らう術もなく、為すがままに流されていた。,,"FLAG: left in Japanese, review by hand"
+168,line,ユーリ,「あ、あたしっ！　兄貴っ、兄貴にっ……！こんなことしちゃっ……あっ、んんんっ……！」,,"FLAG: left in Japanese, review by hand"
+169,line,,全身が反り返るように張っていき、最後に俺の爪先が秘丘に隠された突起物に当たる。,,"FLAG: left in Japanese, review by hand"
+170,line,ユーリ,「んんっ！,,"FLAG: left in Japanese, review by hand"
+171,continued,ユーリ,"　くっ、{1}んんぅぅ――――っ！！」",,"FLAG: left in Japanese, review by hand"
+172,line,,絶頂の声が森に響き渡る。,,"FLAG: left in Japanese, review by hand"
+173,line,,ユーリは小刻みに震えながら両手で自分を支え、地面に崩れ落ちないようにした。,,"FLAG: left in Japanese, review by hand"
+174,line,ユーリ,「ん、はぁっ……！　はっ、はっ……あに……きので……あ、あたっ……し……」,,"FLAG: left in Japanese, review by hand"
+175,line,,いつもの余裕はどこかに消えて、ただ自分を取り戻す事に精一杯のようだ。,,"FLAG: left in Japanese, review by hand"
+176,line,,俺は愛液で透けた下着を食い入るように見た後、ゆっくりとずり下ろしていく。,,"FLAG: left in Japanese, review by hand"
+177,line,,隠すものがなくなって、ユーリの秘丘は露わになる。,,"FLAG: left in Japanese, review by hand"
+178,line,ユーリ,「あっ……」,,"FLAG: left in Japanese, review by hand"
+179,line,,愛液は白く濁り、とろりと粘り気が生まれていた。,,"FLAG: left in Japanese, review by hand"
+180,line,,秘丘の間にある小さな穴が、いやらしくひくつく度に漏れていく。,,"FLAG: left in Japanese, review by hand"
+181,line,,その穴が何のために存在しているのか想像し、俺は興奮が収まらなくなる。,,"FLAG: left in Japanese, review by hand"
+182,line,ユーリ,「兄貴が、したいのならいいよ……」,,"FLAG: left in Japanese, review by hand"
+183,line,,ユーリはこれからする行為を正当化し、促す。,,"FLAG: left in Japanese, review by hand"
+184,line,,俺は誘われるように逸物を取り出すが、その途中である事に気づく。,,"FLAG: left in Japanese, review by hand"
+185,line,ユーリ,「………」,,"FLAG: left in Japanese, review by hand"
+186,line,,ユーリの体が小刻みに震え、固くなっている。,,"FLAG: left in Japanese, review by hand"
+187,line,,まるで怯えているような状態に疑問を抱き、今までの出来事からある事を察する。,,"FLAG: left in Japanese, review by hand"
+188,line,蒼,「まさか……初めてなのか？」,,"FLAG: left in Japanese, review by hand"
+189,line,ユーリ,「………」,,"FLAG: left in Japanese, review by hand"
+190,line,,沈黙は何よりも雄弁な肯定になる。,,"FLAG: left in Japanese, review by hand"
+191,line,,俺は自分がしようとしていた事に気づいて、高ぶっていた感情が一気に静まっていく。,,"FLAG: left in Japanese, review by hand"
+193,line,,しかし、普段の言動からして、経験がないとは思っていなかった。,,"FLAG: left in Japanese, review by hand"
+194,line,,確かに訓練校時代も傭兵になってからを思い返しても、ユーリに迫ってくる男たちはことごとく返り打ちにあっていたが……。,,"FLAG: left in Japanese, review by hand"
+196,line,ユーリ,「いいって言ってるのに……」,,"FLAG: left in Japanese, review by hand"
+197,line,,そう言いつつも、ユーリはバツが悪そうに下着を直す。,,"FLAG: left in Japanese, review by hand"
+198,line,蒼,「すまん……その……」,,"FLAG: left in Japanese, review by hand"
+199,line,ユーリ,「なんて顔してるのさ。あたしこそ、らしくなくてゴメンね」,,"FLAG: left in Japanese, review by hand"
+200,line,ユーリ,「あーあ、兄貴のこと、童貞だって馬鹿にできなくなっちゃったなあ」,,"FLAG: left in Japanese, review by hand"
+201,line,,ユーリはあえて茶化すように振る舞う。,,"FLAG: left in Japanese, review by hand"
+202,line,,しかし、情交を結ぼうとした直後では気まずい。,,"FLAG: left in Japanese, review by hand"
+205,line,カンナ,「やっと追いついた……。私ひとり置いていくの……ひどい」,"""I finally caught up... Leaving me behind all alone... Cruel.""",
+206,line,,そこにひょっこり現れるカンナ。,"Just then, Kanna pops up.",
+207,line,ユーリ,「あぁっと、カンナか……！」,"""Oh, uh, it's you, Kanna...!""",
+208,line,,足が遅い上に何度も休むカンナを置いて、俺たちが先の道を確認するために離れていたことを思い出す。,"I remember that we had left Kanna, who is slow on her feet and rests again and again, behind and gone ahead to check the path.",
+209,line,,事に至っていたら気まずかったが、今の状況では渡りに船だ。,,"FLAG: left in Japanese, review by hand"
+210,line,ユーリ,「ごめんごめん。だからここで待ってたんだって」,"""Sorry, sorry. That's why we were waiting for you here.""",
+211,line,カンナ,「ふーん？」,"""Hmm?""",
+212,line,,カンナは訝しげな顔をする。,Kanna makes a dubious face.,
+213,line,カンナ,「ユーリが素直に謝るなんて……。何かあった？」,"""For Yuri to apologize so readily... Did something happen?""",
+214,line,,今この場には情事の証拠である匂いが漂っている。,,"FLAG: left in Japanese, review by hand"
+215,line,,俺はその点に気づかないように願いつつ、ユーリと一緒に首をかしげるカンナを誤魔化した。,"Praying that she won't notice, I fobbed off Kanna, who was tilting her head, together with Yuri.",
+216,line,蒼,「よし、じゃあ、揃ったことだし、あらためて俺の故郷に向けて出発だ！」,"""All right, now that we're all here, let's set out for my hometown again!""",
+217,line,カンナ,「怪しい……」,"""Suspicious...""",
+220,line,,枯れた大地の上を冷たい風が通り過ぎ、俺たちは舞い上がった砂埃に思わず目を閉じる。,"A cold wind passes over the withered earth, and we close our eyes in spite of ourselves at the dust that it whirls up.",
+221,line,蒼,「何なんだ……ここは……？」,"""What is this... This place...?""",
+222,line,,俺たちが辿り着いたのは、荒れ果て、寂れきった村だった。,"What we had reached was a run-down, completely deserted village.",
+223,line,ユーリ,「何って……兄貴の生まれ故郷でしょ」,"""What do you mean...? It's the place where you were born, right, aniki?""",
+224,line,蒼,「そんな馬鹿な……」,"""That's ridiculous...""",
+225,line,,寂れきった村。人気が無く、ただ荒廃感が漂っている。,"A completely deserted village. There's no sign of people, only an air of ruin.",
+226,line,,故郷までの道程にこんな場所があっただろうか？,Was there a place like this on the way to my hometown?,
+227,line,,そう思って現在位置を確かめてみるが、表示は俺の故郷である{丘埜村|おかのむら}だと示していた。,"With that thought, I check our current position, but the display said that this was my hometown, the village of Okanomura.",
+229,line,蒼,「……違う……村の様子が……記憶とまるで違っている」,"""...No... The village looks... completely different from my memory.""",
+230,line,ユーリ,「………」,"""......""",
+231,line,,俺の知っている丘埜村は、田舎だが、もっと自然の豊かな牧歌的と言っていい農村だった。,"The Okanomura that I know was out in the country, but it was a farming village rich in nature that you could even call idyllic.",
+232,line,,しかし、この村は俺の記憶にある村とは似ても似つかないものだ。,But this village bears no resemblance at all to the village in my memory.,
+233,line,,それは月日の経過では到底説明しきれない差異だった。,It was a difference that the passing of time could never explain.,
+234,line,,俺は村に入り、記憶を辿るように歩いていた。,I had entered the village and was walking as if to trace my memories.,
+235,line,,人の姿はほとんどなく、むしろ、末期患者だらけの病院のような寒々とした空気に支配されている。,"There were hardly any people to be seen. If anything, the place was ruled by a chilly air, like a hospital full of terminal patients.",
+236,line,,それでも、かろうじて人は住んでいるようだった。,"Even so, it seemed that people were still barely living here.",
+237,line,,ちらほらとあかりの灯る家は存在し、窓の奥には、百歳を越えていそうな老人の姿が見える。,"Here and there, there are houses with lights on, and behind the windows, I can see old people who look as if they were more than a hundred years old.",
+238,line,カンナ,「……限界集落？」,"""...A dying village?""",
+239,line,,遠慮のないカンナの言葉が、俺の胸にちくりとした痛みをもたらした。,Kanna's blunt words brought a stinging pain to my chest.,
+240,line,,さらに歩いていると、村の中央部に、市街でも見た神免航一郎のモニュメントが建っていた。,"As we walk on, a monument to Shinmen Kouichirou, like the one we'd seen in the city, stood in the center of the village.",
+241,line,蒼,「こんな小さな村にも、建てられているんだな……」,"""So they put one up even in a small village like this...""",
+242,line,ユーリ,「ここは会長とはちょっとした縁のある村なんだってさ。だから、こんな像が建っているんだと思う」,"""They say that this village has a bit of a connection to the chairman. I think that's why there's a statue like this.""",
+243,line,蒼,「そうなのか。{1}……って、なんでこの村の事を知ってるんだ？」,"""Is that so?{1} ...Wait, how do you know about this village?""",
+244,line,ユーリ,「ちょっと調べれば、これくらい出てくるよ」,"""This much comes up if you look into it a little.""",
+245,line,,確かに、それもそうか……。,"That's true, I guess...",
+246,line,カンナ,「ここ、神免航一郎の駆け落ち場所」,"""This is where Shinmen Kouichirou eloped to.""",
+247,line,,カンナが彫像を指さす。,Kanna points at the statue.,
+248,line,,彫像は神免会長の側に、一人の女性が寄り添っている姿を象っていた。,The statue showed a woman nestling close to Chairman Shinmen's side.,
+249,line,,この女性が会長夫人なのだろう。古びていてはっきりとはわからないが、その顔は誰かに似ているような気がした。,"This woman must be the chairman's wife. It's old, so I can't tell clearly, but I had the feeling that her face resembled someone.",
+250,line,カンナ,「航一郎も海神から逃げ出した時、伍長と同じく自壊キーを撃ち込まれた」,"""When Kouichirou escaped from Watatsumi, he had a self-destruction key shot into him, too, just like you, corporal.""",
+251,line,カンナ,「それを{愛玩用被造子|セクサドール}である奥さんの血で生きながらえたという逸話あり」,"""There's an anecdote that he survived it thanks to the blood of his wife, who was a sexdoll.""",
+252,line,蒼,「駆け落ちするだけあって、かなり情熱的な恋愛話だな」,"""They eloped, after all, so that's a pretty passionate love story.""",
+253,line,ユーリ,「どこまで本当のことかわからないけどねー」,"""You never know how much of it's true, though~.""",
+254,line,,軽い調子でユーリが言うが、その表情には悲しみとも憧憬ともつかない、なんとも言えない表情が浮かんでいるように見えた。,"Yuri says this in a light tone, but it looked to me as if there were an indescribable expression on her face, neither sorrow nor longing.",
+255,line,ユーリ,「ねえ兄貴、もう帰った方がいいんじゃない？」,"""Hey, aniki, hadn't we better go home now?""",
+256,line,,ユーリがおかしな提案をしてきた。,Yuri made a strange suggestion.,
+257,line,ユーリ,「こんな寂れた村なんだ。自壊キーの解除法なんて見つからないよ。そもそも姫の件が片付いていないし、長居できないんじゃない？」,"""It's such a deserted village. We won't find a way to undo the self-destruction key. And the matter with the princess isn't settled, so we can't stay long, can we?""",
+258,line,ユーリ,「血液だって体液だって、何度でも分けてあげるからさ。もうこの村から出ようよ」,"""Blood, body fluids, I'll share them with you as many times as you want. So let's leave this village already.""",
+259,line,蒼,「どうしたんだ？確かに望み薄だが、ここまで来たんだから納得できるまで探してみるべきだろ」,"""What's wrong? It's true that there's not much hope, but we've come this far, so we should look around until we're satisfied, right?""",
+260,line,ユーリ,「で、でもさ……！」,"""B-But...!""",
+261,line,蒼,「もし俺が{被造子|ＤＣ}だというならルーツを知りたいんだ。何のために造られたのかも含めてな」,"""If I'm a Designer's Child, I want to know my roots. Including what I was made for.""",
+262,line,ユーリ,「そんなのあるわけないよ……」,"""There's no way there's anything like that here...""",
+263,line,,道中でもそうだったが、ユーリの様子がおかしい。ここに居たくないということなのか？,"It was the same on the way here, but Yuri is acting strange. Does she not want to be here?",
+264,line,蒼,「……ユーリ、お前何か知っているんじゃ……」,"""...Yuri, don't you know something...?""",
+266,line,,言いかけたところで、何かが飛んできて、こつんと壁に当たる。,"Before I could finish, something comes flying and hits the wall with a clack.",
+267,line,,ふと見れば、建物の影から老人たちが、険しい目で俺たちの様子をうかがっていた。,I looked and saw that some old people were watching us with grim eyes from the shadow of a building.,
+268,line,,今飛んできたのは石だろうか？,Was that a stone that just came flying?,
+270,line,老人,「……こんな寂れた村になんの用じゃ？」,"""...What do you want in such a deserted village?""",
+271,line,,老人の一人が低い声で尋ねてくる。,One of the old people asks us in a low voice.,
+272,line,蒼,「自分探し、ですかね。たまには{仮想|ネット}から離れて、{現実|リアル}を旅するのもいいと思いまして」,"""I'm trying to find myself, you could say. I thought that it'd be good to get away from the net and travel through reality for once.""",
+273,line,,まだ状況がわからない。この村が故郷である事は黙っておいた。,I still don't understand the situation. I kept quiet about this village being my hometown.,
+274,line,老人,「よそ者がここに来て碌なことになった試しはない。とっとと出て行ってくれんかの」,"""Nothing good has ever come of outsiders coming here. Will you not leave at once?""",
+275,line,蒼,「と言われても、もう日も暮れてしまって……。何か嫌な出来事でもあったんですか？」,"""Even if you say so, it's already dark... Did something bad happen here?""",
+276,line,,老人たちが顔を見合わせる。,The old people look at each other.,
+277,line,老人,「……昔、いろいろとあったんじゃ」,"""...A lot of things happened, long ago.""",
+278,line,蒼,「昔……ですか？」,"""Long ago...?""",
+279,line,,そう聞くと、老人は思いをはせるように空を見る。,"When I ask this, the old man looks up at the sky as if to think back.",
+280,line,老人,「今でこそ寂れておるが、昔は緑豊かな村だったのじゃよ。……海神の残党がこの村に住み着くまでは」,"""It is deserted now, but long ago, it was a village rich in green. ...Until the remnants of Watatsumi settled in this village.""",
+281,line,老人,「ずいぶんと昔だがな。違法な{複製体|クローン}製造施設を建て、実験をしておったようじゃ。表向きは養護施設なんぞと言っておったが」,"""It was quite a long time ago. It seems that they built an illegal facility for making clones and did experiments. On the surface, they called it an orphanage or some such.""",
+282,line,ユーリ,「ちょっとあんた、いい加減なこと言うなよ！そんなものがこんな村にあるわけ……」,"""Hey, you, don't talk nonsense! There's no way that something like that was in a village like this...""",
+283,line,蒼,「待て、ユーリ！」,"""Wait, Yuri!""",
+284,line,,老人に詰め寄ろうとしたユーリを制する。,"I hold back Yuri, who was about to confront the old man.",
+285,line,,海神の違法な{複製体|クローン}製造施設……まさか、それが俺の出生に関係しているのでは？,An illegal facility of Watatsumi for making clones... Don't tell me that this has something to do with my birth?,
+286,line,蒼,「その施設ってのは、どこにあるんですか？」,"""Where is that facility?""",
+287,line,老人,「今はもう存在せんよ。施設は十数年前に何者かによって襲撃され、破壊された。この村も巻き込まれて多大な被害を被ったよ」,"""It does not exist anymore. More than ten years ago, someone attacked the facility and destroyed it. This village was dragged into it, too, and suffered great damage.""",
+288,line,老人,「そしてその後、施設の廃墟からは処分された{複製体|クローン}が大量に発見された。そりゃあもう大騒ぎになったもんじゃ」,"""And after that, a great number of clones that had been disposed of were found in the ruins of the facility. My, what an uproar that was.""",
+289,line,老人,「もっとも、その事件は公にはなっておらんようじゃがの」,"""Though it seems that the incident was never made public.""",
+290,line,カンナ,「……」,"""...""",
+291,line,ユーリ,「兄貴、やっぱり眉唾だって。相手にすることないよ」,"""Aniki, this really sounds fishy. You don't have to listen to them.""",
+292,line,蒼,「だけどな……」,"""But...""",
+293,line,老人,「気になるなら、行ってみりゃあいい。何も残ってはおらんと思うがの」,"""If it bothers you, go and see for yourself. I do not think that there is anything left, though.""",
+294,line,,老人は村の一方を指さす。,The old man points to one side of the village.,
+295,line,老人,「どのみちワシらには関係ないことじゃ。くれぐれも、この村を巻き込んでくれるなよ？」,"""Either way, it has nothing to do with us. Do not drag this village into it, whatever you do, you hear?""",
+297,line,,それだけ言い残し、老人たちは去っていった。,"With only those words, the old people went away.",
+301,line,,老人の指差した方向に足を運ぶと、そこには廃墟と化した施設が建っていた。,"When we went in the direction that the old man had pointed, a facility that had fallen into ruin stood there.",
+302,line,,おそらくこれが老人の言っていた違法な{複製体|クローン}施設だろう。,This is probably the illegal clone facility that the old man had told us about.,
+303,line,,月日の経過と何者かによる破壊行為のせいか、門は半ば瓦礫と化している。,"Whether it's from the passing of time or from someone's destruction, the gate has half turned into rubble.",
+304,line,,そこに近づくと、網膜に統合政府による立ち入り禁止の警告文が表示された。,"When I go near it, a warning from the Global Union that entry is prohibited was displayed on my retina.",
+305,line,蒼,「こんな廃墟に統合政府の規制……？」,"""A restriction by the Global Union for ruins like this...?""",
+306,line,,やはりここには何かあるのか？,So there really is something here?,
+307,line,ユーリ,「兄貴、ホントにこんなところに入る気なの？」,"""Aniki, do you really mean to go into a place like this?""",
+308,line,ユーリ,「ほら、爺さんのホラ話かもしれないし、本当にそんな施設だったとしても、この様子じゃ何もないって」,"""Look, it might just be that old guy's tall tale, and even if it really was a facility like that, from the looks of it, there's nothing here.""",
+309,line,,そうかもしれない。しかし、それでも俺はここを探ってみる気になっていた。,"That may be so. But even so, I had come to feel like searching this place.",
+310,line,カンナ,「こっちから入れそう」,"""It looks like we can get in from here.""",
+311,line,ユーリ,「ちょっとカンナ！　この裏切り者！」,"""Hey, Kanna! You traitor!""",
+312,line,カンナ,「私もここに興味あり。何か残ってるなら見てみたい」,"""I'm interested in this place, too. If there's something left, I want to see it.""",
+314,line,,カンナは壊れた柵の隙間から中に入っていった。,Kanna went inside through a gap in the broken fence.,
+315,line,,俺がその後に続くと、ユーリも渋々ついてくる。,"I follow after her, and Yuri reluctantly comes along, too.",
+317,line,,俺たちは荒廃した通路を歩いて行く。,We walk down a dilapidated corridor.,
+318,line,,廃墟の通路は幽霊屋敷のような不気味な雰囲気が漂っている。,"The corridor of the ruins has an eerie atmosphere, like a haunted house.",
+319,line,,あちらこちらに弾痕や焦げ目が見える。廊下が所々黒ずんでいるのは流血の痕跡かもしれない。,I can see bullet holes and scorch marks here and there. The dark patches on the floor may be traces of bloodshed.,
+320,line,,少なくとも、この施設が何者かの襲撃を受けたというのは事実のようだ。,"It seems to be a fact, at least, that someone attacked this facility.",
+321,line,カンナ,「穴……」,"""A hole...""",
+322,line,,窓から裏庭に目を向けると、そこには大きな陥没穴がぽっかりと地面に口を開いていた。,"When I look out of the window at the backyard, there was a big crater gaping in the ground.",
+323,line,蒼,「……何か大きな設備を爆破した跡のようだな」,"""...It looks like the mark of some big equipment that was blown up.""",
+324,line,,もしかすると、{複製体|クローン}製造のためのアセンブラ・プラントがそこにあったのかもしれない。,There may have been an assembler plant for making clones there.,
+325,line,ユーリ,「……」,"""...""",
+326,line,,先ほどから、ユーリは黙りこんでいる。,Yuri has been silent for a while now.,
+327,line,,この村に来てから乗り気ではなかったが、施設に入ってからは憂鬱さすら感じられる。,"She hadn't been keen on this ever since we came to this village, but since we entered the facility, she even seems depressed.",
+328,line,カンナ,「端末発見」,"""Terminal found.""",
+329,line,,見れば通路の壁際に、{神経挿入子|ニューロジャック}の端末があった。,I looked and saw that there was a terminal for neurojacks by the wall of the corridor.,
+330,line,,カンナは埃まみれの{端末|コンソール}に近寄り、調べる。,Kanna walks up to the dust-covered console and examines it.,
+332,line,カンナ,「この施設、周囲から孤立したローカルネットが存在してる」,"""There's a local net in this facility that's isolated from its surroundings.""",
+333,line,カンナ,「しかもまだ生きてる。多分、ここを破壊した人間は存在を知らなかった。ここなら何か残ってるかも」,"""And it's still alive. The ones who destroyed this place probably didn't know that it exists. There might be something left in here.""",
+334,line,ユーリ,「……どうするの、兄貴？」,"""...What'll you do, aniki?""",
+336,line,,一瞬、躊躇するも、すぐに決意してケーブルを手に取る。,"I hesitate for a moment, but make up my mind right away and pick up a cable.",
+337,line,蒼,「やるしかないだろう。俺の出自に関わっているかもしれないんだ」,"""I guess we have to do it. It might have something to do with where I come from.""",
+338,line,,ここまで来れば、俺が{被造子|ＤＣ}という事実は素直に受け止めた方がいい。,"Now that we've come this far, I'd better honestly accept the fact that I'm a Designer's Child.",
+339,line,,……おそらく俺はここで生まれたのだ。,...I was probably born here.,
+340,line,,この施設を破壊した者が誰なのかはわからないが、目的は研究内容と証拠の隠滅だろう。,"I don't know who destroyed this facility, but their purpose must have been to destroy the research and the evidence.",
+341,line,,だが、ネットが生きているなら、何かが残っている可能性はある。,"But if the net is alive, there's a possibility that something is left.",
+342,line,,俺たちが危険を冒してここにやって来たのは、俺自身の秘密を曝くこと。,The reason that we came here despite the danger was to uncover my own secret.,
+343,line,,そして、この施設に隠された真実を解き明かせば、俺はカトウに植え付けられた『呪い』を克服できるかもしれない。,"And if we find out the truth that is hidden in this facility, I might be able to overcome the 'curse' that Katou planted in me.",
+344,line,ユーリ,「……{1}わかった」,"""...{1}All right.""",
+345,line,,ユーリもケーブルを取り出す。,"Yuri takes out a cable, too.",
+346,line,ユーリ,「覚悟を決めた。あたしも付き合うよ」,"""I've made up my mind. I'll go with you.""",
+347,line,,ユーリは端末にケーブルを接続し、カンナの{仕掛け|ハッキング}をサポートする。,Yuri connects the cable to the terminal and supports Kanna's hacking.,
+348,line,,さすがに二人とも、こういう{仕掛け|ハック}はお手のものだ。とても初めての施設を相手にしているとは思えない。,This kind of hacking really is second nature to both of them. I can hardly believe that they're dealing with a facility for the first time.,
+349,line,カンナ,「……準備完了」,"""...Ready.""",
+352,line,,俺とユーリは並んで廊下に座り込むと、{没入|ダイブ}した。,Yuri and I sat down side by side in the corridor and dived.,
+354,line,,俺たちはローカルネットへの{没入|ダイブ}に成功した。,We succeeded in diving into the local net.,
+355,line,蒼,「{孤立|スタンドアローン}の割には大規模な構造体だな？」,"""That's a pretty large-scale structure for a standalone one, isn't it?""",
+356,line,カンナ,《元は外部に繋がっていた形跡もある。存在を隠すため、無理矢理に切り離したと推測》,"《There are traces that it was once connected to the outside, too. I guess that they cut it off by force to hide that it exists.》",
+357,line,,カンナが{現実|リアル}から、俺の疑問に答えてくる。,Kanna answers my question from reality.,
+358,line,蒼,「なるほど……,"""I see...",
+359,continued,蒼,しかし、それにしても随分と荒廃しているな」,"But even so, it's really dilapidated.""",
+360,line,,周囲は{現実|リアル}と連動するような惨状だった。まるで、ここでも戦闘があったかのようだ。,"The surroundings were in a terrible state that matched reality. It's as if there had been a battle here, too.",
+361,line,ユーリ,「兄貴、気をつけた方がいいかも。なんだかきな臭い」,"""Aniki, maybe we'd better be careful. Something smells fishy.""",
+362,line,カンナ,《正解。センサーに敵影を発見》,《Correct. Enemy blips found on the sensors.》,
+363,line,蒼,「まさか……まだ、施設のセキュリティが生きてるのか？」,"""Don't tell me... the facility's security is still alive?""",
+364,line,カンナ,《わからない。{識別装置|ＩＦＦ}には反応なし……》,《I don't know. No response on the IFF...》,
+365,line,蒼,「ち……こんなところで、幽霊でもあるまいし……」,"""Tch... In a place like this, it's not like they're ghosts or anything...""",
+366,line,,周囲の雰囲気から思わず出た自分の言葉にはっとする。,"I'm startled by my own words, which had slipped out because of the atmosphere around us.",
+368,line,フレイア,《あたしはね……{亡霊|ゲシュペンスト}を追ってここに来たんだ》,《You see... I came here chasing a ghost.》,
+369,line,フレイア,《三十年前の戦争後、天本はこの島から逃走した。そして、あたしが見つけた最後の足跡は十六年前、府嶽の奥地にある被造子密造施設にいたという事までだ》,"《After the war thirty years ago, Amamoto fled the island. The last trace of him I found was 16 years ago, at a facility in Fugaku's backlands that secretly made Designer's Children.》",
+370,line,フレイア,《亡霊絡みの事件ってのは結構あちこちで起こっていてね。あたしはそれを追って、何年もずっと戦い続けてきた》,"《Incidents involving ghosts have been happening all over the place, see. I've been chasing them and fighting the whole time, for years and years.》",
+371,line,,フレイア中尉の言葉が頭をよぎる。,Lieutenant Freja's words cross my mind.,
+372,line,,府嶽奥地の被造子密造施設……まさかとは思うが……。,"A facility in Fugaku's backlands that secretly made Designer's Children... It can't be, but...",
+373,line,ユーリ,「来るよ、兄貴！カンナ以上の引きこもりだ。穏便に話し合いとはいきそうにないね！」,"""Here they come, aniki! They're even worse shut-ins than Kanna. Doesn't look like we can talk this over peacefully!""",
+374,line,,鉄塊が地面を揺らし、俺たちを威圧する。,A mass of iron shakes the ground and overawes us.,
+375,line,,ウイルスか、{仮想空間|サイバースペース}にいる亡霊か……何者であろうとも邪魔されるわけにはいかない。,"Viruses, or ghosts in cyberspace... Whatever they are, we can't let them get in our way.",
+376,line,,ウイルスは破壊されてもなお、ビクビクと生き物のように蠢いていた。,"Even after they had been destroyed, the viruses were twitching and squirming like living things.",
+377,line,,金属の器官が脈打って、ゆっくりと再生しているのが見える。,I can see their metal organs pulsing and slowly regenerating.,
+378,line,蒼,「何なんだ……こいつら……？」,"""What are they... these things...?""",
+379,line,,俺たちは重火器を撃ち込んで、残骸を四散させる。,We fire heavy weapons into them and scatter the wreckage.,
+381,line,蒼,「これだけ壊せば、大丈夫か……ここはあまり長居はしない方が良さそうだな」,"""If we've destroyed them this much, it should be all right... I guess we'd better not stay here for long.""",
+382,line,ユーリ,「だね。カンナ、データベースの場所はわかる？」,"""Yeah. Kanna, do you know where the database is?""",
+383,line,カンナ,《たぶん正面の入口に入ってすぐ。今の内に行って》,《Probably right after you go in through the front entrance. Go while you can.》,
+388,line,,データベースは見てわかるほどに破壊されていた。,The database had been destroyed so badly that you could see it at a glance.,
+389,line,蒼,「この様子だと、データも残っていないかもしれないな……」,"""From the looks of it, there might not be any data left, either...""",
+391,line,,俺達は電子体に除装すると、端末に近づく。,We return to our avatars and approach the terminal.,
+392,line,カンナ,《念のためにサルベージを試す。伍長、手近な端末に触れて》,"《I'll try to salvage it, just in case. Corporal, touch the nearest terminal.》",
+393,line,蒼,「{了解|ヤー}。{1}ユーリ、お前も手伝ってくれ」,"""Roger.{1} Yuri, you help, too.""",
+394,line,ユーリ,「……」,"""...""",
+395,line,蒼,「ユーリ、どうした？何か気になるものでも……」,"""Yuri, what's wrong? Is something bothering you...?""",
+397,line,子供,（……おかえりなさい……）,(...Welcome back...),
+398,line,,ユーリの返事の代わりに、くぐもった子供の声が脳内に響いた。,"Instead of Yuri's answer, the muffled voice of a child rang out in my brain.",
+399,line,,いつからそこに居たのか、データベースには見知らぬ子供たちの生気のない電子体が佇んでいた。,"I don't know how long they had been there, but the lifeless avatars of unknown children were standing in the database.",
+402,line,ユーリ,「この子たち……どうして……？」,"""These kids... Why...?""",
+403,line,カンナ,《……？　ユーリ、何言ってるの？》,"《...? Yuri, what are you talking about?》",
+404,line,ユーリ,「何って……ここに子供たちが……」,"""What do you mean...? There are kids here...""",
+405,line,カンナ,《ユーリがおかしくなった。憐れ……》,《Yuri's gone crazy. How pitiful...》,
+406,line,蒼,「おい、カンナこそ何を言ってるんだ？ここにいる子供たちが見えないのか？」,"""Hey, what are you talking about, Kanna? Can't you see the children here?""",
+407,line,カンナ,《……伍長まで？子供なんて見えないし、電子体の反応もない》,"《...You, too, corporal? I can't see any children, and there are no readings of avatars, either.》",
+408,line,,言われてぞっとする。,A shudder runs through me at her words.,
+409,line,,慌ててセンサーを確認すると確かに目の前にいるはずの子供たちの反応はそこに映っていない。,"When I hurriedly check the sensors, the children who should be right in front of us really don't show up there.",
+410,line,子供,（ねえ、遊ぼうよ、ユーリちゃん？）,"(Hey, let's play, Yuri-chan?)",
+411,line,,子供たちが、ふらふらとユーリの方に歩きだす。,The children begin to totter toward Yuri.,
+412,line,ユーリ,「う……,"""Uh...",
+413,continued,ユーリ,うわぁああああ！,Uwaaaaah!,
+414,continued,ユーリ,"　来るな、{1}来るなよっ！」","Stay away,{1} stay away from me!""",
+415,line,,ユーリの叫びとともに、子供たちの姿がふっと消滅した。,"Together with Yuri's scream, the children suddenly vanished.",
+417,line,,それと入れ違うように、どこからともなくシュミクラムが現れる。,"As if to take their place, simulacrums appear from out of nowhere.",
+418,line,蒼,「くっ！　ユーリ、{移行|シフト}しろ！」,"""Ngh! Yuri, shift!""",
+424,line,蒼,「ふう……カンナ、もう敵はいないか？」,"""Phew... Kanna, are there no more enemies?""",
+425,line,カンナ,《たぶん。とにかくサルベージを急ぐ》,"《Probably. Anyway, I'll hurry with the salvage.》",
+426,line,蒼,「ああ、頼む」,"""Yeah, please.""",
+427,line,,俺たちは再び電子体に戻り、{端末|コンソール}に触れた。,We returned to our avatars again and touched the console.,
+428,line,,待っていると、ほどなくしてカンナが声をあげる。,"We wait, and before long, Kanna speaks up.",
+429,line,カンナ,《解析完了……》,《Analysis complete...》,
+430,line,ユーリ,「兄貴を助ける方法は見つかったの？」,"""Did you find a way to save aniki?""",
+431,line,カンナ,《違う。でも、記録映像らしいデータが残ってた……》,《No. But there was some data left that seems to be recorded video...》,
+432,line,蒼,「映像か……カンナ、すぐに見られるか？」,"""Video, huh...? Kanna, can we watch it right away?""",
+433,line,カンナ,《問題ない》,《No problem.》,
+434,line,ユーリ,「兄貴、今はそんな状況じゃ……」,"""Aniki, this is no time for...""",
+435,line,蒼,「いや、直接有用なデータでなくても、何か俺にかかわる映像があるかもしれないだろ？」,"""No, even if it's not directly useful data, there might be some video that has to do with me, right?""",
+436,line,カンナ,《共有した。再生する》,《I've shared it. I'm playing it.》,
+439,line,,視野に重なるように、何かの映像が網膜に映し出される。,"Some kind of video is projected on my retina, overlapping with my field of vision.",
+440,line,,どうやら、この施設の中の研究室らしい。,It seems to be a laboratory inside this facility.,
+441,line,,部屋の中央にある培養層がクローズアップされて、その中に漂う少年の姿が見えた。,"There was a close-up of the culture tank in the middle of the room, and I could see a boy floating in it.",
+445,line,,まだ幼い少年の顔には見覚えがある。,I've seen the face of that young boy before.,
+446,line,蒼,「これは……俺なのか？」,"""This is... me?""",
+447,line,,これは何をされているんだ？培養層の中の幼い少年は眠ったように動かない。,"What are they doing to me? The young boy in the culture tank doesn't move, as if he were asleep.",
+451,line,蒼,「あ……」,"""Ah...""",
+452,line,,映像が切り替わり、俺は思わず声が漏れる。,"The video changes, and my voice slips out in spite of myself.",
+453,line,,映し出されたのは、懐かしい景色。俺の記憶にある、故郷の風景だった。,"It showed a scene that I'd missed. It was the scenery of my hometown, just as it is in my memory.",
+454,line,,映像の中では、先ほどの少年……俺が元気に草原を走り回っていた。,"In the video, the boy from before... I was running energetically around the grasslands.",
+455,line,,『俺』は画面外の誰かに呼び掛け、手まねきしている。,'I' call out to someone outside the picture and beckon to them.,
+456,line,,するとその呼びかけに答えるように、映像に一人の少女が映り込んでくる。,"Then, as if to answer that call, a girl comes into the video.",
+457,line,,それは間違いなく{幼馴染|みさき}だった。,"It was, without a doubt, Misaki.",
+458,line,,俺の記憶がすべて間違っていたわけではない。この光景とみさきの存在は現実だったのだ。,So my memories weren't all wrong. This scene and Misaki had been real.,
+459,line,,その事実と、みさきの懐かしい姿に、胸が締め付けられる。,"At that fact, and at the sight of Misaki, whom I'd missed so much, my chest tightens.",
+460,line,,夢の中のおぼろげではないみさきを目にするのは、何年ぶりだろう。,"How many years has it been since I last saw Misaki, and not just vaguely in a dream?",
+461,line,,みさきが優しく手を差し伸べ、俺がその手を握り返している。このまま村中を練り歩きながら、最後は二人で野原を駆け回るのだ。,"Misaki gently holds out her hand, and I grasp it. We'll walk all over the village like this, and in the end, the two of us will run around the fields.",
+462,line,,何度も夢で見るほど繰り返してきたかけがえのない日常だった。,"They were precious, ordinary days that had been repeated so often that I dream of them again and again.",
+463,line,ユーリ,「兄貴……もういいよ。もう止めよう？」,"""Aniki... That's enough. Let's stop this, okay?""",
+464,line,,なぜか、ユーリが映像を見続けることを止めてくる。,"For some reason, Yuri tells me to stop watching the video.",
+465,line,ユーリ,「だって……たぶん、この先は……！」,"""I mean... After this, there's probably...!""",
+467,line,蒼,「つっ……！」,"""Ow...!""",
+468,line,,突然、激しく頭が痛み出した。,"Suddenly, my head began to ache violently.",
+469,line,,そこで映像の中の景色に異変が起きた。,Then something strange happened to the scenery in the video.,
+472,line,,みさきが怯えた表情を浮かべ、次いで草原の一角から火の手があがる。,"A frightened look comes over Misaki's face, and then flames rise from one corner of the grasslands.",
+473,line,,火は瞬く間に草原を覆い尽くし、手を離した俺たちは、炎に巻かれて逃げまどう。,"In the blink of an eye, the fire covers the grasslands. Our hands part, and we run about trying to escape, surrounded by the flames.",
+474,line,,これは『あの日』の光景だ。,This is the scene of 'that day'.,
+475,line,,これ以上見てはいけない。そう思いながらも映像から目が離せない。,"I mustn't watch any more of this. I think so, but I can't take my eyes off the video.",
+478,line,,シュミクラムと電子体の兵士たちが現れ、俺達を追い詰めていく。,Simulacrums and soldiers in their avatars appear and corner us.,
+479,line,,やめろ、やめてくれ！,"Stop, please stop it!",
+480,line,,声にならない声をあげるが、記録映像は無慈悲にあの日の場面を再現していく。,"I let out a voiceless cry, but the recorded video mercilessly recreates the scenes of that day.",
+481,line,,そして、立ちつくす俺達のその前に、一人の巨漢の兵士が現れる。,"And before the two of us, who are standing stock-still, a giant of a soldier appears.",
+482,line,蒼,「……親父……？」,"""...Old man...?""",
+483,line,,見間違えようはない。全身義体のその姿は確かに親父、ヴィルヘルム中佐だった。,"There was no mistaking him. That figure with its full prosthetic body was certainly my old man, Lieutenant Colonel Wilhelm.",
+484,line,蒼,「そうか……俺は、この時、親父に助けられた……」,"""I see... So this was when my old man saved me...""",
+485,line,,記憶の隙間が、埋まったような気がした。,I felt as if a gap in my memory had been filled.,
+486,line,,しかし――。,But--,
+488,line,,次の瞬間、親父の腕がみさきの方に上げられた。,"The next moment, my old man's arm was raised toward Misaki.",
+489,line,,その手には物々しい大型の銃器が携えられている。,"In that hand, he's holding a large, threatening gun.",
+490,line,蒼,「そんな……まさか……」,"""No... It can't be...""",
+491,line,,見ている俺の前で、親父の手にした銃器が火をふく。,"Before my eyes, the gun in my old man's hand spits fire.",
+493,line,,みさきは瞬く間に蜂の巣にされ……その向こうで絶叫する幼い俺の姿が見えた。,"In the blink of an eye, Misaki is riddled with bullets... and beyond her, I saw my young self screaming.",
+494,line,ユーリ,「カンナ、もういいよ……この不愉快な映像をとっとと止めて……」,"""Kanna, that's enough... Stop this disgusting video already...""",
+495,line,カンナ,《分かった……》,《All right...》,
+496,line,,ユーリが何か言っている。,Yuri is saying something.,
+497,line,,だけど、俺は映像から目が離せなくなっていた。,But I couldn't take my eyes off the video anymore.,
+498,line,カンナ,《あ、あれ……？》,《H-Huh...?》,
+499,line,,映像が停止したかと思うと、高速で逆再生し、画面に再び平和な光景が映し出される。,"Just when I think that the video has stopped, it plays backward at high speed, and the peaceful scene is shown on the screen again.",
+500,line,,しかし先ほどとは何かが違っていた。,But something was different from before.,
+502,line,,……先ほど映像の中の俺を見ていたはずのみさきが、カメラ目線を向けている？,"...Misaki, who should have been looking at me inside the video, is looking at the camera?",
+503,line,,いや、これは俺を見ているのか？まるで俺がここにいるのに気付いたかのように……。,"No, is she looking at me? As if she had noticed that I'm here...",
+504,line,,ありえない。これは記録映像なのだ。,That's impossible. This is a recorded video.,
+505,line,,みさきが不意にカメラの方に近づいてきたかと思うと、あきらかにこちらに向かって微笑みかけてくる。,"Misaki suddenly comes closer to the camera and, clearly turned toward me, gives me a smile.",
+506,line,,そして、口を開き、俺に向かって何か語りかけようと――,"And then she opens her mouth, and just as she's about to say something to me--",
+508,line,？？？,「ダメぇぇぇぇぇぇぇぇぇぇぇぇぇっ！！」,"""Nooooooooooooo!!""",
+510,line,蒼,「な、何が起こっ……,"""W-What's happen...",
+511,continued,蒼,くっ……」,"Ngh...""",
+514,line,,気がつくと、俺は{現実|リアル}に戻っていた。,"When I came to, I was back in reality.",
+515,line,,強烈な不快感と目眩が同時に襲ってきて、耐えきれずに倒れ込んでしまう。,"A violent discomfort and dizziness come over me at the same time, and I can't bear it and collapse.",
+516,line,,俺は{強制離脱|アボート}したのか？最後に妖精の声が聞こえたようだったが……。,"Did I abort? I thought that I'd heard the Fairy's voice at the end, but...",
+517,line,カンナ,「伍長……」,"""Corporal...""",
+518,line,,カンナが声をかけてくる。珍しく俺を心配そうな目で見ている。,"Kanna speaks to me. She's looking at me with worried eyes, which is rare for her.",
+519,line,カンナ,「何が、あったの？」,"""What happened?""",
+520,line,蒼,「……あいつが俺に話しかけてこようとした。最初に再生した時はあんな場面はなかったはずだ」,"""...She was about to talk to me. When you played it the first time, there shouldn't have been any scene like that.""",
+521,line,蒼,「あの映像はいったい何なんだ……」,"""What on earth was that video...?""",
+522,line,カンナ,「どういう意味か分からない」,"""I don't understand what you mean.""",
+523,line,,すると、カンナは怪訝そうな目で見つめてきた。,And Kanna gazed at me with dubious eyes.,
+524,line,カンナ,「確かに一瞬バグったけど……」,"""It's true that it glitched for a moment, but...""",
+525,line,カンナ,「映像はずっと前に止まっていたのに、あなたは一人で何かを見つめていた」,"""The video had stopped long before, but you were gazing at something, all by yourself.""",
+526,line,蒼,「な……」,"""What...""",
+527,line,,あれは俺だけが見た幻覚だったのか？,Was that a hallucination that only I had seen?,
+528,line,,だけど、あの生々しさはいったい……あの{仮想空間|ネット}で何が起こったんだ……。,But it was so vivid. What on earth... What happened on that net...?,
+529,line,ユーリ,「兄貴には、何か見えたんだね？」,"""You saw something, didn't you, aniki?""",
+530,line,,ユーリの声が聞こえた。,I heard Yuri's voice.,
+531,line,,ユーリも{離脱|ログアウト}したらしい。体を起こしながら、俺の方を見つめている。,"It seems that Yuri has logged out, too. She's sitting up and gazing at me.",
+532,line,蒼,「ああ……{強制離脱|アボート}寸前にみさきの声が聞こえたような気がする……『あなたが何者なのか思い出して……』って……」,"""Yeah... I have the feeling that I heard Misaki's voice right before the abort... Saying, 'Remember who you are...'""",
+533,line,ユーリ,「それで……何か思い出した？」,"""So... did you remember anything?""",
+534,line,蒼,「いや、まだ何も……その前に{強制離脱|アボート}したからな……」,"""No, nothing yet... I aborted before that...""",
+535,line,ユーリ,「まだ思い出していないんだ……だったら……」,"""So you haven't remembered yet... In that case...""",
+536,line,,やけに沈んだ声だった。,Her voice was awfully subdued.,
+537,line,,ユーリはいつになく表情を曇らせて、まるで世界の終わりが来たようだった。,"Yuri's face was cloudy like never before, as if the end of the world had come.",
+538,line,,今も吐き気を堪えている俺には考える余裕がない。,I'm still holding back my nausea and don't have the composure to think.,
+539,line,,ユーリの手に握られた物を見るまでは。,Not until I see what Yuri is holding in her hand.,
+541,line,ユーリ,「――思い出す前に、あたしが殺してあげる」,"""--Before you remember, I'll kill you.""",
+542,line,,状況を理解するまで数秒を要した。,It took me several seconds to understand the situation.,
+543,line,,ユーリの手には拳銃が握られていた。そして、その銃口は俺の体の中心に向けられている。,There was a pistol in Yuri's hand. And its muzzle is pointed at the center of my body.,
+544,line,,少しでも逃げる素振りを見せれば、俺の体に穴が空くだろう。,"If I made even the slightest move to run, there'd be a hole in my body.",
+545,line,,ああ、ずっと一緒にいたから分かる。,"Yeah, I know that because I've been with her the whole time.",
+546,line,,――ユーリは俺を殺すつもりだ。,--Yuri means to kill me.,
+547,line,カンナ,「ユーリ、何をしているの」,"""Yuri, what are you doing?""",
+548,line,ユーリ,「見て分かんないのかい？兄貴を撃とうとしてるんだよ」,"""Can't you tell by looking? I'm about to shoot aniki.""",
+549,line,カンナ,「できない事はやめた方がいい。あなたには撃てない……」,"""You'd better not try things that you can't do. You can't shoot...""",
+550,line,ユーリ,「うるさいな。カンナは黙っててよ」,"""Shut up. You keep quiet, Kanna.""",
+551,line,カンナ,「ユーリのために言っている。早くそれを下ろして……」,"""I'm saying it for your sake, Yuri. Put that down quickly...""",
+552,line,ユーリ,「だから、うるさいって……その口を閉じないと、あんたから先に撃つよ」,"""I said shut up... If you don't close that mouth, I'll shoot you first.""",
+553,line,,俺は肩を揺らすように呼吸して、できるだけ早く{強制離脱|アボート}による不調から復帰しようとしていた。,"Breathing so hard that my shoulders shook, I was trying to recover from the effects of the abort as quickly as possible.",
+554,line,,逃げるためではなく、話すために。,"Not to run away, but to talk.",
+555,line,,ユーリが本気になれば、銃を撃つまでもなく俺たちを殺せるんだから。,"If Yuri got serious, she could kill us without even firing a gun.",
+556,line,蒼,「本気、なんだな？」,"""You're serious, aren't you?""",
+557,line,ユーリ,「ああ、本気だよ」,"""Yeah, I'm serious.""",
+558,line,蒼,「理由を話してくれないのか？俺が原因なんだろ？」,"""Won't you tell me the reason? It's because of me, isn't it?""",
+559,line,ユーリ,「兄貴は悪くないよ……でもこれは、あたしの役目なんだ」,"""You're not to blame, aniki... But this is my role.""",
+560,line,カンナ,「なら、私が説明してあげる」,"""Then I'll explain it to you.""",
+561,line,,カンナが俺とユーリの間に割り込む。,Kanna steps in between Yuri and me.,
+562,line,カンナ,「伍長、ひとつ確認。映像に映っていた男の子はあなたに間違いない？」,"""Corporal, let me make sure of one thing. Was the boy in the video definitely you?""",
+563,line,蒼,「ああ、間違いなく俺だ。みさきとの映像も、記憶そのままで……」,"""Yeah, that was definitely me. The video with Misaki was just like my memory, too...""",
+564,line,カンナ,「じゃあ、やっぱり思った通り。……やっぱりあなたが『殻』だった」,"""Then it's just as I thought. ...You were the 'shell' after all.""",
+565,line,蒼,「……殻？」,"""...The shell?""",
+566,line,,カンナの口から聞き慣れない単語が出るが、話は先に進んでいく。,"I don't know what Kanna means by that word, but she goes on.",
+567,line,カンナ,「あなたはこの施設で、何かの目的のために造られた」,"""You were made in this facility, for some purpose.""",
+568,line,カンナ,「ユーリはそれを知っていた。だから、ここに来るのを止めようとしていた」,"""Yuri knew that. That's why she was trying to stop you from coming here.""",
+569,line,ユーリ,「そうだね……。兄貴には、何も知らないままでいてほしかった」,"""That's right... I wanted you to go on not knowing anything, aniki.""",
+570,line,ユーリ,「できればずっと馬鹿な事を言って、兄貴の世話を焼いていたかったよ」,"""If I could've, I'd have wanted to go on saying stupid things and taking care of you forever.""",
+571,line,ユーリ,「でも、こうなった以上あたしが片を付けなきゃ。……そう約束したんだから」,"""But now that it's come to this, I have to finish it. ...That's what I promised.""",
+572,line,蒼,「それはひょっとして、親父……ヴィルヘルム中佐との約束か？」,"""Did you maybe promise that to my old man... to Lieutenant Colonel Wilhelm?""",
+573,line,,ユーリがずっと以前から、俺の義妹として登録されていたことを思い出す。,I remember that Yuri had been registered as my adoptive sister since long before.,
+574,line,,やはり親父とユーリには関係があったのだ。,So there really was a connection between my old man and Yuri.,
+575,line,,親父がみさきを殺したという事実をユーリは知りながら、ずっと俺に隠してきたのか？,Did Yuri know the fact that my old man killed Misaki and hide it from me the whole time?,
+576,line,,そして、そのことを知った俺を殺そうというのか？それとも、他に俺を殺さなければならない理由があるのだろうか？,"And now that I know that, does she mean to kill me? Or is there some other reason why she has to kill me?",
+577,line,,ユーリは望んで殺そうとしているわけではないようだが、俺は銃口にさらされたままだ。,"It doesn't seem as if Yuri wants to kill me, but I'm still at gunpoint.",
+578,line,ユーリ,「カンナ、そこを退きな」,"""Kanna, get out of the way.""",
+579,line,カンナ,「退かない。撃ちたければ、あたしを撃てばいい」,"""I won't. If you want to shoot, shoot me.""",
+580,line,ユーリ,「何でだよ！あんたが、兄貴を庇う理由なんてないだろ！{1}」,"""Why!? You've got no reason to protect aniki!{1}""",
+581,line,カンナ,「理由はある。彼の死は私の存在意義を消す事……」,"""I do have a reason. His death would erase the meaning of my existence...""",
+582,line,カンナ,「わからない？私たちはおそらく伍長のための実験台。そのために、あなたも私もこの施設で生まれた」,"""Don't you understand? We were probably test subjects for the corporal. That's what both you and I were born for in this facility.""",
+583,line,蒼,「……何だって？」,"""...What?""",
+584,line,,ユーリとカンナがここで生まれた？確かに、二人は同じ養護施設の出身だとは聞いていたが……。,"Yuri and Kanna were born here? It's true that I'd heard that the two of them come from the same orphanage, but...",
+585,line,蒼,「本当なのか、ユーリ？二人がこの施設で生まれたって……」,"""Is that true, Yuri? That you two were born in this facility...""",
+586,line,ユーリ,「ああ、そうだよ……」,"""Yeah, it's true...""",
+587,line,蒼,「そんな頃からの腐れ縁だったわけか……どうやら、ずっと騙されてきたみたいだな」,"""So you two have been stuck with each other since back then... It looks like you've been deceiving me the whole time.""",
+588,line,ユーリ,「……」,"""...""",
+589,line,,沈黙が続く。,The silence goes on.,
+590,line,,ユーリは引き金に指をかけたまま、いつでも撃てる体勢を維持していた。,"With her finger still on the trigger, Yuri was keeping herself ready to shoot at any time.",
+591,line,,俺も、その場から一歩も動かず、ただ時間だけが過ぎていく。,"I don't move a single step, either, and only time passes.",
+592,line,蒼,「撃たないのか？」,"""Aren't you going to shoot?""",
+593,line,ユーリ,「兄貴こそ逃げないの？」,"""Aren't you gonna run, aniki?""",
+594,line,蒼,「逃げても無駄だと分かってるからな。ユーリなら一発で終わらせてくれるだろ？」,"""I know that it's no use running. You'll end it with one shot for me, won't you, Yuri?""",
+595,line,ユーリ,「こんな時にプレッシャーをかけないでよ。撃ち損ねたら大変なんだからさ」,"""Don't put pressure on me at a time like this. It'd be terrible if I missed.""",
+596,line,,銃口が体から額へと移動する。,The muzzle moves from my body to my forehead.,
+597,line,,至近距離で動かない的にも関わらず、ユーリの手は震えている。,"Even though I'm a target that isn't moving at point-blank range, Yuri's hand is shaking.",
+598,line,ユーリ,「くそっ……」,"""Damn it...""",
+599,line,ユーリ,「どうしてこんなことに……あたしは兄貴と一緒にいたかったのに……なんでこんな事をしなくちゃいけないんだよ……」,"""Why did it come to this...? I wanted to be with you, aniki... Why do I have to do something like this...?""",
+600,line,蒼,「ユーリが決めたことだ。俺に聞かれても困る」,"""You're the one who decided it, Yuri. I don't know what to tell you.""",
+601,line,ユーリ,「分かってる……そんなの分かってるさ……だけど……！」,"""I know... I know that... But...!""",
+602,line,蒼,「そんな顔をするな。俺は、お前に撃たれるのなら本望だよ」,"""Don't make a face like that. If you're the one who shoots me, I'll die happy.""",
+603,line,ユーリ,「……くっ……ぅ……」,"""...Ngh... uh...""",
+604,line,ユーリ,「うあぁああああああああああああああああっ！！」,"""Uwaaaaaaaaaaaaaaaaah!!""",
+609,line,蒼,「何だ！？　閃光弾か？」,"""What the!? A flash bomb?""",
+610,line,カンナ,「しまった……囲まれてる」,"""Damn... We're surrounded.""",
+611,line,,センサーを確認すると、俺たちのいる施設一帯はいつの間にか包囲されていた。,I check the sensors. The whole area around the facility had been surrounded without us noticing.,
+612,line,,光に目が眩む中、窓の外に施設の中に突入しようとしている兵士の姿が垣間見えた。,"Blinded by the light, I caught a glimpse of soldiers outside the window who were about to charge into the facility.",
+613,line,ユーリ,「……っ！　{1}よりにもよってこんな時に……{2}{3}二人とも逃げるよ！」,"""...!{1} At a time like this, of all times...{2}{3} Run, both of you!""",
+615,line,,ユーリが光の中に溶け込むように走り去った。,Yuri ran off as if she were melting into the light.,
+616,line,,俺たちもすぐさま動き、この場から逃げようとする。,"We, too, move right away and try to get out of here.",
+617,line,,――が。,--But...,
+620,line,兵士,「動くな！」,"""Don't move!""",
+621,line,,俺たちは気づくのが遅かった。,We had noticed it too late.,
+622,line,,ユーリの後を追うよりも早く突入してきた兵士に、小銃を突きつけられてしまう。,"Before we can go after Yuri, soldiers who had charged in point their rifles at us.",
+625,line,,光が収まると、すでにそこにユーリの姿はなかった。,"When the light faded, Yuri was already gone.",
+626,line,,兵士の通信の内容からして、この廃墟は既に包囲されているようだ。,"Judging from the soldiers' calls, these ruins already seem to be surrounded.",
+627,line,,だが、ユーリの{技能|スキル}なら逃げ切れるだろう。,"But with her skills, Yuri will probably get away.",
+628,line,カンナ,「なぜ笑う？」,"""Why are you smiling?""",
+629,line,蒼,「さあ、どうしてだろうな」,"""I wonder why.""",
+630,line,,ついさっき殺されかけた者の台詞じゃないが、一人逃げ切れただけでも運がよかったと言うしかない。,"It's not something that someone who was nearly killed just now should say, but I can only call it lucky that at least one of us got away.",
+631,line,兵士,「貴様、何をしている！」,"""You, what are you doing!?""",
+632,line,,カンナが{端末|コンソール}から離れようとした動きが兵士の気に障ったのかもしれない。,Maybe the soldier didn't like how Kanna moved to get away from the console.,
+633,line,,相手が銃床で殴りつけようとしたため、俺はカンナを庇うように立つ。,"He tried to hit her with the butt of his rifle, so I stand in front of Kanna to protect her.",
+635,line,,次の瞬間――。鈍い衝撃を受けて、俺は意識を失った。,The next moment-- I took a dull blow and lost consciousness.,
+636,notice,,セーブしますか？,Do you want to save?,
+637,radio,蒼,「こいつら、いったいどこにいたんだ！？」,"""Where on earth were these guys!?""",
+638,radio,カンナ,《ついさっきまでは、いなかったはず。急に現れた》,"《Until just now, they shouldn't have been there. They suddenly appeared.》",
+639,radio,カンナ,《それより、おかしい。そいつら、電子体の反応がない》,"《More importantly, it's strange. There are no readings of avatars from them.》",
+640,radio,蒼,「なんだって！？」,"""What!?""",
+641,radio,ユーリ,「電子体の反応のないシュミクラムって……。兄貴、まさかそれって……！？」,"""Simulacrums without any readings of avatars... Aniki, don't tell me that's...!?""",
+642,radio,蒼,「ああ、直翔を捕まえた時に現れたやつらと同じって事か！」,"""Yeah, the same as the ones who appeared when we caught Naoto!""",
+643,radio,ユーリ,「なんでこんなところに……ここは孤立した{仮想空間|サイバースペース}なんだろ！？」,"""Why are they in a place like this...? This is an isolated cyberspace, isn't it!?""",
+644,radio,蒼,「考えるのは後でいい。まずはこいつらを蹴散らしてからだ！」,"""We can think about that later. First, we scatter these guys!""",

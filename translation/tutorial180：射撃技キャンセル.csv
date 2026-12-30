@@ -1,0 +1,5 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+2,line,,射撃技は打撃技と違い、『弾を発射』すれば…,"Firearms differ from melee weapons. As soon as you've ""fired a shot""...",
+3,line,,別の兵装でキャンセル可能です。,you can cancel into another weapon.,
+4,line,,複数の弾を射出する射撃技の場合は…,With firearms that shoot several bullets...,
+5,line,,キャンセルするタイミングが早いと発射される弾が少なくなってしまいます。連打すればいいという訳ではありません。,canceling too early means fewer bullets are fired. Mashing the buttons isn't always the answer.,

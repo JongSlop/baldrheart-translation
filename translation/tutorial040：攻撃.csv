@@ -1,0 +1,6 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+2,line,,攻撃にはＡボタン、Ｂボタン、Ｃボタン…３つのボタンを使用します。,"You attack with three buttons: A, B and C.",
+3,line,,ボタンを押すと…,When you press a button...,
+4,continued,,ボタンに対応した兵装が出ます。,the weapon set to that button comes out.,
+5,continued,,敵に上手く攻撃を当てて下さい。,Try to land your attacks on the enemy.,
+6,line,,使いたい兵装は装備画面で自由に変更できます。,You can freely change which weapons you use in the Equipment menu.,

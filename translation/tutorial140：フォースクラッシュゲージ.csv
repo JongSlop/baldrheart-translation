@@ -1,0 +1,9 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+2,line,,画面左上にあるゲージがフォースクラッシュゲージです。,The gauge at the top left of the screen is the Force Crash Gauge.,
+3,line,,このゲージは超強力な兵装を出す為に必要になるゲージです。,You need it to use extremely powerful weapons.,
+4,line,,フォースクラッシュゲージの増やし方はいくつかあります。,There are several ways to fill the Force Crash Gauge.,
+5,line,,『攻撃を出す』空振りしてもわずかですが増えます。,"""Attack"": It goes up slightly even if you miss.",
+6,line,,『攻撃を当てる』最も増えやすい手段です。ダメージが大きいほど増える量も多くなります。,"""Land an attack"": This is the best way to fill it. The more damage you deal, the more it goes up.",
+7,line,,コンボで多くの兵装を繋げると、増える量は後に出した兵装ほど飛躍的に上昇します。,"When you link many weapons in a combo, the later ones fill the gauge dramatically faster.",
+8,line,,手っ取り早くフォースクラッシュゲージを溜めたければコンボを決めましょう！,"If you want to fill the Force Crash Gauge quickly, go for combos!",
+9,line,,『攻撃を食らう』攻撃を食らってもわずかに増えます。ダメージが大きいほど増える量も多くなります。,"""Take a hit"": It also goes up slightly when you're hit. The more damage you take, the more it goes up.",

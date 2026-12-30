@@ -1,0 +1,184 @@
+﻿Where,Japanese,English,Notes
+zako003f mech,カスール,Casur,Official: CASUR
+zako003f description,府嶽のエリート部隊である「チャウグナル」の中でも一部のパイロットのみ使用することが許された特別な機体です。最大の特徴はその手に持っているハンマーで接近戦での打撃に使えるだけでなく、地面を叩いた衝撃波によって自分が設置した地雷や機雷を意図的に起爆することが出来ます。,"A special unit that only some pilots in Chaugnar, Fugaku's elite unit, may use. Its main feature is the hammer it holds, which not only strikes at close range but can also pound the ground, using the shockwave to set off its own landmines and floating mines deliberately.",
+zako001a mech,メッサー,Messer,Official: MESSER
+zako001a description,遠距離支援型の汎用シュミクラムで、ミサイル攻撃がメインです。リサーチミサイルの他、ジャンプして空中からミサイルを発射してきます。,"A general-purpose simulacrum for long-range support that mainly uses missiles. Besides Search Missiles, it also jumps and fires missiles from the air.",
+sou mech,シュベルティーガ,Schwertiger,Official: SCHWERTIGER
+sou pilot,瀧沢 蒼,Takizawa Sou,Official: SOU TAKIZAWA
+sou description,現在は製造されていないシュミクラムで、蒼独自のカスタマイズを施しています。傭兵になるのを反対していたヴィルヘルムに隠れて入手したものですが、その入手経緯にヴィルヘルムが絡んでいる事を蒼は知りません。重症を負った際に兵装システムが使えなくなりましたが妖精の助けを借りて戦場に赴きます。,"A simulacrum no longer made, customized by Sou. Sou got it behind the back of Wilhelm, who was against Sou becoming a mercenary, unaware that Wilhelm had a hand in it. Its weapon system stopped working when Sou was badly wounded, but Sou returns to battle with Fairy's help.",
+zako128d mech,YM-46型航空電艦,YM-46 Battleship,Official: YM-46
+zako128d description,FS-00型巡電脳艦と同系統のウィルスで、主砲や移動しながら行う巡航射撃など遠距離で力を発揮する攻撃を多く備えています。その中でも周囲に展開されるビットは威力こそ低いですが、攻撃の妨害されやすいため、防御兵装による対策も視野に入れておく必要があります。,"A virus of the same line as the FS-00 Cyber Cruiser, with many attacks that shine at long range, such as its main gun and bombardment on the move. The bits it deploys around itself are weak, but they easily interrupt your attacks, so consider defensive weapons as a countermeasure.",
+zako109b mech,マシャド,Machado,Official: MACHADO
+zako109b description,標的に接近し、両肩に取り付けられた刃部分で攻撃してくるウイルスです。接近手段はどれも直線的なものですが、上空にいても飛び掛ってきます。また、自機の熱量が下がり始めると長い距離をスライディングで突進してくるので気を抜く暇がありません。,"A virus that closes in on its target and attacks with the blades on its shoulders. Its approaches are all in straight lines, but it will leap at you even in midair. It also slides in from far away when your heat starts to drop, so you can't let your guard down.",
+zako124b mech,グランブラ,Grandbras,Official: GRANDBRAS
+zako124b description,工業用シュミクラムを戦闘用に転用しており、攻撃全般がショベルによる打撃です。大振りですが、当たると大ダメージになりかねないので空振りを誘うのが得策です。強くなると地面を掘り返すようになります。,"An industrial simulacrum converted for combat. All its attacks are blows with its shovel. They are wide swings, but can do heavy damage if they hit, so it's best to bait it into missing. When it gets stronger, it starts digging up the ground.",
+motoki mech,シナツヒコ,Shinatsuhiko,Official: SHINATSUHIKO
+motoki pilot,岩永 礎,Iwanaga Motoki,Official: MOTOKI IWANAGA
+motoki description,両肩に搭載されたジェットエンジンが特徴の可変型シュミクラム。ジェットエンジンを利用した各種吸い込み攻撃、飛行形態に変形しての空中攻撃など、どれも豪快です。熱量に依存する攻撃が多く、常に多くの熱が蓄積しがちなので、装甲をブチ破る事ができればダメージは通りやすいです。,"A transforming simulacrum known for the jet engines on its shoulders. Its suction attacks using the engines and its aerial attacks in flight mode are all spectacular. Many of its attacks depend on heat, and it tends to build up a lot of it, so damage gets through easily once you break its armor.",
+nagi mech,貴白,Edelweiss,Official: EDEL WEISS
+nagi pilot,鈴宮 凪,Suzumiya Nagi,Official: NAGI SUZUMIYA
+nagi description,『大理石でできた騎士の彫像』と例えられるほどの、美しいシュミクラム。盾で攻撃を防ぐとトリオンと呼ばれる光球を生成し、特定の行動時に溜まったトリオンを解放して戦います。また、時々カウンター攻撃を狙ってくるので迂闊に攻撃すると反撃されてしまいます。,"A simulacrum so beautiful it is likened to ""a statue of a knight carved from marble"". Blocking attacks with its shield creates orbs of light called Trions, which it releases during certain actions. It sometimes goes for counterattacks too, so careless attacks will be turned against you.",
+zako026a mech,メタルカーゴ,Metal Cargo,Official: METAL CARGO
+zako026a description,遠距離支援型の小型ウイルス。常に距離を取り、上空にミサイルを撃ち上げてきます。手前に落ちるミサイルは接近を妨害する効果があり、単発のミサイルは高高度から標的に落下してきます。,"A small virus for long-range support. It always keeps its distance and launches missiles into the sky. The missiles that fall in front of it hinder your approach, while the single missiles drop on their target from high altitude.",
+zako643b mech,オイルダラー,Oildollar,Official: OILDOLLAR
+zako643b description,機体からオイルが漏れ続ける奇妙なウイルス。攻撃をするとオイルがぶちまけられ、そのオイルに触れると滑るようになってしまいます。火炎放射でオイルに引火させて吹き飛ばしてもきますが、よく自分も巻き込まれるのはご愛嬌です。,"A strange virus that constantly leaks oil. Attacking it splashes oil around, and touching the oil makes you slip. It also uses a flamethrower to light the oil and blow you away, but part of its charm is that it often gets caught in the blast itself.",
+zako011c mech,シャドーラン,Shadow Run,Official: SHADOW RUN
+zako011c description,過去にとある部隊が用いていたといわれるシュミクラム。遠距離武装が無い為、近づいて両手の武器で斬りかかってくるのですが、攻撃前後の隙が大きいので脅威にはならないでしょう。,"A simulacrum said to have been used by a certain unit in the past. It has no long-range weapons, so it closes in and slashes with the weapons in both hands, but it's wide open before and after attacking, so it shouldn't be much of a threat.",
+zako203b mech,バルビツレート,Barbiturate,Official: BARBITURATE
+zako203b description,中～遠距離からの射撃が主力の多脚型ウイルス。ＨＰがある程度減るとジャンプ移動を始めて直進するエネルギー弾を発射してきます。接近すると有効な攻撃手段が無くなりますが、強くなると投げ技を仕掛けてくるので注意して下さい。,"A multi-legged virus that mainly shoots from mid to long range. When its health drops far enough, it starts jumping around and firing energy shots that fly straight. It has few effective attacks up close, but watch out, as it uses throws once it gets stronger.",
+zako641a mech,ガロ,Galo,Official: GALO
+zako641a description,府嶽も採用している一般的な警備用シュミクラムです。接近してからのパンチが主体で、たまに出すアッパー攻撃は装甲効果があります。意外と機動力があるので追い込まれやすいです。ごく稀に、なぜか逆立ちし始める事があります。,"A common security simulacrum also used by Fugaku. It mainly punches from up close, and the uppercut it sometimes throws has an armor effect. It's surprisingly mobile and can easily corner you. Very rarely, it starts doing a handstand for some reason.",
+zako127b mech,ネクリオ,Neclio,Official: NECLIO
+zako127b description,戦場での妨害に特化したシュミクラム。主に浮遊機雷による妨害がメインで、ヒットすると機体が大きく弾かれてしまいます。他の敵との連携で思わぬ被害を被るので最優先で倒したいところですが、迎撃手段も充実していて簡単には攻撃させてくれません。,"A simulacrum specialized in disrupting the battlefield. It mainly interferes with floating mines, which knock your unit far away when they hit. Working with other enemies it can cause unexpected damage, so you'll want to take it out first, but it has plenty of ways to intercept you and won't make it easy.",
+zako128c mech,FS-00型巡電脳艦,FS-00 Cruiser,Official: FS-00
+zako128c description,４本の腕に丸ノコを装備した大型のウイルス。図体に似合わず、丸ノコによる連撃を得意としていて、攻撃速度も速めです。強くなると連装砲を発射してくるようになり、遠距離戦にも対応してくるようになります。,"A large virus with circular saws on its four arms. Despite its size, it's good at chaining saw attacks together, and it attacks quickly too. When it gets stronger, it starts firing its twin guns and can handle long range as well.",
+zako208a mech,ハーミット,Hermit,Official: HERMIT
+zako208a description,ヤドカリ型のウイルスで、標的との距離によって戦法を変えてきます。距離が近い時は殻に身を包み装甲でガードしながら逃げます。距離が離れると殻を外し大量の爆弾を投げつけたり波動砲を発射してきます。,"A hermit crab virus that changes tactics with its distance from the target. Up close, it hides in its shell and flees while guarding with its armor. From afar, it removes the shell and throws lots of bombs or fires its wave cannon.",
+yuri mech,グレイムテール,Grimm Tail,Official: GRIMM TAIL
+yuri pilot,三納岸 ユーリ,Minagishi Yuri,Official: YURI MINAGISHI
+yuri description,ユーリは『ウツボカズラ（食虫植物）』という異名を持つスカウト。ダガーによる隙の無い素早い攻撃とエネルギーガンによる射撃が中心となります。回避からアサシンダガーを繰り出す攻撃を食らってしまうと、ブーストダッシュやサーチダッシュ中にじわじわとダメージを受けてしまいます。,"Yuri is a scout nicknamed ""Nepenthes"" (a carnivorous plant). Yuri mainly uses fast dagger attacks that leave few openings, and an energy gun for shooting. If you're hit by an Assassin Dagger out of a dodge, you'll slowly take damage during Boost Dashes and Surge Dashes.",
+zako602a mech,シスカイン,Syskine,Official: SYSKINE
+zako602a description,飛行型ウイルスで体にぶら下がった銃器による中距離攻撃で戦います。性能は高くなく、銃撃の攻撃力も貧弱なので、数で挑まれない限り脅威にはならないでしょう。強くなるとヒートチャージでライフルによる追撃も行います。,"A flying virus that fights at mid range with the gun hanging from its body. Its performance isn't high and its shots are weak, so it's no threat unless there are many of them. When it gets stronger, it also follows up with a Heat Charge rifle shot.",
+zako010b mech,ベルグハ,Bergha,Official: BERGHA
+zako010b description,多脚型でありながらバイク型に変形できる特殊なシュミクラムです。バイク状態では体当たり攻撃や、上空に逃げた場合はジャンプして襲い掛かってきます。素早い移動に惑わされないようにしましょう。,"A special simulacrum that has many legs but can turn into a bike. In bike mode it rams you, and jumps at you if you flee into the air. Don't let its quick movements throw you off.",
+zako028b mech,ナイトロダイク,Nitrodyke,Official: NIGHTRODIEKU
+zako028b description,正規には流通していない、無法者やゴロツキが好むシュミクラムです。パイプで殴りかかってくる荒っぽい戦法で、強くなるとヤンキー座りをするようになります。座っている時に近付くと強烈なパイプ攻撃で怯まされるので注意して下さい。,"A simulacrum favored by outlaws and thugs that isn't sold through official channels. It fights roughly, beating you with a pipe, and starts squatting like a delinquent when it gets stronger. Be careful, as going near it while it squats gets you staggered by a powerful pipe attack.",
+zako601b mech,ブルスート,Bursuit,Official: BURSUIT
+zako601b description,機体のブースターを器用に回転させて浮遊・突進を行う警備型ウイルス。海神がバイオ施設内で配備しています。直線的な突進攻撃が中心で、ヒットするとバウンドします。その場にいると複数回当たってしまうので、軸をずらして回避しましょう。,"A security virus that hovers and charges by skillfully spinning its boosters. Watatsumi deploys it in its bio facilities. It mostly charges in a straight line, and bounces when it hits. Staying put means getting hit several times, so step off its line to dodge.",
+zako206a mech,リヒテン＝ヴォルフ,Lichten Wolf,Official: RICHTEN WOLF
+zako206a description,ベオウルフで配備されている機体で、少数精鋭部隊だけにポテンシャルは高い性能を誇ります。兵装自体に華はありませんが、的確にコンボを狙ってきます。こちらの攻撃に対してスウェーバックナイフで迎撃してくる傾向があるので注意が必要です。,"A unit deployed by Beowulf. As fits a small elite unit, its potential is very high. Its weapons aren't flashy, but it goes for combos with precision. Be careful, as it tends to meet your attacks with a Swayback Knife.",
+zako602b mech,パラディン,Paladin,Official: PALADIN
+zako602b description,常に群れを成して現れ、シールドを張って味方を守るように設計されたウイルスです。シールドで防いだ後は、蓄積した熱を利用してヒートチャージ対応技で攻撃に転じてきます。この時が倒すチャンスでもあります。,"A virus that always appears in groups, designed to protect its allies with a shield. After blocking with the shield, it uses the heat it has stored to go on the attack with a Heat Charge move. This is also your chance to defeat it.",
+zako126a mech,ケルビム,Cherubim,Official: CHERUBIM
+zako126a description,伸びる両腕を使った接近戦とグラヴィティキャノンや設置型レーザーなどを用いた遠距離戦を行ってくるシュミクラムです。エアタックルは高度もサーチして当ててきますが、装甲はついていない為、うまく引きつけて返り討ちにして下さい。,"A simulacrum that fights up close with its two extending arms, and from afar with its Gravity Cannon, deployed lasers and more. Its Air Tackle even tracks your altitude, but has no armor, so lure it in and strike back.",
+freja mech,ストリリェーツ,Streljets,Official: STRJELJETS
+freja pilot,フレイア,Freja,Official: FREJA
+freja description,珍しい四足歩行型のシュミクラムで、ハルバードによる近接戦闘を好みます。また、自慢の脚を生かした豪快な蹴り技も得意で、特に背を向けている時に出すバックキックには気を付けて下さい。フォースクラッシュ『武幻剛乱舞』は蓄積熱量が多いと連撃が増え、凄まじい破壊力となるので注意して下さい。,"A rare four-legged simulacrum that prefers close combat with a halberd. It's also good at powerful kicks, so watch out for the Back Kick it uses when its back is turned. Its Force Crash, ""Phantom Fury Dance"", gains extra hits when it has a lot of heat and becomes terribly destructive.",
+zako101a mech,コパー,Copper,Official: COPPER
+zako101a description,旧型の汎用シュミクラム。性能は低いですが、タックルは移動距離が長く多段ヒットするので警戒が必要です。ハンドガン攻撃もチクチクと耐久力を削られるので意外と厄介。,"An old general-purpose simulacrum. Its performance is low, but its tackle covers a long distance and hits several times, so be wary. Its handgun also chips away at your health, making it a surprising nuisance.",
+zako004b mech,タダツネ,Tadatsune,Official: TADATSUNE
+zako004b description,スピアを用いた怒涛の攻撃を主体とするシュミクラム。スピアによる攻撃は連続で使用する事があり、1度攻撃を当てられてしまうと次々とダメージを受けてしまいます。特に移動しながらの高速スピア攻撃は速度があり追尾性能もあるため避けづらい攻撃となります。,"A simulacrum that mainly unleashes a storm of spear attacks. It can use its spear attacks in a row, so once one hits, you keep taking damage. Its high-speed spear attack on the move is especially hard to dodge, since it's fast and tracks you well.",
+tsukuyomi mech,桜火,Ouka,Official: OUKA
+tsukuyomi pilot,月詠,Tsukuyomi,Official: TSUKUYOMI
+tsukuyomi description,桜色のカラーリングに日本刀を携えたシュミクラム。甲華学装隊員、絢夜歌が愛用していたもので、月詠はこのシュミクラムの存在を覚えていませんが、それを全く感じさせない見事な動きを見せます。日本刀を抜刀してからの怒涛の連撃は、まさに鬼神。ＨＰが減ると抜刀からの攻撃バリエーションも増すのでさらに危険です。,"A cherry-colored simulacrum with a katana, once the favorite of Ayaka of the Kouka Academy Corps. Tsukuyomi doesn't remember it, but moves so brilliantly you'd never know. The storm of slashes after the sword is drawn is truly demonic, and it gains more attacks from the draw when its health drops.",
+zako203a mech,アーチャン,Urchin,Official: URCHIN
+zako203a description,数多くの対空兵器を実装した大型ウイルス。この機体がいる時にジャンプするのは非常に危険です。標的が空中にいると真下に潜り込んで対空兵器で撃ち落してくるからです。攻撃に対しては硬い殻で防御してから反撃してくるのでゴリ押しも通用しづらいです。,"A large virus fitted with many anti-air weapons. Jumping is very dangerous while it's around, because it slips right under airborne targets and shoots them down. It guards against attacks with its hard shell and then strikes back, so brute force doesn't work well either.",
+wilhelm mech,ゲシュテーバー,Gestoeber,Official: GESTOEBER
+wilhelm pilot,ヴィルヘルム,Wilhelm,Official: WILHELM
+wilhelm description,四足歩行型のシュミクラムで、変形する事でキャタピラ移動も可能になります。歩行時とキャタピラ時で攻撃内容が異なり、歩行時は誘導性能の高いミサイル、キャタピラ時は直線的ですが速度の速い砲撃を軸に攻撃します。,"A four-legged simulacrum that can transform to move on caterpillar tracks. Its attacks differ between the two modes: when walking, it relies on missiles that home in well, and on tracks, on shells that fly straight but fast.",
+zako201a mech,アイビーム,Eye Beam,Official: EYE BEAM
+zako201a description,空中浮遊型の警備ウイルスで、遠距離からのレーザー攻撃を仕掛けてきます。対空兵器がなければ当てづらい上、こちらが空中に飛ぶと叩き落そうと突っ込んできます。この突進を回避しても対空スプレッドで迎撃を試みてきます。,"A floating security virus that attacks with lasers from a distance. It's hard to hit without anti-air weapons, and if you take to the air, it charges in to knock you down. Even if you dodge the charge, it tries to intercept you with an anti-air spread.",
+zako026b mech,アントリオン,Antorion,Official: ANTORION
+zako026b description,ゴロゴロとでんぐり返りを繰り返す奇妙なウイルス。でんぐり返り中は方向転換ができないようで、直線状にいなければ脅威は減ります。強くなると、回避行動から突進攻撃を行うようになります。,"A strange virus that keeps rolling head over heels. It can't seem to change direction while rolling, so it's less of a threat if you stay out of its path. When it gets stronger, it starts charging at you after dodging.",
+nanaka_s mech,マキャベリア,Machiavelia,Official: MAKYABELIRE
+nanaka_s pilot,仲井 奈々夏,Nakai Nanaka,Official: NANAKA NAKAI
+nanaka_s description,屑鉄広場からサルベージした、骨董品レベルの旧型シュミクラム。機体名の由来は教えてくれないですが、博巳の話では少女マンガのお気に入りキャラの名前とのこと。突進技を中心にラッシュをかけられるのが、奈々夏も気に入っているようです。,"An old, antique-level simulacrum salvaged from Scrap Iron Plaza. Nanaka won't say where the name comes from, but according to Hiromi, it's the name of a favorite character from a girls' manga. Nanaka seems to like that it can rush enemies down with its charging moves.",
+misaki mech,みさき,Misaki,Official: MISAKI
+misaki description,リンカネーターと融合して顕現したみさきの姿。それはまさしく冥府の王のような禍々しさがあります。ＨＰが少なくなると攻撃のバリエーションが増えていきます。距離を取ったり上空に飛びすぎると呪いを放ってくる事も。みさきの上空に光が出現し、吸い込まれてしまうと冥府に連れて行かれてしまいます。,"Misaki's form after fusing with the Reincarnator, as ominous as a king of the underworld. Its attacks become more varied when its health gets low. It may cast curses if you keep your distance or fly too high. If the light above Misaki sucks you in, you'll be taken to the underworld.",
+zako015a mech,ハノマーグ,Hanomag,Official: HANOMAG
+zako015a description,ＧＯＡＴの標準的なシュミクラムで、ライフル攻撃を主体とします。ライフルは銃剣にもなっており突いて攻撃してきます。熟練者ともなるとスライディングから対空攻撃の連撃を駆使する為、要注意です。,"GOAT's standard simulacrum, which mainly attacks with its rifle. The rifle doubles as a bayonet, which it uses to stab at you. Watch out, as skilled pilots chain a slide into an anti-air attack.",
+zako205b mech,閃電,Senden,Official: SENDEN
+zako205b description,素早い動きで相手を翻弄し、両手に持ったナイフで切り裂いてくる忍者のようなシュミクラム。突進速度が速いので回避が困難な上、動きもトリッキーなので手を焼きます。熱が溜まるとヒートチャージ対応の突進技で回り込むように攻撃してきます。,"A ninja-like simulacrum that toys with its opponent using quick movements and slashes with the knives in both hands. It charges fast, making it hard to dodge, and its tricky movements are a handful. When its heat builds up, it circles around you with a Heat Charge charging move.",
+zako015c mech,菊理,Kukuri,Official: KUKURI
+zako015c pilot,甲華学園生,Kouka Student,Official: KOUKA STUDENT
+zako015c description,戦艦内部に遺棄されていた甲華学装隊のシュミクラム。白いカラーリングは汎用機体で、主に中～遠距離での戦闘を想定されて兵装が組まれています。突出した特長は無いものの射撃系は命中精度の高い兵装が多く着実に耐久力を削ってきます。,"A simulacrum of the Kouka Academy Corps that was abandoned inside a battleship. The white ones are general-purpose units, armed mainly for mid to long range combat. They have no outstanding strengths, but many of their guns are highly accurate and steadily wear down your health.",
+zako003d mech,ミラール,Muirear,Official: MUIREAR
+zako003d description,府嶽のエリート部隊である「チャウグナル」が利用するシュミクラムです。近距離ではショットガンや裏拳を利用した攻撃、遠距離ではマシンガンを利用した移動攻撃を仕掛けてきます。全般的に威力こそ低いですが、攻撃時の隙は少なく弾の発射速度もそれなりにあるため、立ち止まっていると狙い撃ちされてしまいます。,"A simulacrum used by Chaugnar, Fugaku's elite unit. Up close it attacks with a shotgun and backfists, and from afar it attacks on the move with a machine gun. It's weak overall, but leaves few openings when attacking and its shots are fairly fast, so you'll be picked off if you stand still.",
+zako208b mech,リーウー,Liwu,Official: LIWU
+zako208b description,巨大な爆弾を抱えた小型ウイルスで、このウイルスは爆弾を設置すると死亡します。設置された爆弾は、敵機が一定時間範囲内にいると起爆し大爆発を起こしますので非常に危険です。強くなると、爆弾設置中に突如爆弾と共に自爆を試みてきます。,"A small virus carrying a huge bomb. This virus dies when it sets its bomb. The bomb sets off a huge explosion if an enemy stays in range for a while, so it's extremely dangerous. When it gets stronger, it may suddenly try to blow itself up along with the bomb while setting it.",
+hiromi_s mech,ミッサー,Misser,Official: MISSER
+hiromi_s pilot,波多野 博巳,Hatano Hiromi,Official: HIROMI HATANO
+hiromi_s description,屑鉄広場からサルベージした、骨董品レベルの旧型シュミクラム。機体の正式名称はメッサーですが、博巳はなぜかミッサーと呼んでいます。遠距離支援型シュミクラムでミサイル攻撃がメインですが、ミサイルの速度が遅く簡単に回避されるところが旧型らしいところです。,"An old, antique-level simulacrum salvaged from Scrap Iron Plaza. Its official name is Messer, but Hiromi calls it Misser for some reason. It's a long-range support simulacrum that mainly uses missiles, but they are slow and easily dodged, as you'd expect from an old model.",
+mao_s mech,春風,Harukaze,Official: HARUKAZE
+mao_s pilot,天ヶ瀬 茉緒,Amagase Mao,Official: MAO AMAGASE
+mao_s description,屑鉄広場からサルベージした、骨董品レベルの旧型シュミクラム。元々はコパーという機体名だったらしいですが、彼女には受け付けなかったようです。この機体でシュミクラム大会準優勝はある意味凄い事かもしれません。緩やかに長い距離を突進するタックルが特徴的です。,"An old, antique-level simulacrum salvaged from Scrap Iron Plaza. It was apparently called Copper originally, but she couldn't accept that. Coming second in a simulacrum tournament with this unit may be amazing in its own way. Its trademark is a tackle that slowly charges a long distance.",
+nanaka mech,紅蓮,Guren,Official: GUREN
+nanaka description,戦艦内部に遺棄されていた甲華学装隊のシュミクラム。奈々夏は同じ汎用機体パイロットに比べ格闘能力に優れており、近接戦闘を主体に戦います。銃剣での殴りやタックルはどれも突進距離が長く、ひるみが発生するので強力になってます。,"A simulacrum of the Kouka Academy Corps that was abandoned inside a battleship. Nanaka is better at hand-to-hand combat than other pilots of the same general-purpose unit, and mainly fights up close. The bayonet blows and tackles all charge a long distance and stagger you, which makes them powerful.",
+zako001b mech,ヴァイパー,Viper,Official: VIPER
+zako001b description,光学兵器を中心とした武装による遠距離戦を得意とするシュミクラムです。中間距離ではエネルギーフィールド、遠距離では屈折レーザーといった一癖ある攻撃に注意が必要です。,"A simulacrum that is good at long-range combat with mostly optical weapons. Watch out for its quirky attacks, such as the Energy Field at mid range and the Refracting Laser at long range.",
+zako603b mech,ツノガタ,Tsunogata,Official: TUNOGATA
+zako603b description,甲虫型のウイルスで、何種類かの亜種が存在しています。ツノガタは口元が長く尖っており、それをドリル状にして飛び掛ってきます。停止しているとガリガリと削られ続けるので動き回って振り落としましょう。,"A beetle virus with several subspecies. The Tsunogata has a long, pointed mouth, which it spins like a drill as it leaps at you. It keeps grinding away at you if you stand still, so move around to shake it off.",
+zako031a mech,シーアネモネ,Sea Anemone,Official: SEA ANEMONE
+zako031a description,食虫植物のような形状をしたウイルスで、標的の熱に敏感に反応する特徴があります。地面に潜って姿を隠したりといった独特の行動を取ります。まれに遠くで相手をバカにするような奇妙な動きをしている事も。,"A virus shaped like a carnivorous plant that reacts sensitively to its target's heat. It behaves in unique ways, such as burrowing into the ground to hide. Now and then it makes strange movements in the distance, as if to make fun of you.",
+zako028a mech,晴嵐,Seiran,Official: SEIRAN
+zako028a description,一昔前の都市自警団で標準配備されていたシュミクラムで、トンファーを利用した近距離戦がメインです。トンファーと蹴りを駆使した華麗な三連撃を決めてくる事もあります。熟練者は空中からトンファーで急襲してくるようになります。,A simulacrum that was standard for the city militia some time ago. It mainly fights up close with tonfas. It sometimes lands a dazzling triple strike of tonfas and kicks. Skilled pilots will ambush you with their tonfas from the air.,
+zako641b mech,ガリレー,Galilay,Official: GALILAY
+zako641b description,府嶽軍の一般的なシュミクラム。打撃、射撃を使い分けてきますがどの攻撃も直線的なものが多いです。攻撃時には必ず腕を叩くモーションが入るので分かりやすいです。速射砲は食らうとひるんでしまうのでなるべく斜線上に入らないようにしましょう。強くなるとミサイルやカウンター攻撃も繰り出します。,"The Fugaku army's common simulacrum. Most of its attacks go in a straight line, and it always slaps its arm first, so it's easy to read. Its rapid-fire gun staggers you, so stay out of its line of fire. When it gets stronger, it also uses missiles and counterattacks.",
+zako603a mech,カマガタ,Kamagata,Official: KAMAGATA
+zako603a description,甲虫型のウイルスで、何種類かの亜種が存在しています。その中でもカマガタは最も弱いとされており、攻撃は文字通り両手のカマ状の手によるものが多いです。強くなると、掴みかかってまとわりついてくるようになります。,"A beetle virus with several subspecies. The Kamagata is considered the weakest of them, and as its name says, mostly attacks with its two sickle-shaped hands. When it gets stronger, it starts grabbing on and clinging to you.",
+zako603c mech,ネジガタ,Nejigata,Official: NEJIGATA
+zako603c description,甲虫型のウイルスで、何種類かの亜種が存在しています。ネジガタは尻尾がドリル状になっており、地中に潜ってから攻撃を行うのが特徴です。また、味方の元で硬化して敵の攻撃から身を守る献身的な一面もあります。,"A beetle virus with several subspecies. The Nejigata has a drill-shaped tail, and it burrows underground before attacking. It also has a devoted side, hardening next to its allies to shield them from enemy attacks.",
+zako211a mech,フェニックス,Phoenix,Official: PHOENIX
+zako211a description,脅威の空中制御能力を備えた高性能シュミクラムで、その名の通り炎を使った攻撃が多いです。空中から爆撃したり、打撃を狙ってくる上、標的を捕まえて上空に放り投げたりしてきます。全体的に威力が低いのが幸いですが、タメ攻撃のフレイムソードは高威力です。,"A high-performance simulacrum with amazing control in the air. As its name suggests, many of its attacks use fire. It bombs you from the air, goes for melee hits, and even grabs its target and throws it into the sky. Luckily its attacks are weak overall, but its charged Flame Sword is powerful.",
+noimornt mech,ノイモーント,Neumond,Official: NOIMORNT
+zako683a mech,戸隠,Togakure,Official: TOGAKURE
+zako683a description,鎖鎌を武器にして戦う大型シュミクラム。鎖鎌のリーチは長く、牽制攻撃でチクチクとＨＰを削ってきます。それを嫌がって接近を試みても鎖鎌を回転させてきて接近を拒んできます。大型の割に動きも俊敏で回避性能も高い強敵です。,"A large simulacrum that fights with a chain sickle. The sickle has a long reach, and it chips away at your health with feints. If you get fed up and try to close in, it spins the sickle to keep you away. A tough enemy that is nimble for its size and good at dodging.",
+katou mech,モルグマン,Morgue Man,Official: MORGUE MAN
+katou pilot,カトウ,Katou,Official: KATOU
+katou description,のらりくらりと掴みどころの無い動きをしますが、隙を見つけると両手にトンファーを出現させ、怒涛のラッシュを仕掛けてきます。トンファー攻撃は非常に避けづらいですが、硬直が長いので回避できれば反撃の糸口が見つかるかもしれません。,"It moves in an evasive way that's hard to pin down, but when it finds an opening, it produces tonfas in both hands and launches a furious rush. The tonfa attacks are very hard to dodge, but leave it stiff for a long time, so if you can avoid them, you may find a way to strike back.",
+zako109a mech,タッドポール,Tadpole,Official: TADPOLE
+zako109a description,機動力の高い汎用ウイルス。基本は地上で行動しますが、耐久力が減ると後部のプロペラを回転させ空中モードに切り替わり、さらに機動力が増します。,"A highly mobile general-purpose virus. It normally acts on the ground, but when its health drops, it spins its rear propeller and switches to air mode, becoming even more mobile.",
+zako208a2 mech,ハーミット（殻）,Hermit (Shell),Official: HERMIT
+zako642b mech,ドルドリドル,Dordolidor,Official: DORDOLIDOR
+zako642b description,両腕がドリル状になったシュミクラムです。ドリルを回転させる専用のモーションになったらドリル攻撃を行ってきます。牽制のドリル突きが主体で、距離が開くと突進ドリルで接近します。強くなると対空ドリルを出すようになり、さらに強くなると地上から対空ドリルを強引に狙ってくるので危険です。,"A simulacrum with drills for arms. When it takes its special stance and spins its drills, an attack is coming. It pokes with its drills to keep you in check, and charges in if you're far away. Stronger ones gain an anti-air drill, and the strongest force it on you even from the ground.",
+zako017b mech,ラピッド・ヴァイス,Rapid Weiss,Official: RAPID WEIB
+zako017b description,頭部の速射砲による射撃に特化した統合軍の遠距離専用ウイルス。速射砲の性能は脅威で、当たると少しひるんでしまう為、なるべく横方向に避ける必要があります。,"The GU army's long-range virus, specialized in shooting with the rapid-fire gun on its head. The gun is a real threat that staggers you a little when it hits, so you need to dodge sideways as much as you can.",
+zako214b mech,フォトロイン,Photoroin,Official: PHOTOROIN
+zako214b description,二刀流スタイルのシュミクラムですが、動きは重く攻撃の動作も遅いです。接近している間は剣による斬撃を行いますが、距離が離れると剣を転送して地面や背後から攻撃してくる為、油断ができません。,"A simulacrum that fights with two swords, but its movements are heavy and its attacks slow. It slashes with its swords up close, but from afar it warps them to attack from the ground or behind you, so you can't let your guard down.",
+zako644a mech,バフローター,Buflorter,Official: BUFLORTER
+zako644a description,空中にホバリングする飛行型シュミクラムで、遠距離からのミサイル攻撃が主戦力です。近付こうとすると小型爆弾を落として接近を妨害しようとします。対空兵装に乏しい場合は時折地上に着地する時を狙いましょう。,"A flying simulacrum that hovers in the air and mainly attacks with missiles from a distance. If you try to get close, it drops small bombs to hinder you. If you're short on anti-air weapons, aim for the moments when it lands.",
+zako128a mech,鉄,Kurogane,Official: KUROGANE
+zako128a description,４本の腕を持つ大型のウイルスで、近距離では腕の突き攻撃、遠距離では強力なビーム攻撃を放ってきます。地面を走る電撃攻撃は、回転するような回避行動をしていると当たってしまいます。,A large virus with four arms. It thrusts with its arms up close and fires powerful beams from afar. Its electric attack that runs along the ground will hit you if you dodge in a circle.,
+zako681b mech,ユピトレス,Jupitress,Official: JUPITRESS
+zako681b description,空中から雷を落としたり、電撃弾を発射するシュミクラムです。電撃弾は着弾後、でたらめな方向に電撃を複数回発射する厄介な攻撃ですが、距離を離すか高度をずらす事により回避することが出来ます。また、雷はランダムに落とすものと一直線上に落とすものの２種類があります。,"A simulacrum that drops lightning from the air and fires electric shots. The shots release electricity several times in random directions after landing, but you can avoid it by keeping your distance or changing altitude. Its lightning falls either at random or in a straight line.",
+hiromi mech,群青,Gunjou,Official: GUNJOU
+hiromi description,戦艦内部に遺棄されていた甲華学装隊のシュミクラム。博巳は同じ汎用機体パイロットに比べ射撃能力に優れており、遠距離戦を主体に戦います。特に回避しながらのライフル射撃はなかなか捕まえる事ができない事でしょう。,"A simulacrum of the Kouka Academy Corps that was abandoned inside a battleship. Hiromi is better at shooting than other pilots of the same general-purpose unit, and mainly fights at long range. You'll have a hard time catching it as it dodges and fires its rifle.",
+zako024a mech,スコーピオン,Scorpion,Official: SCORPION
+zako024a description,短距離を高速に動き回る機動性の高いウイルスです。近づくと前足でつっついて攻撃してきます。中距離から発射するエネルギー弾は敵弾を大きく弾く特徴があります。,"A highly mobile virus that darts around over short distances. If you get close, it pokes you with its front legs. The energy shots it fires from mid range knock enemy bullets far away.",
+mao mech,暁雲,Dawn Cloud,Official: DAWN CLOUD
+mao description,戦艦内部に遺棄されていた甲華学装隊のシュミクラム。赤いカラーリングの機体はリーダー機で、汎用機に比べて性能が高いです。敵をスタンさせる打撃は、回避されると即座に射撃攻撃に切り替わる特性があります。,"A simulacrum of the Kouka Academy Corps that was abandoned inside a battleship. The red unit is the leader's, and performs better than the general-purpose ones. If its stunning blow is dodged, it instantly switches to shooting.",
+zako603d mech,タマガタ,Tamagata,Official: TAMAGATA
+zako603d description,甲虫型のウイルスで、何種類かの亜種が存在しています。タマガタは尻尾に巨大な卵を抱えており、この卵を投げつけて攻撃してきます。卵からは大量の子が生まれ、踏み潰すと少しひるんでしまいます。,"A beetle virus with several subspecies. The Tamagata carries a huge egg on its tail, which it throws to attack. Lots of young hatch from the egg, and stepping on them staggers you a little.",
+zako009d mech,パド,Pad,Official: PAD
+zako009d description,汎用的に配備されている安価な警備ウイルスです。性能は低く、最低限の打撃と銃撃を行える程度です。機動力も低いので、脅威にはならないでしょう。,"A cheap security virus deployed for general use. Its performance is low, and it can only do the bare minimum of hitting and shooting. Its mobility is low too, so it shouldn't be a threat.",
+zako010c mech,リベルダ,Liberda,Official: LIBERDA
+zako010c description,多脚型でありながらバイク型に変形できる特殊なシュミクラムです。打撃で攻めるベルグハに対し、こちらは遠距離からの攻撃がメインで、爆弾を投げつけたり走行中に炎を残したりして行動を妨害してきます。,"A special simulacrum that has many legs but can turn into a bike. While the Bergha strikes up close, this one mainly attacks from afar, throwing bombs and leaving flames behind it as it drives to hinder you.",
+zako682a mech,ガラドンナ,Garadonna,Official: GARADONNA
+zako682a description,巨大な球に脚部のついたようなウイルスで、厚い装甲に守られています。球状の部分を回転させて様々な攻撃を行い、特に地面に身体を叩きつける地震攻撃は広範囲の機体が転倒してしまう厄介な技です。動作１つ１つの硬直は長いのでそこに攻撃を叩き込みましょう。,"A virus like a giant ball with legs, protected by thick armor. It rotates its round body for various attacks. Its earthquake, where it slams into the ground, is especially nasty and knocks down units over a wide area. It stays stiff for a long time after each move, so strike then.",
+zako644b mech,ソニドリー,Sonidolly,Official: SONIDOLLY
+zako644b description,尻尾のようなブレードをたくみに利用して攻撃を仕掛けてくるシュミクラムです。名前や見た目どおり、空中からの攻撃を得意としています。地面に向けて発射するミサイル攻撃や標的に向かって強襲するフック攻撃が強力で距離が離れているからといって油断は禁物です。,"A simulacrum that attacks by skillfully using its tail-like blade. As its name and looks suggest, it's good at attacking from the air. The missiles it fires at the ground and its hook attacks that swoop down on targets are powerful, so don't let your guard down just because it's far away.",
+zako116b mech,モードルゴア,Mordolgoa,Official: MORDOLGOA
+zako116b description,見た目どおりの鈍重なシュミクラムです。近づく者には連続パンチを仕掛けて追い払い、距離が離れると電磁砲を発射します。この電磁砲は発射時の隙こそ多いものの、射程距離が長いため、画面外にいるからといって無視するのは得策ではありません。,"A simulacrum as slow and heavy as it looks. It drives off anyone who gets close with a flurry of punches, and fires a railgun when they're far away. The railgun leaves it wide open, but has a long range, so it's not wise to ignore it just because it's off screen.",
+zako021a mech,アイランナー,Eye Runner,Official: EYE RUNNER
+zako021a description,標的に接近して攻撃するだけの命令が与えられた単純なウイルスです。耐久力も低く遠距離攻撃もありませんが、脚力を利用した飛び込み頭突きを食らうと少し浮いてしまいます。,"A simple virus whose only orders are to approach the target and attack. Its health is low and it has no long-range attacks, but its leaping headbutt, powered by its strong legs, lifts you a little when it hits.",
+zako003e mech,ピレール,Pilear,Official: PILEAR
+zako003e description,府嶽のエリート部隊である「チャウグナル」が利用するシュミクラムの中でも遠距離戦に特化しており、チャフなどの防御兵装を扱います。また、強くなると遠距離からライフルで狙撃してくるようになります。このライフル弾は壁に当たると標的に向かって反射するうえ、弾が当たると大きくのけぞってしまうので注意が必要となります。,"Among the simulacrums used by Chaugnar, Fugaku's elite unit, this one specializes in long-range combat and uses defensive weapons such as chaff. When it gets stronger, it starts sniping with its rifle. Be careful, as the rifle shots bounce off walls toward their target and knock you far back.",
+zako111a mech,アイアンシックル,Iron Sickle,Official: IRON-SICKLE
+zako111a description,とにかく標的を追い掛け回して殴る事しか考えていない頭の悪いシュミクラム。過去に狂信的なカルト集団の部隊が率いていたといわれています。熟練者はやはり頭の悪そうなラリアート攻撃をしてきます。,A stupid simulacrum that thinks of nothing but chasing its target and punching it. It's said that a fanatical cult's unit once led them. Skilled ones use a lariat attack that looks just as stupid.,
+zako116a mech,アドヴェント,Advent,Official: ADVENT
+zako116a description,別のシュミクラムを守る壁役を果たす、見かけによらず健気なシュミクラムです。標的の攻撃をもろともせず強引に近づいてきて重い一撃を食らわせてくるので近づかれないように距離を取りましょう。,"A surprisingly loyal simulacrum that acts as a wall to protect others. It shrugs off its target's attacks, forces its way in and lands a heavy blow, so keep your distance.",
+zako023a mech,バグ,Bug,Official: BUG
+zako023a description,四足歩行のカニ型ウイルスで、前足でひっかく攻撃がメインです。動きは遅く、耐久力も低いので脅威にはならないでしょう。強くなると電撃攻撃もしてきます。,"A four-legged crab virus that mainly scratches with its front legs. It's slow and its health is low, so it shouldn't be a threat. When it gets stronger, it also uses electric attacks.",
+zako643a mech,ザッカルゴ,Zackalgo,Official: ZACKALGO
+zako643a description,甲虫型の中型ウイルスで、色によって効果の違う毒霧による妨害攻撃を行ってきます。強くなると、毒霧を体中から放出するようになる他、空中にいる標的に掴みかかって叩き落すようになり迂闊にジャンプできなくなります。,"A mid-sized beetle virus that hinders you with poison mists that have different effects depending on their color. When it gets stronger, it releases poison mist from its whole body, and also grabs airborne targets and slams them down, so you can't jump carelessly.",
+zako642a mech,アームドフォレス,Armed Fores,Official: ARMED FORES
+zako642a description,両腕がペンチ状になっており、このペンチを駆使して攻撃してくるシュミクラムです。ペンチを挟みながら前進する攻撃中は装甲で守られているので注意して下さい。強くなると、ペンチで掴んで放り投げてくるようになります。,"A simulacrum with pliers for arms, which it puts to full use when attacking. Be careful, as it's protected by armor while it advances snapping its pliers. When it gets stronger, it grabs you with the pliers and throws you.",
+zako027a mech,スプレイダー,Spreyder,Official: SPREYDER
+zako027a description,蜘蛛型のウイルスで、ターゲットの周囲をうろつき、戦場に長く残る遠距離弾を発射してきます。強くなると飛び掛ってしがみ付いてから攻撃をしてきます。,"A spider virus that prowls around its target and fires long-range shots that stay on the battlefield for a long time. When it gets stronger, it leaps on you and clings to you before attacking.",
+zako214a mech,ドス,Dos,Official: DOS
+zako214a description,釘バットを両手に装備した好戦的シュミクラム。重い打撃を的確に決めてくる強敵で一度捕まってしまうと大ダメージを受ける恐れがあります。射撃はリーチが短いもののコンボパーツとして決めてきます。コンボが途切れるタイミングがあるので上手く回避して下さい。,"An aggressive simulacrum with a nail bat in each hand. A tough enemy that lands heavy blows with precision. If it catches you, you may take heavy damage. Its shots have a short reach, but it works them into its combos. There are moments when its combos break off, so use them to get away.",
+zako127a mech,ミラージュ,Mirage,Official: MIRAGE
+zako127a description,高性能レーダーを装備した大型ウイルスです。大型のミサイルを発射するとサーチモードとなり、攻撃を与えない限りミサイルに追われ続ける事になります。空中から強襲する突き攻撃も強力です。,"A large virus with a high-performance radar. When it fires its large missile it enters search mode, and the missile keeps chasing you until you hit it. Its thrust attack that swoops down from the air is powerful too.",
+zako645a mech,秋水,Shusui,Official: SHUSUI
+zako645a description,道化師のような奇妙な様相のシュミクラム。標的が上空にいると高度を合わせてサイスで迎撃を狙ってきます。またサイスをラッパ状にして音を発し、機体速度を遅らせたり、壁を反射する弾を発射するなど、独特の嫌らしい攻撃を行ってきます。,"A simulacrum with the strange look of a clown. When its target is in the air, it matches the altitude and tries to intercept it with its scythe. It also has uniquely nasty attacks, such as turning the scythe into a trumpet and using sound to slow your unit or fire shots that bounce off walls.",
+zako682b mech,ガラドウター,Galladaughter,Official: GALLADAUGHTER
+zako682b description,非常に厚い装甲に守られた奇妙な形状のウイルスです。まともに戦っても装甲を削り取るのは難しいでしょう。距離を離すと装甲をパージしてコアが剥き出しになります。そこを攻撃すればダメージが通るようになります。,"A strangely shaped virus protected by extremely thick armor. It's hard to wear the armor down in a fair fight. If you move away, it purges its armor and exposes its core. Attack it then and your damage will get through.",
+zako601a mech,ボルモット,Bolmot,Official: BOLMOT
+zako601a description,汎用的に配備されいている安価な警備ウイルスです。標的に接近して攻撃するだけの命令が与えられた単純なウィルスです。,A cheap security virus deployed for general use. It's a simple virus whose only orders are to approach the target and attack.,
+naoto mech,紫電,Shiden,Official: SHIDEN
+naoto pilot,海東 直翔,Kaitou Naoto,Official: NAOTO KAITOU
+naoto description,府嶽軍の士官専用機に直翔が独自のカスタマイズを施した機体です。主に格闘戦を好み、力任せに殴りかかってきます。彼の機体には隠し腕が仕込まれており、本気になると性格が豹変し、隠し腕を展開して凶悪な攻撃を繰り出してきます。,"A Fugaku officer's unit that Naoto has customized. Naoto prefers close combat and swings with brute force. Hidden arms are built into the unit, and once Naoto gets serious, there's a complete change of personality, and the hidden arms come out for vicious attacks.",
+zako128b mech,鋼,Hagane,Official: HAGANE
+zako128b description,多数の遠距離武装を惜しげもなく装備した大型ウイルス。各種ミサイル攻撃はどれも回避しづらく、対空ミサイルも完備しています。特にホーミングミサイルは死角から襲い掛かってくる為、被弾率が高く要注意です。,"A large virus lavishly equipped with many long-range weapons. All its missile attacks are hard to dodge, and it has anti-air missiles as well. Watch out for the homing missiles in particular, which often hit because they come at you from your blind spot.",
+zako105b mech,ドランナ,Dranna,Official: DRANNA
+zako105b description,正規には流通していない、無法者やゴロツキが好むシュミクラムです。打撃で攻めてきますが性能は平凡で脅威にはならないでしょう。しかし強くなるとブーストアッパーや飛び道具も出すようになり、油断できなくなります。,"A simulacrum favored by outlaws and thugs that isn't sold through official channels. It attacks with melee blows, but its performance is mediocre and it shouldn't be a threat. When it gets stronger, though, it also uses a Boosted Uppercut and projectiles, so you can't let your guard down.",

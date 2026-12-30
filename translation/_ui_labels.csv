@@ -1,0 +1,256 @@
+﻿Where,Japanese,English,Notes
+plugin,戦闘関連,Combat,
+plugin,サーチダッシュ,Surge Dash,
+plugin,連続サーチダッシュ,Consecutive Surge Dash,
+plugin,サーチダッシュキャンセル,Surge Dash Cancel,
+plugin,ブーストダッシュ,Boost Dash,
+plugin,ＥＸキャンセル,EX Cancel,
+plugin,ブースター,Booster,
+plugin,＋１ブースター,+1 Booster,
+plugin,クラッシュブースターリペアー,Crash Booster Repair,
+plugin,ＦＥＩ-アクション,FEI Action,
+plugin,フォースクラッシュ,Force Crash,
+plugin,フォースクラッシュＢ＋Ｃ,Force Crash B+C,
+plugin,イニシャライザ,Initializer,
+plugin,フォースクラッシュゲージ＋１,Force Crash Gauge +1,
+plugin,フォースクラッシュＥＸキャンセル,Force Crash EX Cancel,
+plugin,スーパーキャンセル,Super Cancel,
+plugin,ＦＣフィニッシュリペアー,Force Crash Repair,
+plugin,ＦＣチャージャー,Force Crash Charge,
+plugin,ヒットロック,Hit Lock,
+plugin,ダウン回避,Quick Stand,
+plugin,ヒートバウンド,Heat Bound,
+plugin,耐久力ブロック,Health Block,
+plugin,＋２ブロック,+2 Blocks,
+plugin,リペアー,Repair,
+plugin,回復量ＵＰ,Recovery Rate Up,
+plugin,クラッシュリペアー,Crush Repair,
+plugin,オーバーヒートチャージ,Overheat Charge,
+plugin,グッドパートナー,Top Partner,
+plugin,バッドパートナー,Bad Partner,
+plugin,あうんの呼吸,Harmony,
+plugin,オーバーキラー,Overkiller,
+plugin,練習モード ＣＰＵレベル,Practice Mode CPU Level,
+plugin,ＣＰＵ：最弱,CPU: Weakest,
+plugin,ＣＰＵ：普通,CPU: Normal,
+plugin,ＣＰＵ：最強,CPU: Strongest,
+plugin,戦闘速度変更,Battle Speed,
+plugin,１．２倍速,1.2x Speed,
+plugin,１．５倍速,1.5x Speed,
+plugin,２．０倍速,2.0x Speed,
+plugin,戦闘スキップ,Battle Skip,
+plugin,ゲージ関連,Gauges,
+plugin,自機のメインゲージ,Own Main Gauge,
+plugin,耐久力ゲージ,Health Gauge,
+plugin,装甲ゲージ,Armor Gauge,
+plugin,残り耐久力ゲージ数,Remaining Health Bars,
+plugin,ヒートゲージ,Heat Gauge,
+plugin,ブーストゲージ,Boost Gauge,
+plugin,フォースクラッシュゲージ,Force Crash Gauge,
+plugin,名前,Name,
+plugin,フォース数,Force Count,
+plugin,敵機のメインゲージ,Enemy Main Gauge,
+plugin,味方機のサブゲージ,Ally Sub Gauge,
+plugin,敵機のサブゲージ,Enemy Sub Gauge,
+plugin,ロックオンカーソル,Lock-On Cursor,
+plugin,自機のミニゲージ,Own Mini Gauge,
+plugin,味方機のミニゲージ,Ally Mini Gauge,
+plugin,敵機のミニゲージ,Enemy Mini Gauge,
+plugin,自機のミニヒット情報,Own Mini Hit Info,
+plugin,チェイン数,Chain Count,
+plugin,ダメージ数,Damage,
+plugin,味方機のミニヒット情報,Ally Mini Hit Info,
+plugin,敵機のミニヒット情報,Enemy Mini Hit Info,
+plugin,戦闘情報関連,Battle Info,
+plugin,タクティカルリング,Tactical Ring,
+plugin,リング,Ring,
+plugin,敵の位置,Enemy Position,
+plugin,味方の位置,Ally Position,
+plugin,ターゲットの名前,Target Name,
+plugin,距離,Distance,
+plugin,効果音,Sound Effects,
+plugin,コンボ補正率ゲージ,Combo Scaling Gauge,
+plugin,ヒット情報,Hit Info,
+plugin,ヒット数,Hit Count,
+plugin,コンボ情報,Combo Info,
+plugin,装備一覧表示,Equipment List,
+plugin,コンボ順表示,Combo Order,
+plugin,フォースボーナス情報,Force Bonus Info,
+plugin,ゲージ表記,Show as Gauge,
+plugin,ボーナス倍率,Bonus Multiplier,
+plugin,ダメージ数値,Damage Numbers,
+plugin,レーダーマップ,Radar Map,
+plugin,機体の位置,Unit Locations,
+plugin,弾の位置,Bullet Positions,
+plugin,表示範囲枠,View Area Frame,
+plugin,オープンコンバット表示,Open Combat Display,
+plugin,メニュー関連,Menus,
+plugin,メインメニューパーツ,Main Menu Parts,
+plugin,チャプタータイトル,Chapter Title,
+plugin,フェイつぶやき,FEI Chatter,
+plugin,フォースクラッシュの素,Force Crash Source,
+plugin,曲名,Track Title,
+plugin,時計,Clock,
+plugin,ネットワークユーザー名,Network User Name,
+plugin,装備,Equipment,
+plugin,装備セット,Equipment Sets,
+plugin,兵装選択,Weapon Select,
+plugin,シナリオチャート,Scenario Chart,
+plugin,詳細表示,Show Details,
+plugin,月詠編の未通過ルート表示,Show Unseen Tsukuyomi Routes,
+plugin,茉緒編の未通過ルート表示,Show Unseen Mao Routes,
+plugin,ユーリ編の未通過ルート表示,Show Unseen Yuri Routes,
+plugin,凪編の未通過ルート表示,Show Unseen Nagi Routes,
+plugin,未通過の分岐条件表示,Show Unseen Branch Terms,
+plugin,イベントジャンプ,Event Jump,
+plugin,ミニシナリオチャート,Mini Scenario Chart,
+plugin,概要表示,Show Summary,
+plugin,サムネイル表示,Show Thumbnail,
+plugin,効果音再生,Play Sound Effects,
+plugin,機体情報,Unit Data,
+plugin,戦歴,Battle Record,
+plugin,コンボ関連,Combos,
+plugin,カウント関連,Counts,
+plugin,ベスト関連,Best Records,
+plugin,距離・時間関連,Distance and Time,
+plugin,使用率関連,Usage Rate,
+plugin,フェイランキング,FEI Ranking,
+plugin,チュートリアル,Tutorial,
+plugin,ヘルプ,Help,
+plugin,リザルト画面,Results Screen,
+plugin,信頼度上昇画面,Trust Up Screen,
+plugin,メニュー壁紙,Menu Wallpaper,
+plugin,壁紙：海神,Wallpaper: Watatsumi,
+plugin,壁紙：FEI,Wallpaper: FEI,
+plugin,壁紙：バトルマップ,Wallpaper: Battle Maps,
+plugin,壁紙：月詠,Wallpaper: Tsukuyomi,
+plugin,壁紙：ユーリ,Wallpaper: Yuri,
+plugin,壁紙：茉緒,Wallpaper: Mao,
+plugin,壁紙：凪,Wallpaper: Nagi,
+plugin,壁紙：妖精,Wallpaper: Fairy,
+plugin,壁紙：奈々夏＆博巳,Wallpaper: Nanaka & Hiromi,
+plugin,壁紙：シュミクラム・ザコ,Wallpaper: Grunt Simulacrums,
+plugin,壁紙：タイトル,Wallpaper: Title,
+plugin,壁紙：カンナ,Wallpaper: Kanna,
+plugin,壁紙：シュベルティーガ,Wallpaper: Schwertiger,
+plugin,壁紙：シュミクラム・ヒロイン,Wallpaper: Heroine Simulacrums,
+plugin,壁紙：シュミクラム・ライバル,Wallpaper: Rival Simulacrums,
+plugin,壁紙：みさき,Wallpaper: Misaki,
+plugin,壁紙：海神エリア,Wallpaper: Watatsumi Area,
+plugin,壁紙：ちびきゃら,Wallpaper: Chibis,
+plugin,壁紙：シュベルティーガ２,Wallpaper: Schwertiger 2,
+plugin,壁紙：フレイア,Wallpaper: Freja,
+plugin,ちびきゃらマスコット,Chibi Mascot,
+plugin,月詠,Tsukuyomi,
+plugin,茉緒,Mao,
+plugin,ユーリ,Yuri,
+plugin,凪,Nagi,
+plugin,妖精,Fairy,
+plugin,ボイス関連,Voices,
+plugin,システムボイス,System Voice,
+plugin,フェイボイス,FEI Voice,
+plugin,参戦,Joining Battle,
+plugin,挨拶,Greeting,
+plugin,注目,Attention,
+plugin,ぷに,Poke,
+plugin,レベルアップ,Level Up,
+plugin,戦友強化,Bond Growth,
+plugin,信頼度上昇,Trust Up,
+plugin,敵破壊,Enemy Destroyed,
+plugin,フォースクラッシュ発動,Force Crash Used,
+plugin,見た目変更,Look Changed,
+plugin,マシンボイス,Machine Voice,
+plugin,チャージ,Charge,
+plugin,フルチャージ,Full Charge,
+plugin,ニューレコード,New Record,
+plugin,ランクイン,Ranked In,
+plugin,ダイブ,Dive,
+plugin,ポーズ,Pause,
+plugin,ゲームオーバー,Game Over,
+plugin,ダウンロード,Download,
+plugin,ミッションクリア,Mission Clear,
+plugin,ステージクリア,Stage Clear,
+plugin,セーブ,Save,
+plugin,ロード,Load,
+plugin,機体カラー変更,Unit Color,
+plugin,金,Gold,
+plugin,サバイバルモード：兵装成長,Survival Mode: Weapon Growth,
+key,１,1,Not used: key names stay Japanese
+key,２,2,Not used: key names stay Japanese
+key,３,3,Not used: key names stay Japanese
+key,４,4,Not used: key names stay Japanese
+key,５,5,Not used: key names stay Japanese
+key,６,6,Not used: key names stay Japanese
+key,７,7,Not used: key names stay Japanese
+key,８,8,Not used: key names stay Japanese
+key,９,9,Not used: key names stay Japanese
+key,０,0,Not used: key names stay Japanese
+key,－,-,Not used: key names stay Japanese
+key,＝,=,Not used: key names stay Japanese
+key,Ｑ,Q,Not used: key names stay Japanese
+key,Ｗ,W,Not used: key names stay Japanese
+key,Ｅ,E,Not used: key names stay Japanese
+key,Ｒ,R,Not used: key names stay Japanese
+key,Ｔ,T,Not used: key names stay Japanese
+key,Ｙ,Y,Not used: key names stay Japanese
+key,Ｕ,U,Not used: key names stay Japanese
+key,Ｉ,I,Not used: key names stay Japanese
+key,Ｏ,O,Not used: key names stay Japanese
+key,Ｐ,P,Not used: key names stay Japanese
+key,［,[,Not used: key names stay Japanese
+key,］,],Not used: key names stay Japanese
+key,Ａ,A,Not used: key names stay Japanese
+key,Ｓ,S,Not used: key names stay Japanese
+key,Ｄ,D,Not used: key names stay Japanese
+key,Ｆ,F,Not used: key names stay Japanese
+key,Ｇ,G,Not used: key names stay Japanese
+key,Ｈ,H,Not used: key names stay Japanese
+key,Ｊ,J,Not used: key names stay Japanese
+key,Ｋ,K,Not used: key names stay Japanese
+key,Ｌ,L,Not used: key names stay Japanese
+key,；,;,Not used: key names stay Japanese
+key,バックスラッシュ,Backslash,Not used: key names stay Japanese
+key,Ｚ,Z,Not used: key names stay Japanese
+key,Ｘ,X,Not used: key names stay Japanese
+key,Ｃ,C,Not used: key names stay Japanese
+key,Ｖ,V,Not used: key names stay Japanese
+key,Ｂ,B,Not used: key names stay Japanese
+key,Ｎ,N,Not used: key names stay Japanese
+key,Ｍ,M,Not used: key names stay Japanese
+key,，,",",Not used: key names stay Japanese
+key,．,.,Not used: key names stay Japanese
+key,／,/,Not used: key names stay Japanese
+key,＊（テンキー）,* (Num),Not used: key names stay Japanese
+key,スペース,Space,Not used: key names stay Japanese
+key,Ｆ１,F1,Not used: key names stay Japanese
+key,Ｆ２,F2,Not used: key names stay Japanese
+key,Ｆ３,F3,Not used: key names stay Japanese
+key,Ｆ４,F4,Not used: key names stay Japanese
+key,Ｆ５,F5,Not used: key names stay Japanese
+key,Ｆ６,F6,Not used: key names stay Japanese
+key,Ｆ７,F7,Not used: key names stay Japanese
+key,Ｆ８,F8,Not used: key names stay Japanese
+key,Ｆ９,F9,Not used: key names stay Japanese
+key,Ｆ１０,F10,Not used: key names stay Japanese
+key,７（テンキー）,7 (Num),Not used: key names stay Japanese
+key,８（テンキー）,8 (Num),Not used: key names stay Japanese
+key,９（テンキー）,9 (Num),Not used: key names stay Japanese
+key,－（テンキー）,- (Num),Not used: key names stay Japanese
+key,４（テンキー）,4 (Num),Not used: key names stay Japanese
+key,５（テンキー）,5 (Num),Not used: key names stay Japanese
+key,６（テンキー）,6 (Num),Not used: key names stay Japanese
+key,＋（テンキー）,+ (Num),Not used: key names stay Japanese
+key,１（テンキー）,1 (Num),Not used: key names stay Japanese
+key,２（テンキー）,2 (Num),Not used: key names stay Japanese
+key,３（テンキー）,3 (Num),Not used: key names stay Japanese
+key,０（テンキー）,0 (Num),Not used: key names stay Japanese
+key,．（テンキー）,. (Num),Not used: key names stay Japanese
+key,Ｆ１１,F11,Not used: key names stay Japanese
+key,Ｆ１２,F12,Not used: key names stay Japanese
+key,￥,Yen,Not used: key names stay Japanese
+key,＝（テンキー）,= (Num),Not used: key names stay Japanese
+key,＾,^,Not used: key names stay Japanese
+key,＠,At,Not used: key names stay Japanese
+key,：,:,Not used: key names stay Japanese
+key,，（テンキー）,", (Num)",Not used: key names stay Japanese
+key,／（テンキー）,/ (Num),Not used: key names stay Japanese

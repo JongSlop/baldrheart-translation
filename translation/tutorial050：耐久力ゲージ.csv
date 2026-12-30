@@ -1,0 +1,8 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+2,line,,耐久力ゲージは機体の残り耐久力を表したゲージです。,The Health Gauge shows how much health a unit has left.,
+3,line,,左側が自機の耐久力。,Your own health is on the left.,
+4,line,,右側が敵機の耐久力です。,The enemy's health is on the right.,
+5,line,,攻撃を当てると、ダメージの分だけ耐久力ゲージが減少します。,"When an attack hits, the Health Gauge drops by the damage dealt.",
+6,line,,耐久力ゲージを全て無くせば、その敵を破壊する事ができます。,Empty an enemy's Health Gauge completely to destroy it.,
+7,line,,逆に自分の耐久力ゲージが無くなると敗北になってしまいますので注意して下さい。,"Be careful, though: if your own Health Gauge runs out, you lose.",
+8,line,,耐久力ゲージが１本で収まらない場合は、色の違うゲージが重なって表示されます。,"When a unit has more health than fits in one bar, bars of different colors are stacked on top of each other.",

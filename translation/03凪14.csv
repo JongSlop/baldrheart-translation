@@ -1,0 +1,485 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+3,line,,静かだった寂れた村には、府嶽の兵士達が詰めかけていた。,"Fugaku's soldiers had crowded into the quiet, deserted village.",
+5,line,蒼,「さながら前線基地だな……」,"""It's just like a base on the front line...""",
+6,line,,あれから俺達は府嶽に『客人として保護』され、護衛の兵士に取り囲まれている。,"After that, we were 'taken into protective custody as guests' by Fugaku, and we're surrounded by soldiers who guard us.",
+7,line,,無論、それは実質的な捕虜には違いないのだが……。,"Of course, there's no doubt that we are, in effect, prisoners, but...",
+9,line,府嶽兵士,「今しばらくお待ちください。現在、護送機がこちらに向かっております」,"""Please wait a little longer. The transport plane is on its way here right now.""",
+11,line,凪,「お手数かけて申し訳ありません」,"""I am sorry for the trouble that we have caused you.""",
+12,line,,府嶽の兵士は凪に答える言葉も無く、こちらに敬礼して去っていく。,"Without a word of reply to Nagi, the Fugaku soldier salutes us and leaves.",
+13,line,蒼,「慇懃無礼とは言え、予想外に丁重な扱いだな」,"""It's hollow politeness, but they treat us more courteously than I'd expected.""",
+15,line,ユーリ,「それにしたって、返事ぐらいしたって罰はあたらないだろうにさ」,"""Even so, it wouldn't kill them to at least answer you.""",
+16,line,凪,「仕方が無いわ。内心では、余計な手間をかけさせた事に対して、腹を立てているのでしょうし」,"""It cannot be helped. Inside, they must be angry that we have caused them extra work.""",
+17,line,,あたりさわりの無い話を続けながら、裏でユーリとカンナの打ち明け話を{秘話|チャント}で聞く。,"While we go on with harmless small talk, I listen to what Yuri and Kanna have to confess by chant.",
+18,line,,二人は施設から逃げ出してすぐ、行動を別にすることになったらしい。,It seems that the two of them had parted ways right after they'd escaped from the institution.,
+19,line,,ユーリは、施設が{会長直属部隊|チャウグナル}に襲撃された原因が俺にあると考え、俺を回収した親父についていった。,"Yuri thought that I was the reason why Chaugnar had attacked the institution, and she went with my old man, who had recovered me.",
+20,line,,一方カンナは、しばらく身を隠したのち、単独で事の経緯を調べ始めたとの事だった。,"Kanna, on the other hand, had hidden for a while and then begun to look into what had happened on her own.",
+21,line,蒼,〔……じゃあ、ユーリとは府嶽の訓練所での出会いが初対面じゃなかったんだな？何で今までずっとその事を黙っていたんだ？〕,"〔...Then the first time that I met you wasn't at Fugaku's training camp, Yuri? Why did you keep quiet about that the whole time?〕",
+23,line,カンナ,〔さしずめ、中佐に命令されて、こっそりと伍長を監視していた……ってとこ？〕,〔I guess the Lieutenant Colonel ordered you to secretly watch the corporal... or something like that?〕,
+24,line,ユーリ,〔……否定はしないよ。でも、監視をするってのはあたしの方から言い出したことなんだ〕,〔...I won't deny it. But I was the one who suggested watching him.〕,
+25,line,,危険かもしれない{被造子|ＤＣ}で、いざとなったら始末しなくちゃいけない相手。,A Designer's Child who might be dangerous. Someone whom he'd have to get rid of if it came to that.,
+26,line,,最初はそう警戒していた親父だったが、ユーリと俺が仲良くなるに連れ、情を移してしまったらしい。,"At first, my old man had been that wary of me, but as Yuri and I became friends, it seems that he had grown attached to me.",
+27,line,ユーリ,〔だから、あたしは中佐に提案したんだ。あたしが兄貴の側に居て、何かおかしな兆候を見せたら、あたしがこの手で始末するって……〕,"〔So I made a proposal to the Lieutenant Colonel. That I'd stay at your side, and if there's any strange sign, I'd get rid of you with my own hands, aniki...〕",
+28,line,,海神を発つ前に、親父がユーリに言っていた言葉を思い出す。,I remember what my old man had said to Yuri before we left Watatsumi.,
+30,line,ヴィルヘルム,「ユーリ、蒼とお嬢様を頼む。万が一の時は……決してためらうんじゃないぞ？」,"""Yuri, take care of Sou and the young lady. If the worst should happen... never hesitate, all right?""",
+31,line,ユーリ,〔結局、中佐との約束は破っちゃったけどね。兄貴の相棒をやってるうちに、あたしの方こそ、すっかり情を移しちゃっていたみたい〕,"〔In the end, I broke my promise to the Lieutenant Colonel, though. While I was your partner, it seems that I got attached to you myself, aniki.〕",
+32,line,,苦笑気味に舌を出すユーリ。,Yuri sticks out her tongue with a wry smile.,
+33,line,カンナ,〔最初から胡散臭いと思ってた。やっぱりユーリ、中佐の飼い犬〕,"〔I thought from the start that you were fishy. I knew it, Yuri is the Lieutenant Colonel's dog.〕",
+34,line,ユーリ,〔即行で姿をくらませたあんたに言われたくないよ。こっちは危険を承知で真相を突き止めようとしてたんだ〕,"〔I don't wanna hear that from someone who disappeared right away. I knew that it was dangerous, and I was trying to find out the truth.〕",
+35,line,凪,〔ユーリはベオウルフの正体を知らないの？今の話を聞いただけでも、単なる傭兵部隊とは思えないのだけれど……？〕,"〔Do you not know what Beowulf really is, Yuri? Just from what I have heard now, I cannot think that they are a mere mercenary unit...〕",
+36,line,ユーリ,〔詳しい話は知らないんだ。あたしは中佐に雇われているだけで、ベオウルフの正式メンバーじゃないから……〕,"〔I don't know the details. I was only hired by the Lieutenant Colonel, I'm not an official member of Beowulf...〕",
+37,line,ユーリ,〔ただ、背後に強いバックが居るのは確かだよ〕,"〔But one thing's certain, there's someone powerful backing them.〕",
+38,line,,親父から詳しい話を聞く事はできなかったが、やはり『Ｇ４Ｃ』とか言う機関と関係があるのだろうか？,"I couldn't get my old man to tell me the details, but does he have something to do with that organ called 'G4C' after all?",
+39,line,,{亡霊|ゲシュペンスト}関係の事件を隠蔽しているというのが本当なら、なぜそんなことをしているのか？,"If it's true that they cover up the cases with the ghosts, why are they doing that?",
+40,line,,親父が何か良からぬことに関わっているとは思いたくないが……。,"I don't want to think that my old man is involved in something bad, but...",
+42,line,直翔,「会話の最中に失礼する。ほら、諸君らの食事を持ってきてやったぞ」,"""Pardon me for interrupting your conversation. Here, I have brought you your meals.""",
+43,line,,顔を上げれば、直翔がこちらに向かってきていた。,"When I look up, Naoto was coming toward us.",
+44,line,,表情には出会った頃の薄っぺらな笑顔が浮かんでいるが、少なくとも敵意は感じない。,"There's the same flimsy smile on his face as when we met, but at least I don't sense any hostility.",
+45,line,直翔,「ちなみに盗聴する気は無い。{秘話|チャント}など使わず、肉声や通話でのんびりと会話したらいかがかね？」,"""By the way, I do not mean to eavesdrop on you. How about you drop the chants and talk at leisure, out loud or by call?""",
+46,line,ユーリ,「悪いけど、あんたをそこまで信用できないんでね」,"""Sorry, but we can't trust you that far.""",
+47,line,,俺達は缶入り{糧食|レーション}を受け取る。,We take the canned rations.,
+48,line,,府嶽で支給されていた物と同じだが、念のために穴が空いていないかどうかを確かめる。,"They're the same as the ones that were issued in Fugaku, but just in case, I check them for holes.",
+49,line,直翔,「心配せずとも混ぜものなどしていない。お前達を無事に護送するのが、僕の任務なのだからな」,"""You need not worry, I have not mixed anything into them. It is my mission to escort you safely, after all.""",
+50,line,凪,「それは、なんとも心強い話で……」,"""That is very reassuring...""",
+51,line,蒼,「しかし、海東准尉がどうしてここに？護送部隊を率いているようだが、あなたはこの前の一件で収監されたのでは？」,"""But why are you here, Warrant Officer Kaitou? You seem to be leading the escort unit, but weren't you imprisoned for what happened the other day?""",
+52,line,直翔,「それは僕が海神出身者で唯一の士官だったからだ。だがすでに准尉ではない。あくまで過去形なのでタメ口で結構だ」,"""That is because I was the only officer from Watatsumi. But I am no longer a warrant officer. That is in the past, so you need not be formal with me.""",
+53,line,直翔,「今は下士官に降格され、思考監視をされながら無給での社会奉仕刑に服している最中だ」,"""I have been demoted to a non-commissioned officer and am serving a sentence of unpaid community service while my thoughts are being monitored.""",
+54,line,,一瞬、悔しげな顔をする直翔。,"For a moment, Naoto looks frustrated.",
+55,line,直翔,「つまり、僕の心の正しさは府嶽の保安部が保証してくれている。だから、諸君も安心してくれていい」,"""In other words, Fugaku's security division guarantees that my heart is in the right place. So you, too, can rest assured.""",
+56,line,凪,「しかし、わざわざ、あなたに私たちの護衛を命じるなんて、これは遠回しな嫌味なのかしら？」,"""But that they would go out of their way to order you to guard us... Is this a roundabout way of being sarcastic?""",
+57,line,直翔,「考えすぎです、姫様。私が選ばれたのは、失敗してもなお、同郷出身者で私が一番優秀だったからに過ぎません」,"""You are thinking too much, princess. I was chosen only because, in spite of my failure, I was the most outstanding of those from the same hometown.""",
+58,line,ユーリ,「気味が悪いんだよ。あんただって、内心じゃ、あたしらにムカついているんだろ？」,"""You give me the creeps. You're pissed off at us, too, deep down, right?""",
+59,line,直翔,「府嶽が君らを歓待すると決めたのだ。私個人の感情など問題ではない」,"""Fugaku has decided to welcome you. My personal feelings do not matter.""",
+60,line,直翔,「いや、悪感情など持つわけがない！汚名返上の機会をくれた府嶽にも、そのきっかけとなった諸君にも心から感謝しているのだ」,"""No, there is no way that I would have any ill feelings! I am grateful from the bottom of my heart to Fugaku, for giving me the chance to clear my name, and to you, who brought it about.""",
+61,line,,俺は目をキラキラと輝かせる直翔に辟易する。,I'm fed up with Naoto and his sparkling eyes.,
+62,line,凪,「感謝しているのなら、私たちに謝罪なり、せめて上からの命令だったと言い訳ぐらいしたらいかがです？」,"""If you are grateful, how about you apologize to us, or at least make the excuse that it was an order from above?""",
+63,line,直翔,「以前は大変失礼をした。しかし、私にとって会社の命令は絶対であり、それに反する事などできなかったのだ」,"""I was terribly rude to you back then. However, to me, the company's orders are absolute, and I could not go against them.""",
+64,line,,本当にさらりと謝罪と言い訳を口にして、俺はゾッとする。,He really says his apology and his excuse so easily that it sends a chill down my spine.,
+65,line,蒼,「なあ、あんたは少しは疑問を感じないのか？汚れ仕事をさせられた挙げ句に責任を押しつけられて……」,"""Hey, don't you have the slightest doubt? They made you do their dirty work, and on top of that, they pushed the responsibility onto you...""",
+66,line,直翔,「疑問など覚えるはずが無い！全ての職務は崇高なものであり、全ては会社の期待に応えられなかった僕が悪いのだ」,"""There is no way that I would have any doubts! All duties are sublime, and it is all my fault for not living up to the company's expectations.""",
+67,line,凪,「でも、会社はあなたに肝心な事を伝えてもいなかったのよね？あなただって、亡霊を見たでしょ？　あれは……」,"""But the company had not even told you the most important thing, had it? You saw the ghosts, too, did you not? Those are...""",
+68,line,直翔,「何も興味を示すなと言われている。僕的にも、知ってはいけない事を知って、これ以上、トラブルに巻き込まれたくなどない」,"""I have been told not to show an interest in anything. I, too, do not want to learn things that I must not know and be dragged into any more trouble.""",
+69,line,,ひきつった笑顔で凪の言葉を遮る直翔。頬がひくついていて、狂的な雰囲気が感じられる。,"Naoto cuts off Nagi's words with a stiff smile. His cheeks are twitching, and I can sense something mad about him.",
+70,line,直翔,「頼むからあまり余計な事は考えさせないでくれ。とにかく、諸君らが問題を起こさない限り、道中の身の安全は保証する」,"""I beg you, do not make me think about anything needless. In any case, as long as you do not cause any problems, I guarantee your safety on the way.""",
+71,line,,逃げるように直翔は去って行った。,Naoto left as if he were running away.,
+72,line,ユーリ,「なんなんだよ、あいつは……」,"""What the hell's wrong with him...?""",
+73,line,蒼,「内心じゃ府嶽に疑問を抱いているんだろう。その事をつい、うっかりと考えて思考監視に引っかかるのを恐れているんだろうさ」,"""Inside, he must have his doubts about Fugaku. He's probably afraid of thinking about that by accident and getting caught by the thought monitoring.""",
+74,line,,直翔の心の中で府嶽への忠誠が揺らいでいるが、それを認められないのだろう。,"Naoto's loyalty to Fugaku is wavering in his heart, but he probably can't admit it.",
+75,line,,俺は一連の動きからそう考える。,"That's what I think, judging from everything that he did.",
+76,line,凪,「彼の事は好きになれないし、やった事を許す気にもなれないけれど……」,"""I cannot bring myself to like him, and I do not feel like forgiving him for what he did, either, but...""",
+77,line,,ため息を漏らす凪。,Nagi lets out a sigh.,
+78,line,,見れば、食事にはまったく手をつけていない。,I look and see that she hasn't touched her meal at all.,
+79,line,蒼,「食欲が無いのはわかるが、少しは腹に何か収めておいた方がいい」,"""I understand that you have no appetite, but you'd better get at least a little into your stomach.""",
+80,line,凪,「自分でもそう思うのだけれど、あなたと同じで食欲がまったく湧かないのよ」,"""I think so myself, but just like you, I have no appetite at all.""",
+81,line,,凪が重々しく吐息を漏らす。,Nagi lets out a heavy sigh.,
+82,line,,そんな姿を見たせいか、俺も今頃になって実感がこみ上げてきた。,"Maybe because I saw her like that, it begins to sink in for me, too, only now.",
+83,line,,みさきが生きていた事、自分の記憶がおそらく現実と異なっている事……,"That Misaki was alive, that my memories are probably different from reality...",
+85,line,,俺は胸苦しさと共に吐き気を覚えて、スプーンを落としまう。,"My chest feels tight, I feel sick, and I drop my spoon.",
+86,line,凪,「蒼、大丈夫っ！？」,"""Sou, are you all right!?""",
+87,line,蒼,「……心配するな、凪。正直、参ってはいるが、死ぬほどじゃない」,"""...Don't worry, Nagi. To be honest, it's getting to me, but not so much that I'd die.""",
+88,line,凪,「起き上がってはダメよ！今は大人しく寝ていなさい」,"""You must not get up! Lie down quietly for now.""",
+89,line,蒼,「心配するな。ちょっと用を足してくるだけだ」,"""Don't worry. I'm just going to the toilet.""",
+90,line,,俺は見張りの兵士に声をかけ、トイレへと案内してもらう。,I speak to the soldier on guard and have him show me to the toilet.,
+93,line,,兵士の監視はさほど厳しくなかった。,The soldiers didn't watch me all that strictly.,
+94,line,,建前では客人として扱わっているためか、厳重な警備体制を敷いているためか……。,"Maybe that's because officially, they treat us as guests, or because they have a tight guard around the place...",
+95,line,,おそらく両方だが、こうして一人で歩ける事は今の俺にはありがたい。,"It's probably both, but right now, I'm grateful that I can walk alone like this.",
+96,line,,見知らぬ村の光景に強烈な喪失感を覚える。,I feel an intense sense of loss at the sight of the unfamiliar village.,
+97,line,,二回も故郷を失ったような感覚……瀧沢蒼という自我の土台がどんどん崩壊していくようだ。,It feels as if I'd lost my hometown twice... It's as if the foundation of the self called Takizawa Sou were crumbling away more and more.,
+98,line,,ああ、そうだ。今度こそ俺は本当の意味で、故郷を亡くしてしまった。,"Ah, that's right. This time, I've really lost my hometown, in the true sense of the word.",
+101,line,みさき,（かわいそうな蒼……。やっと、騙されていた事に気がついて、こんなに怯えてしまっていて……）,"(Poor Sou... You've finally noticed that you were being deceived, and you're so frightened...)",
+102,line,,別に皆は多分……悪意があって騙していたわけじゃないさ。,Everyone probably... didn't deceive me out of malice.,
+103,line,,脳内にみさきの声が響いて、俺はいつものように独白で言い返す。,"Misaki's voice rings out in my brain, and I talk back to it in a monologue, as always.",
+104,line,,故郷や思い出が虚構と知った今、みさきだけが自分と過去を繋ぐ存在だ。,"Now that I know that my hometown and my memories are fictions, Misaki is the only one who connects me with my past.",
+105,line,,みさきの精神が生き続けているのなら、過去のトラウマからも解放されるかもしれない。,"If Misaki's mind lives on, I might also be freed from the trauma of my past.",
+106,line,みさき,（私はちゃんと生きている。そして、もうすぐ私たちはもう一度、巡り会う事ができるのよ……？）,"(I'm alive. And soon, we can meet once more, you know...?)",
+107,line,,バカバカしい……。俺は頭の中の妄想にいったい何を言わせているんだか。,How ridiculous... What on earth am I making the delusion in my head say?,
+108,line,,頭を振りながら顔を上げると、目の前に掲げられた像が目に入る。,"When I shake my head and raise my face, a statue that has been put up before me catches my eye.",
+110,line,,来る時はぼんやりとしか見えなかった神免夫妻の像の姿がはっきりと目に映った。,"The statue of Shinmen and his wife, which I could only see vaguely when we came, was clearly before my eyes.",
+112,line,,その瞬間、俺はフラッシュバックに意識を呑まれる。,"At that moment, a flashback swallows my consciousness.",
+116,line,,俺は牧歌的な光景の中、凪と寄り添っていた。,"In a pastoral scene, Nagi and I were nestling up to each other.",
+117,line,凪,「あなた……」,"""Dear...""",
+118,line,,幸せそうに吐息をつく凪。,Nagi sighs happily.,
+119,line,,俺は凪の腹を手で撫でて、優しく語りかける。,I stroke Nagi's belly with my hand and gently speak to her.,
+120,line,蒼,「なあ……。本当にこのお腹の中に俺たちの子が居るんだよな？」,"""Hey... Our child is really inside this belly, right?""",
+121,line,凪,「くすくす……。お腹が大きく膨らむのはまだもうちょっと先になってからよ」,"""Giggle... It will still be a little while until it is big and round.""",
+122,line,蒼,「そういえば、自然出産だと十月十日も時間がかかるんだっけ……」,"""Come to think of it, with a natural birth, it takes nine months, huh...?""",
+123,line,,海神を逃亡した当時では考えられない。,It would have been unthinkable at the time when we fled Watatsumi.,
+124,line,,追跡を逃れ、生き延びる事しか頭になかったが、今ではこうして日常を謳歌できる。,"All we thought about was shaking off our pursuers and surviving, but now, we can enjoy everyday life like this.",
+125,line,,多大な犠牲を払いながらも統合の保護を勝ち取ったおかげだろう。,"That must be because we'd won the Union's protection, though at a great sacrifice.",
+126,line,,俺達は人里離れた村に隠れるように住み、昔ながらの方法で子供を作ったのだ。,"We live in a remote village as if in hiding, and we made a child in the old way.",
+127,line,凪,「一時はどうなるかと思ったけれど、やっと、私達、自由と平和を勝ち取ったのよね……？」,"""For a while, I did not know what would become of us, but we have finally won freedom and peace, have we not...?""",
+128,line,蒼,「ああ……」,"""Ah...""",
+129,line,凪,「『血清』も手に入ったし、無事に赤ちゃんを宿す事もできたし、後は一緒に幸せな家庭を築くだけね」,"""We have obtained the 'serum', and I could safely conceive a baby, so all that is left is to build a happy family together.""",
+130,line,蒼,「そうだな……。こいつには、俺たちの味わった地獄を味わわせたくない……」,"""Yeah... I don't want this one to go through the hell that we've been through...""",
+131,line,,俺は曖昧な返事をして、内心の恐怖と怒りを隠した。,I gave a vague answer and hid the fear and anger inside me.,
+132,line,,海神に代表される現体制が存在してる限り、俺達に安息は無い。,"As long as the present system, with Watatsumi at its head, exists, there's no peace for us.",
+133,line,,俺達とこの子が安心して暮らせる場所をなんとしてでも見つけないとと強く思う。,"I strongly feel that I have to find a place where we and this child can live without fear, whatever it takes.",
+134,line,凪,「あなたとずっとこうしていたい……。この肉体と魂が朽ち果てるその日まで……」,"""I want to be with you like this forever... Until the day when this body and this soul rot away...""",
+135,line,,俺は凪の笑顔にドキッとする。,My heart skips a beat at Nagi's smile.,
+136,line,,いつまでも彼女と一緒に居たい。そう願いながら、俺は決意を新たにしていた。,"I want to be with her forever. With that wish, I renewed my determination.",
+137,line,みさき,（もう、忘れないで、蒼。私たちがずっと前に交わした約束を……）,"(Don't forget it again, Sou. The promise that we made a long time ago...)",
+140,line,凪,「蒼っ！　しっかりしてっ！」,"""Sou! Pull yourself together!""",
+141,line,,激しく揺さぶられて、目が覚める。,"Someone shakes me violently, and I wake up.",
+142,line,蒼,「凪……？いったい、俺は……？」,"""Nagi...? What on earth was I...?""",
+143,line,凪,「いつまでも戻って来ないから、心配になって見に来たのよ！待ってて、今、助けを呼びますから！」,"""You would not come back, so I was worried and came to look for you! Wait, I will call for help now!""",
+144,line,,どうやら白昼夢を見ていたようだ。,It seems that I was having a daydream.,
+145,line,,薄れゆく意識の中、凪がいつになく必死な顔をしている事に気付く。,"As my consciousness fades, I notice that Nagi looks more desperate than ever.",
+146,line,凪,「蒼、しっかりしてっ！{1}{2}誰か、早くっ！　私の声が聞こえていないんですか！？」,"""Sou, pull yourself together!{1}{2} Someone, hurry! Can you not hear my voice!?""",
+147,line,凪,「どうして、誰も答えてくれないのですっ！？お願いだから彼を助けてっ！　お願い、誰か返事をしてっ！」,"""Why does no one answer me!? Please, save him! Please, someone answer me!""",
+148,line,,俺は最後に神免夫妻の像を見上げる。,"At the end, I look up at the statue of Shinmen and his wife.",
+149,line,,そこで初めて妻の像は、凪とうり二つの顔をしている事に気付いた。,Only then did I notice that the face of the wife's statue is the spitting image of Nagi's.,
+150,line,凪,「蒼っ……！」,"""Sou...!""",
+152,line,,俺はぼんやりと意識を取り戻した。,I dimly regained consciousness.,
+153,line,蒼,「ここは……」,"""This is...""",
+154,line,,体のだるさは残ったままで、再び眠気に落ちていきそうだ。,"My body is still heavy, and I feel like I could fall asleep again.",
+155,line,凪,「蒼……」,"""Sou...""",
+156,line,,囁く声を聞いて、俺は苦労してまぶたを薄く開いた。,I hear a whispering voice and opened my eyes slightly with some effort.,
+157,line,,ぼやけた視野の中、凪が間近から顔を覗き込んでいた。,"In my blurred vision, Nagi was looking into my face from close up.",
+158,line,,凪らしくない不安げな表情。目尻には涙が浮かび、今にも泣いてしまいそうだ。,"She has an uneasy expression that isn't like her at all. There are tears in the corners of her eyes, and she looks as if she could cry at any moment.",
+159,line,,これは白昼夢の続きかとぼんやりと考えていると、凪が静かな声で囁いてきた。,"As I was vaguely wondering if this was the rest of my daydream, Nagi whispered to me in a quiet voice.",
+160,line,凪,「ごめんなさい、蒼」,"""I am sorry, Sou.""",
+161,line,凪,「あなたには、何度も危ない所を救って貰ったのに、私は、あなたのために何もしてあげられない」,"""You have saved me from danger so many times, and yet I cannot do anything for you.""",
+162,line,,凪の指が髪を撫でる。その感触はやたらおぼろげで、そよ風が髪を撫でているようだ。,"Nagi's fingers stroke my hair. The touch is very faint, as if a soft breeze were stroking it.",
+163,line,凪,「………」,""".........""",
+164,line,,不意に凪の手が止まる。先ほどより顔が近く、吐息が吹きかかった。,"Suddenly, Nagi's hand stops. Her face is closer than before, and I could feel her breath.",
+166,line,,心臓が高鳴って、眠気が覚める。,"My heart pounds, and I'm wide awake.",
+167,line,,気分の悪さすら一瞬忘れて、俺は何をしようとしているのか確かめた。,"For a moment, I even forget how sick I feel and watched to see what she was about to do.",
+168,line,凪,「今はこんな事しかしてあげられないけれど……せめてもの感謝の印を受け取って」,"""This is all that I can do for you right now... but please accept it as a small token of my gratitude.""",
+169,line,,見れば、凪が目を伏せ、唇を寄せてきた。,I look and see that Nagi lowered her eyes and brought her lips closer.,
+170,line,,俺は避ける事も止める事もできないまま、その唇が口に触れる。,"Before I can avoid or stop it, her lips touch my mouth.",
+171,line,凪,「んっ……」,,"FLAG: left in Japanese, review by hand"
+172,line,,夜露で濡れたように艶やかで、なおかつ血色が良くて柔らかい。,,"FLAG: left in Japanese, review by hand"
+173,line,,唇の感触に恍惚とし、いつまでもこうしていたくなる。,,"FLAG: left in Japanese, review by hand"
+174,line,,しかし、すぐに凪が離れていき、思わず肩を押さえてしまう。,"But right away, Nagi draws away, and I hold her by the shoulders without thinking.",
+175,line,凪,「……っ……！？」,"""...!?""",
+176,line,,凪が驚き、目を見開く。硬直しているのか身動きしない。,"Nagi is surprised, and her eyes go wide. Maybe she's frozen stiff. She doesn't move.",
+177,line,,無我夢中でキスをしていると、凪がくぐもった声で抗議をしてきた。,,"FLAG: left in Japanese, review by hand"
+178,line,凪,「んんっ、うんっ……！そ、蒼っ……放しなさいっ……んんっ……！」,,"FLAG: left in Japanese, review by hand"
+179,line,,凪の声で、初めて自分が今何をしているのか気づいた。,"At Nagi's voice, I noticed for the first time what I'm doing.",
+181,line,,慌てて力を緩めると、それと同時にがばっと身を起こす。,"I hurriedly loosen my grip, and at the same moment, she jumps up.",
+182,line,蒼,「す、すまん！　ついっ……！」,"""S-Sorry! I just...!""",
+183,line,,凪の顔は真っ赤で、胸に手をあてて硬直していた。,"Nagi's face was bright red, and she was frozen stiff with a hand on her chest.",
+184,line,凪,「はあっ……はっ……。ま、まさか、寝たふりをしていたの！？」,"""Haah... hah... D-Do not tell me that you were pretending to be asleep!?""",
+185,line,蒼,「違うっ！っていうか、キ……あんな事をされたら目を覚まして当然だろ？」,"""No! I mean, a ki... It's only natural to wake up if you do something like that, isn't it?""",
+186,line,凪,「そ、それはそうかもしれないけれど……！じゃあ、目覚めてすぐに唇を奪うだなんて……」,"""Th-That may be so, but...! But to steal my lips as soon as you wake up...""",
+187,line,蒼,「人聞きの悪い言い方をしないでくれ。先に唇を重ねてきたのは姫の方なのに……」,"""Don't put it in a way that makes me look bad. You're the one who kissed me first, princess...""",
+188,line,凪,「それは……ええと……！」,"""That is... um...!""",
+189,line,,こんなに動揺した凪を見るのは初めてで、俺もやらかしてしまった実感が浮かんでくる。,"It's the first time that I've seen Nagi this shaken, and it begins to sink in for me, too, what I've done.",
+190,line,凪,「さっきは褒美……と言うかお礼ですし、その……不快でなかったのなら結構です……。その様子なら、もう体の方は大丈夫そうですね」,"""That just now was a reward... or rather, my thanks, and, um... if it was not unpleasant, then it is fine... From the looks of it, your body seems to be all right now.""",
+191,line,,凪は思いっきり動揺しながらも、懸命に冷静さを装おうとしている。,"Though she's completely shaken, Nagi is trying as hard as she can to act calm.",
+192,line,,そのおかげか、俺は逆に落ち着きを取り戻す。,"Maybe thanks to that, I, on the other hand, regain my composure.",
+193,line,蒼,「ああ、ありがとう。さっきのが最高の気付け薬になったみたいだ」,"""Yeah, thank you. It looks like that just now was the best pick-me-up.""",
+194,line,,気だるさは残っているが、かなり体調が回復している。,"I still feel sluggish, but I've recovered quite a bit.",
+195,line,凪,"「それは何より……{1}{2}ではなくて！　","""I am glad to hear that...{1}{2} No, that is not it!",
+196,continued,凪,さっきの事は忘れなさい！次期頭首としての命令ですっ！」,"Forget what just happened! That is an order from the next head!""",
+197,line,蒼,「はいはい、姫様。忘れられないとは思うけど、誰にも口外しないから安心してくれ」,"""Yes, yes, princess. I don't think that I can forget it, but I won't tell anyone, so don't worry.""",
+198,line,凪,「今ぐらいは姫は止めて。私もさっきのキスを生涯、忘れないから……」,"""Do not call me princess, at least for now. I, too, will not forget that kiss for the rest of my life...""",
+199,line,,凪が少し悲しげに言い、胸が軽く痛む。,"Nagi says this a little sadly, and my heart aches slightly.",
+200,line,,凪の態度を見ていれば、好意を抱かれていると確信できる。,"When I look at how Nagi behaves, I can be certain that she has feelings for me.",
+201,line,,しかし、身分違いの恋は成り立たない。ましてや、俺は密造された得体の知れない{被造子|ＤＣ}だ。,But a love between different ranks can't work out. Let alone when I'm an unknown Designer's Child who was made in secret.,
+202,line,,俺達が全てを受け入れたとしても、海神のお偉い方は決して許さないだろう。,"Even if the two of us accepted it all, the higher-ups in Watatsumi would never allow it.",
+203,line,,思いを振り切り、俺は周囲に意識を向ける。,I shake off my feelings and turn my mind to my surroundings.,
+204,line,,あの荒涼とした風景はどこにいったのか、窓の外は無機質な建物が立ち並んでいる。,"I wonder where that desolate scenery has gone. Outside the window, there are rows of sterile buildings.",
+205,line,蒼,「ここはいったいどこなんだ？」,"""Where on earth are we?""",
+206,line,凪,「府嶽本社のある府嶽市よ。あなたが気を失っている間にホテルまで運び込んで貰ったのよ」,"""In Fugaku City, where Fugaku's headquarters is. While you were unconscious, I had them carry you to a hotel.""",
+207,line,,そう言われて、俺は気絶に至る経緯を思い出す。,"When she tells me that, I remember what had happened before I fainted.",
+208,line,,脳内チップを確かめてみると、まる一日が過ぎていた。,"When I check my brain chip, a whole day had passed.",
+209,line,蒼,「そうか、すまん。余計な手間をかけさせちまったみたいだな」,"""I see, sorry. It looks like I've caused you extra trouble.""",
+210,line,凪,「それはユーリに言ってあげて。彼女があなたに応急手当をしてくれなかったら、危なかったかもしれないから……」,"""Say that to Yuri. If she had not given you first aid, you might have been in danger...""",
+211,line,ユーリ,「まったく、本当に大変だったよ」,"""Good grief, that was really hard work.""",
+212,line,,廊下にいたのか、タイミングよくユーリが返事をしながら部屋の中に入ってきた。,"Maybe she had been in the corridor. Yuri came into the room with this reply, just at the right moment.",
+213,line,ユーリ,「兄貴を助けてくれって、姫が泣きながら野営地を駆け回ってさ。それを落ち着かせる方が大変だったけどね」,"""The princess ran around the camp in tears, begging everyone to save you, aniki. Calming her down was even harder work, though.""",
+214,line,凪,「泣いてなんかいないわ！ただ、府嶽の人たちに訴えても誰も話を聞いてくれなくて、つい……」,"""I was not crying! It is only that none of the people from Fugaku would listen to me when I appealed to them, so I...""",
+215,line,ユーリ,「どうやら、直翔以外は、姫と関わるなって厳命されていたらしいよ」,"""It looks like everyone except Naoto had strict orders not to get involved with the princess.""",
+216,line,蒼,「そうだったのか……。しかし、応急手当って、何をしたんだ？」,"""So that's how it was... But what did you do for first aid?""",
+217,line,ユーリ,「兄貴、ベッドに寝て。念のためにもう一度『応急手当』を実演しておくから」,"""Aniki, lie down on the bed. I'll demonstrate that 'first aid' to you once more, just to be on the safe side.""",
+218,line,,言われるままにベッドに寝そべると、ユーリが何やらごそごそと支度を始める。,"When I lie down on the bed as she told me, Yuri begins to rummage around and prepare something.",
+219,line,,横になると、昨日のみさきとの遭遇や、ユーリの打ち明け話、倒れる直前に見た夢までが頭に浮かんでごちゃごちゃになる。,"When I lie down, my encounter with Misaki yesterday, what Yuri had confessed and even the dream from right before I collapsed come to my mind and get all mixed up.",
+220,line,,どれが現実で、どこまでが悪い夢だったのか、俺自身にもわからない。,"What was real, and how much of it was a bad dream? I don't know it myself.",
+221,line,蒼,「なあ、ユーリ……。俺の記憶はいったいどこからが本当で、どこからがデタラメなんだ？」,"""Hey, Yuri... How much of my memories is real, and how much is nonsense?""",
+222,line,ユーリ,「少なくとも、中佐と海神に渡り住んだあたりからは正確なんじゃないかと思うよ」,"""I think that they're right from the time that you moved to Watatsumi with the Lieutenant Colonel, at least.""",
+223,line,ユーリ,「……ごめん。ずっと、兄貴を騙していて……」,"""...Sorry. For deceiving you the whole time, aniki...""",
+224,line,,ユーリは苦悩を顔に浮かべている。,There's anguish on Yuri's face.,
+225,line,,おそらく、黙っているのは辛かっただろうと悟る。,I realize that it must have been hard for her to keep quiet about it.,
+226,line,蒼,「気にするな。それに、真相を聞かされても、とても信じられなかっただろうしな」,"""Don't worry about it. And besides, I couldn't have believed it at all even if you'd told me the truth.""",
+227,line,蒼,「正直に言えば、今もまだ信じ切れていない。まだ、心のどこかで、何かの間違いじゃないかと思いたがっている……」,"""To be honest, I still can't quite believe it. Some part of my heart still wants to think that it's some kind of mistake...""",
+228,line,ユーリ,「残念だけど間違いじゃない。兄貴の体調不良がその証拠だよ」,"""Too bad, but it's no mistake. The proof is that you're feeling sick, aniki.""",
+229,line,,ユーリは何やら古めかしい道具を取り出すと、自分の腕に押しつけて引き金を引く。,"Yuri takes out some old-fashioned tool, presses it against her own arm and pulls the trigger.",
+230,line,,今はさほど見かけない医療器具だが、確か注射器という名称だ。,"It's a medical instrument that you hardly ever see nowadays. If I remember correctly, it's called a syringe.",
+231,line,ユーリ,「つっ……！」,"""Ouch...!""",
+232,line,,道具のシリンダー部分に血が溜まっていく。,Blood fills the cylinder of the tool.,
+233,line,蒼,「ユーリ、いったい何をしているんだ！？」,"""Yuri, what on earth are you doing!?""",
+234,line,ユーリ,「輸血だよ。これで症状が少しは治まってくれるはず」,"""A blood transfusion. With this, the symptoms should get a little better.""",
+235,line,,戸惑う俺に、ユーリは自分の血を注入しながら囁いた。,"As I was bewildered, Yuri whispered to me while she injected her own blood into me.",
+236,line,,こんな道具で輸血されるのは初めてのはずだが、この感覚にはなぜか既視感があった。,"It should be the first time that I'm given a blood transfusion with such a tool, but for some reason, the feeling gave me déjà vu.",
+237,line,ユーリ,「兄貴はカトウに捕まった時、ナノ物質を注入されていたのを覚えている？」,"""Aniki, do you remember that they injected you with a nanomaterial when Katou captured you?""",
+238,line,蒼,「ああ……。でもあれって確か、無害なナノ物質じゃなかったのか？」,"""Yeah... But wasn't that a harmless nanomaterial?""",
+239,line,,ナノが普及した時代の兵士なら、ナノに対する対策も施されている。,"In an age when nanotech is everywhere, soldiers are also given protection against it.",
+240,line,,血液中に未知のナノ物質が混入していたが、脳内チップのモニターも異常を検知していなかった。,"There was an unknown nanomaterial in my blood, but the monitor of my brain chip hadn't detected anything unusual, either.",
+241,line,ユーリ,「そう、あれは相手が、普通の人間なら無害な代物だよ」,"""Right, that stuff's harmless if it's an ordinary human.""",
+242,line,ユーリ,「ただ、ある種の被造子に投与された場合は、致命的な効果をもたらすんだ」,"""But if it's given to a certain kind of Designer's Child, the effect is deadly.""",
+243,line,凪,「つまり、蒼は毒を盛られたようなものなのね？」,"""In other words, it is as if Sou had been poisoned?""",
+244,line,ユーリ,「毒を生み出しているのは兄貴自身の体だけどね。カトウが注入したキーに反応して、肉体を自壊させる酵素を内臓が作りはじめているんだ」,"""It's your own body that's making the poison, though, aniki. In reaction to the key that Katou injected, your organs have begun to make an enzyme that makes your body self-destruct.""",
+245,line,ユーリ,「で、あたしの体液には、それを無効化する酵素が含まれているらしい」,"""And it seems that my bodily fluids have an enzyme that neutralizes it.""",
+246,line,,ナノ物質に影響を受けている事そのものが、俺が被造子である決定的な証拠だってことか……。,So the very fact that the nanomaterial affects me is decisive proof that I'm a Designer's Child...?,
+247,line,蒼,「それで、俺はそう長くは生きていられないって事なのか？」,"""So, does that mean that I don't have long to live?""",
+248,line,ユーリ,「多分、ね。あたしが輸血を続ければ、肉体の崩壊を引き延ばす事はできると思うけれど……」,"""Probably. If I keep giving you transfusions, I think that I can put off the collapse of your body, but...""",
+249,line,蒼,「その崩壊のプロセスを根本的に止める手段は無いのか？」,"""Isn't there any way to stop that collapse completely?""",
+250,line,カンナ,《毒は薬があってこそ。府嶽なら知っているかも》,"《Where there's a poison, there's a cure. Fugaku might know.》",
+251,line,凪,「きっとあるに違いないわ。単に蒼を殺したいだけなら、こんな回りくどい方法を使うとは思えないもの」,"""I am sure that there is one. If they only wanted to kill Sou, I cannot think that they would use such a roundabout method.""",
+252,line,ユーリ,「兄貴に自分の立場を自覚させて、言う事を聞かせるつもりだったのかもしれないね」,"""Maybe they wanted to make you realize the position you're in, aniki, and make you do what they say.""",
+253,line,カンナ,《姫に対する揺さぶりにも使える》,"《They can use it to shake the princess, too.》",
+254,line,蒼,「つまり、俺を人質にしたわけか……」,"""In other words, they took me hostage, huh...?""",
+256,line,凪,「心配しないで、蒼。あなたを救う方法を必ず府嶽から聞き出してみせるから」,"""Do not worry, Sou. I will get Fugaku to tell me the way to save you without fail.""",
+257,line,,凪が強く手を握って誓ってくれる。,Nagi firmly grasps my hand and swears it to me.,
+258,line,凪,「今度は私があなたを救う番よ。この命に代えてでも、必ずあなたを救ってみせる」,"""This time, it is my turn to save you. Even if it costs me my life, I will save you without fail.""",
+259,line,,ふと、強烈な既視感を覚えた。,"Suddenly, I felt an intense déjà vu.",
+260,line,,以前にも、凪からこんな言葉を聞いた気がする。,I have the feeling that I've heard these words from Nagi before.,
+261,line,,あの時は、凪から血を注いで貰っていて……,"Back then, Nagi was pouring her blood into me...",
+262,line,凪,「あなたを救う事ができるのなら、私は自分の血の最後の一滴まで、あなたに注ぎ込んでも悔いは無いわ……」,"""If I can save you, I would have no regrets even if I poured my own blood into you to the last drop...""",
+263,line,,いったい、自分の記憶している過去のどこまでが本当で、何を忘れているのか不安になる。,"I become uneasy about how much of the past that I remember is real, and what I've forgotten.",
+264,line,,窓から外を眺めていると、早くも輸血の効果か、気分の悪さが収まって、かわって体が茹だったように熱く火照ってくる。,"As I was looking out of the window, maybe the transfusion was already working. I no longer feel sick, and instead, my body burns as if it were boiling.",
+265,line,,それもまた、自分が{被造子|ＤＣ}である証拠のようで少しもの悲しい。,"That, too, seems like proof that I'm a Designer's Child, and it makes me a little sad.",
+266,line,蒼,「で、肝心の会長と会う約束は取り付けたのか？」,"""So, did you arrange a meeting with the chairman himself?""",
+267,line,凪,「具体的な日取りはあちらの返事待ちよ。少なくとも二、三日は待たされそうな気がするわ」,"""We are waiting for their reply about the exact date. I have the feeling that they will make us wait for at least two or three days.""",
+268,line,ユーリ,「表向き、姫はまだ船に乗っている事になってるしね」,"""Officially, the princess is still on the ship, after all.""",
+269,line,蒼,「そういえば、茉緒達の乗った船は今頃、どこを漂っているんだ？」,"""Come to think of it, where is the ship with Mao and the others drifting around by now?""",
+270,line,,通話で呼びかけてみると、すぐに返答があった。,"When I try to call them, there was an answer right away.",
+272,line,茉緒,《明日の昼にはそちらに着く予定よ》,《We should get there tomorrow at noon.》,
+273,line,蒼,「ってことは、もう、訓練を終わらせたのか？」,"""Does that mean that you've already finished the training?""",
+274,line,茉緒,《ええ、昼夜ぶっ通しでなんとかクリアしてみせたわ。これで私たちも{傭兵斡旋協会|MACE}公認の三等兵よ》,"《Yes, we managed to clear it by going on day and night. With this, we're MACE-certified privates third class, too.》",
+275,line,,胸を張る茉緒だが、疲労を隠せていない。,"Mao puffs out her chest, but she can't hide how tired she is.",
+276,line,凪,「お疲れ様……。本当に大変だったわね」,"""Good work... You really had a hard time.""",
+277,line,茉緒,《そっちこそ随分と大変だったみたいじゃない。トリックスターから軽く経緯は聞いているけれど》,《It looks like you've had quite a hard time yourselves. I've heard roughly what happened from Trickster.》,
+278,line,凪,「心配しないで、今は府嶽の兵隊さんに監視……。もとい、護衛して貰っているから」,"""Do not worry, right now, Fugaku's soldiers are watching us... I mean, guarding us.""",
+279,line,茉緒,《それはお気の毒。早く駆けつけてあげないとね》,《I'm sorry to hear that. We'd better come to your side quickly.》,
+280,line,,茉緒が顔をしかめる。これで隊長が直翔とか聞けば、どんな顔をするだろうか？,Mao grimaces. I wonder what kind of face she'd make if she heard that their captain is Naoto.,
+281,line,茉緒,《とにかく、なるべく早く合流するからそれまでは絶対に無茶をしないこと！わかったわね？》,"《Anyway, we'll join you as soon as possible, so until then, never do anything reckless! Got it?》",
+282,line,凪,「はいはい。わかってるわ、生徒会長さん」,"""Yes, yes. I know, madam student council president.""",
+283,line,,通話を終え、俺達はこの部屋で過ごす事になった。,"The call ends, and we were to spend our time in this room.",
+284,line,,府嶽の目的は未だに見えてこないが、この対応からして尋問の類は受けないだろう。,"I still can't see what Fugaku is after, but judging from this treatment, we probably won't be interrogated.",
+285,line,,事態は動きつつある。,The situation is beginning to move.,
+286,line,,何が待ち受けているとしても、時が来るまで待つしかなかった。,"Whatever is waiting for us, all we could do was wait until the time comes.",
+288,line,,都にも夜が訪れる。,"Night comes to the capital, too.",
+289,line,,窓からは街の明かりが見える。ホログラフと照明が街路をライトアップしている。,"From the window, I can see the lights of the city. Holographs and lamps light up the streets.",
+290,line,,海神とは段違いの、旧世紀の都のような華やかな光景だ。,"It's on a completely different level from Watatsumi, a brilliant sight like a capital of the old century.",
+291,line,ユーリ,「流石、府嶽のお膝元だね。生活の仮想化が進んでいるはずなのに、海神の何倍も賑やかだね」,"""That's Fugaku's home ground for you. Life here should be more virtualized, and yet it's many times livelier than Watatsumi.""",
+292,line,蒼,「ああ。旧世紀の{巨大都市|メガロポリス}もきっと、こんな感じだったんだろうな」,"""Yeah. I'm sure that the megalopolises of the old century were like this, too.""",
+293,line,,だが言葉と裏腹に、華やかな光景に、逆に人類の衰退を感じてしまう。,"But in contrast to my words, the brilliant sight only makes me feel the decline of mankind.",
+294,line,,以前、聞いた『黄昏期』と言う言葉を実感する。,"It brings home to me those words that I'd heard before, 'twilight age'.",
+295,line,,ライトアップされた都は美しいが、ここには記録映像で感じた雑然とした活気ある雰囲気が感じられないのだ。,"The lit-up capital is beautiful, but I can't sense the messy, lively mood here that I'd felt in recorded videos.",
+296,line,蒼,「凪はどうしているんだ？」,"""What's Nagi doing?""",
+297,line,ユーリ,「夕食が終わってから、部屋に閉じこもって、ずっとあちこちと連絡を取りあっていたよ」,"""After dinner, she shut herself up in her room and was in contact with all kinds of people the whole time.""",
+298,line,蒼,「お姫様もいろいろ大変だな……」,"""It's hard to be a princess...""",
+299,line,ユーリ,「仕事が一段落したら、街に連れ出して労ってあげたら？なんなら、ついでにお泊まりでも……」,,"FLAG: left in Japanese, review by hand"
+300,line,蒼,「……いや、止めておこう。蛮族が夜の街に顔を出せば、一悶着が起きそうだ」,"""...No, let's not do that. If a barbarian showed his face in the city at night, there'd probably be some trouble.""",
+301,line,,ふと、神免会長の事を思う。,"Suddenly, I think of Chairman Shinmen.",
+302,line,,会長の生きた時代、彼も{被造子|ＤＣ}として、こんな嫌な思いを味わったのだろうか？,"In the chairman's days, did he, too, go through this unpleasant feeling as a Designer's Child?",
+303,line,,その脱走兵が一代にして、この巨大都市を築いた事を思い、感慨に浸る。,I'm moved when I think that this deserter had built this gigantic city in one generation.,
+304,line,ユーリ,「どうしたの、兄貴？また、気分でも悪くなったとか……？」,"""What's wrong, aniki? Are you feeling sick again...?""",
+305,line,蒼,「いや、お前のおかげで体調は良好だ」,"""No, thanks to you, I'm feeling fine.""",
+306,line,ユーリ,「そりゃよかった。兄貴の体内に、あたしの体液が流れていると思うと、ちょっとゾクゾクして興奮するよ」,,"FLAG: left in Japanese, review by hand"
+307,line,蒼,「お前がいつも通りでいてくれてホッとするよ」,"""I'm relieved that you're the same as ever.""",
+309,line,,俺はベッドに身を投げ出す。,I throw myself on the bed.,
+310,line,,ユーリが気を利かせて、部屋から出て行こうとして、ふと声をかけてきた。,Yuri takes the hint and is about to leave the room when she suddenly spoke to me.,
+311,line,ユーリ,「兄貴、あたしの肝臓は、自壊キーへの抗体を分泌するように改変されているんだ」,"""Aniki, my liver's been altered so that it secretes an antibody to the self-destruction key.""",
+312,line,蒼,「……」,"""...""",
+313,line,ユーリ,「だから、もし、あたしの身に何かあったら、肝臓を兄貴が……」,"""So if anything happens to me, take my liver, aniki...""",
+314,line,蒼,「縁起の悪い話を続けるなら怒るぞ？俺たちは三人で海神に帰るんだ……」,"""I'll get angry if you go on talking about such unlucky things. The three of us are going back to Watatsumi together...""",
+315,line,ユーリ,「ごめん、そうだね……」,"""Sorry, you're right...""",
+316,line,,ユーリが退室し、俺は窓に目を向ける。,"Yuri leaves the room, and I turn my eyes to the window.",
+317,line,,たちまち睡魔が襲ってくる。窓の光に意識がぼやけ、またもや白昼夢が浮かんできた。,"Drowsiness comes over me at once. The light in the window blurs my consciousness, and once again, a daydream came to me.",
+320,line,凪,「また、軍事衝突が起きたのですか……？」,"""Has there been another military clash...?""",
+321,line,,白昼夢の中、少し大人びた凪が不安そうな顔をしている。,"In the daydream, a slightly more grown-up Nagi has an uneasy look on her face.",
+322,line,蒼,「元々はあちらが仕掛けてきた事だ。被造子の製造を制限された件で、彼らは我々を恨んでいるらしい」,"""They were the ones who started it. It seems that they resent us because their production of Designer's Children was restricted.""",
+323,line,凪,「彼らの統治体制が変わっても、争いは終わらないのですね……」,"""Even if their system of rule changes, the conflict does not end...""",
+324,line,蒼,「まだまだ我らは弱小の新興勢力だからな。彼らと我々の立場が逆転するまで、これからも、何度も同じ事が起きるだろう」,"""We're still a small, rising power, after all. Until our positions are reversed, the same thing will probably happen many more times.""",
+325,line,凪,「この子のためにも、私たちのためにも、早く平和な時代が来るといいですね」,"""For this child's sake and for ours, too, I hope that a peaceful age will come soon.""",
+326,line,,凪が赤子を抱き上げ、愛しそうに頬ずりする。,Nagi picks up a baby and lovingly presses her cheek to its own.,
+327,line,,『俺』の感情が、白昼夢を見ている俺の中に流れ込んでくる。,The feelings of 'me' flow into the me who's having the daydream.,
+328,line,,愛しさと、その対象を失ってしまいそうな焦燥感と怯え、そんな思いを抱かせる海神への恐怖……。,"Love, the impatience and dread that he might lose the ones he loves, and the fear of Watatsumi, which makes him feel that way...",
+329,line,,海神が存続する限り、被造子に平和な時代など訪れない。,"As long as Watatsumi exists, no peaceful age will come for Designer's Children.",
+330,line,,彼らに潰されてしまわないよう、府嶽の地位を確固たるものに成長させねばと誓った。,I swore that I would have to make Fugaku grow and secure its position so that they won't crush us.,
+333,line,凪,「蒼、起きている……？」,"""Sou, are you awake...?""",
+334,line,蒼,「……あっ？ああ、鍵は開いている、入ってきてくれ」,"""...Ah? Yeah, it's not locked, come in.""",
+335,line,,寝ぼけ眼を擦りながら、体を起こす。,I rub my sleepy eyes and sit up.,
+343,line,凪,「ごめんなさい。もしかして、起こしてしまったかしら？」,"""I am sorry. Did I perhaps wake you up?""",
+344,line,蒼,「いや、気にするな。単にうとうとしていただけだから」,"""No, don't worry about it. I was only dozing.""",
+345,line,,奇妙な夢を見ていたのは覚えているが、早くも夢の詳細は失われている。,"I remember that I was having a strange dream, but the details of the dream are already gone.",
+346,line,,ただ、凪と夫婦であり、何かに怯えていたようだ。,I only know that I was married to Nagi and seemed to be afraid of something.,
+347,line,,神免会長の話と、自分達の境遇が、頭の中で混じり合っておかしな夢を見てしまったのだろうか。,"Maybe the story of Chairman Shinmen and our own situation had gotten mixed up in my head, and that's why I had a weird dream.",
+348,line,凪,「……。どうしたのかしら？私の顔をしげしげと見て？」,"""......What is it? You are staring at my face.""",
+349,line,蒼,「なんでもない。それより、凪こそ、何か用か？」,"""It's nothing. More importantly, what about you, Nagi? Do you need something?""",
+350,line,凪,「え、ええ、大した用事でもないのだけれど……。少しだけ、話をしてもかまわないかしら？」,"""Y-Yes, it is nothing important, but... Do you mind if we talk for a little while?""",
+351,line,,黙って頷くと、俺の側に座った。,"When I nod in silence, she sat down at my side.",
+352,line,,シャワーでも浴びてきたのか、凪の香りが鼻をくすぐる。,Maybe she had taken a shower. Nagi's scent tickles my nose.,
+353,line,,少しそわそわしている様子で、妙な期待をしてはいけないと思いつつ、俺の胸は高鳴る。,"She seems to be a little restless, and though I tell myself that I mustn't get any strange hopes up, my heart pounds.",
+354,line,蒼,「で、話ってなんだ？」,"""So, what is it?""",
+355,line,凪,「実はカンナに頼んで神免会長の事を調べてもらったの。あなたも興味があるんじゃないかと思って来たのだけれど」,"""To tell the truth, I had asked Kanna to look into Chairman Shinmen. I thought that you might be interested in it, too, so I came.""",
+356,line,蒼,「……。そりゃ興味はあるが、用件ってそれなのか？」,"""......Of course I'm interested, but is that what you wanted?""",
+357,line,凪,「ええ、他に何があると言うのかしら？」,"""Yes, what else would there be?""",
+358,line,,残念なようなホッとしたような複雑な思いで、俺はデータを共有してもらう。,"With mixed feelings, half disappointed and half relieved, I have her share the data with me.",
+359,line,,序盤は既知の情報だ。会長が府嶽を設立するまでの経緯を読み流し、次に進む。,The first part is what I already know. I skim through how the chairman founded Fugaku and go on to the next part.,
+360,line,,会長婦人が長男を生み、彼が成人する頃、会長夫妻は共に肉体を捨ててイモータルとなった。,"The chairman's wife gave birth to their eldest son, and around the time that he came of age, the chairman and his wife both abandoned their bodies and became Immortals.",
+361,line,,今から五十年ほど前の事だ。,That was about fifty years ago.,
+362,line,,以来、会社の実務からは退いているが、未だ府嶽内では絶対的な権力を持っている。,"Since then, he has withdrawn from the company's daily business, but he still holds absolute power inside Fugaku.",
+363,line,蒼,「富と地位と伴侶を得て、仮想での不老不死まで手に入れて、絵に描いたような成功者の人生だな」,"""He got wealth, status, a companion and even eternal youth in cyberspace. It's the life of a picture-perfect success.""",
+364,line,凪,「ただ、その成功の裏で、家庭不和の噂もあるらしいの。なにか、奥さんと上手くいっていないとか……」,"""But behind that success, there seem to be rumors of trouble at home, too. That he is not getting along well with his wife...""",
+365,line,蒼,「ありがちなゴシップじゃないのか？本当に不仲なら、一緒に{離脱者|アウトサイダー}化なんかしないだろうし」,"""Isn't that the usual gossip? If they were really on bad terms, they wouldn't have become Outsiders together.""",
+366,line,,資料にもゴシップ一覧が載っているが、いかにも陰謀論めいた話だらけだ。,"There's a list of gossip in the material, too, but it's full of stories that sound just like conspiracy theories.",
+367,line,,ただ、そこにさらっと海神の謀略が紛れているのが皮肉に思える。,But I find it ironic that Watatsumi's plots are casually mixed in there.,
+368,line,凪,「そう思うけど、もし、本当なら悲しいわね。命がけの逃避行でやっと結ばれた二人なのに」,"""I think so, too, but if it is true, that is sad. When the two of them had finally been joined together after eloping at the risk of their lives.""",
+369,line,,不意に凪がしなだれかかってくる。,"Suddenly, Nagi leans against me.",
+370,line,,俺は驚き、その体を受け止める。意図せず凪を抱くような姿勢になってしまう。,"I'm surprised and catch her body. Without meaning to, I end up as if I were holding Nagi in my arms.",
+371,line,凪,「蒼……」,"""Sou...""",
+372,line,,凪は身を引き離そうともせず、間近から潤んだ瞳で俺を見つめて囁く。,"Nagi doesn't try to draw away, gazes at me with moist eyes from close up and whispers.",
+373,line,凪,「こんな時に不謹慎だけど……。実は私、少しだけ、心がときめいているわ」,"""It is improper at a time like this, but... To tell the truth, my heart is throbbing, just a little.""",
+374,line,蒼,「凪……」,"""Nagi...""",
+375,line,凪,「私は幼い頃から、海神から一歩も出る事が許されなくて、ずっと、誰かが島から連れ出してくれるのを夢見てきたの」,"""Ever since I was little, I was not allowed to take a single step out of Watatsumi, and I have always dreamed of someone taking me away from the island.""",
+376,line,凪,「勿論、それが幼い願望だって気づいていたわ。自分が恵まれた暮らしをしているのはわかっているし、たとえお飾りでも、責任から逃れてはいけないと思ってる」,"""Of course, I had noticed that it was a childish wish. I know that I live a blessed life, and I think that even as an ornament, I must not run from my responsibility.""",
+377,line,凪,「なのに、蒼と出会って、あなたの事を深く知るにつれ、幼い夢が蘇って、強くなる一方で……」,"""And yet, after I met you and got to know you better, Sou, my childish dream came back and only grows stronger and stronger...""",
+378,line,,凪が言葉を詰まらせる。ついで、潤んだ瞳を隠すように俺の胸に顔を埋めてきた。,Nagi is at a loss for words. Then she buried her face in my chest as if to hide her moist eyes.,
+379,line,,切なくなって、凪の後頭部を撫でる。,"My heart aches, and I stroke the back of Nagi's head.",
+380,line,凪,「ねえ、蒼……。もし、全てのトラブルが解決して、それでも、私たちがまだ、共に生きていたら……」,"""Hey, Sou... If all the trouble is settled, and if we are still alive together after that...""",
+381,line,,凪は逆らわず、顔を伏せたままで呟くが、その先の言葉を続けられない。,"Nagi doesn't resist and murmurs this with her face still lowered, but she can't go on.",
+382,line,,きっと自分を連れ出して逃げて欲しいと言いたいが、立場への責任感が邪魔をして言葉にできないのだろう。,"I'm sure that she wants to say that she'd like me to take her and run away, but her sense of responsibility for her position gets in the way, and she can't put it into words.",
+383,line,,俺はそれを察すると、凪の肩に手をかけて顔を起こす。,"I sense that, put my hands on Nagi's shoulders and raise her face.",
+384,line,蒼,「姫、以前、約束してもらったご褒美を今、貰ってもかまわないな？」,"""Princess, do you mind if I take that reward now that you once promised me?""",
+385,line,凪,「え……？」,"""Huh...?""",
+386,line,,凪が目を見開き、俺は顔を寄せていく。,"Nagi's eyes go wide, and I bring my face closer.",
+387,line,,凪が拒絶しないのを良いことに、そのまま唇を重ねる。,"Since Nagi doesn't refuse, I put my lips on hers.",
+388,line,凪,「んっ、んんっ……」,,"FLAG: left in Japanese, review by hand"
+389,line,,再び甘い感触を味わう。今度は凪も感触に酔うようにもぞもぞと唇を蠢かせる。,,"FLAG: left in Japanese, review by hand"
+390,line,,感触に誘われ、ついつい、舌を差し入れてしまう。,,"FLAG: left in Japanese, review by hand"
+391,line,凪,「……んあっ……！？」,,"FLAG: left in Japanese, review by hand"
+392,line,,流石に凪が驚き、目を開くが、すぐにゆっくりと瞼が閉じていく。,,"FLAG: left in Japanese, review by hand"
+393,line,,そして、俺の舌を受け止めようと、頑張って舌を突き出してくる。,,"FLAG: left in Japanese, review by hand"
+394,line,凪,「んううっ……んっ、んああっ……」,,"FLAG: left in Japanese, review by hand"
+395,line,,手を出してはいけないお嬢様にディープキスをしている事に罪悪感を感じつつも、喜びを感じる。,,"FLAG: left in Japanese, review by hand"
+396,line,,姫も同じ思いを抱いているのか、おずおずとキスが激しくなっていく。,,"FLAG: left in Japanese, review by hand"
+397,line,,かくして、息もつけないキスが続く。,,"FLAG: left in Japanese, review by hand"
+398,line,凪,「んあっ、{1}はっ……ん、んはぁっ……！」,,"FLAG: left in Japanese, review by hand"
+400,line,,息が切れてしまって、凪がやっと唇を引き離した。,,"FLAG: left in Japanese, review by hand"
+401,line,,俺は鼻と鼻を接して囁きかける。,"With our noses touching, I whisper to her.",
+402,line,蒼,「俺は凪から解任されない限り、これからも凪専属の護衛だ」,"""As long as you don't dismiss me, I'll go on being your personal bodyguard, Nagi.""",
+403,line,凪,「はあっ……はあっ……蒼……」,"""Haah... haah... Sou...""",
+404,line,蒼,「凪が連れて逃げろと望むのなら、神免会長がそうしたように、凪を連れて逃げてやる」,"""If you want me to take you and run away, I'll take you and run away, just as Chairman Shinmen did.""",
+405,line,凪,「蒼っ……！」,"""Sou...!""",
+406,line,,凪が飛びつくように抱きついてきた。,Nagi threw her arms around me.,
+407,line,凪,「ありがとう……。今はその言葉だけで十分です……」,"""Thank you... Right now, those words alone are enough...""",
+408,line,,凪の言葉が震えていて、愛しさで胸がいっぱいになる。,"Nagi's voice is trembling, and my heart fills with love for her.",
+409,line,,同時に、凪の肉体の感触に体が反応してしまう。,,"FLAG: left in Japanese, review by hand"
+410,line,凪,「……い、いいですよ、蒼」,,"FLAG: left in Japanese, review by hand"
+411,line,,凪も肉体の変化を感じ取ったのか、抱きついたままで囁いてくる。,,"FLAG: left in Japanese, review by hand"
+412,line,凪,「ずっと私の側に居て、私を守ってくれると誓うのなら……。あ、あなたの望むままにしてください……」,,"FLAG: left in Japanese, review by hand"
+413,line,,耳元で囁かれ、もう、俺は我慢ができなかった。,,"FLAG: left in Japanese, review by hand"
+414,line,,凪も望んでいるのが伝わってくる。,,"FLAG: left in Japanese, review by hand"
+415,line,,俺は凪の背中に手を伸ばし、服をはだけさせた。,,"FLAG: left in Japanese, review by hand"
+416,line,,凪は上着をはだけさせて、そのまま促されるようにベッドに仰向けで寝ていた。,,"FLAG: left in Japanese, review by hand"
+417,line,,俺を受け入れてはいるものの、先ほどの言葉とは反対に体はがちがちに硬くなっている。,,"FLAG: left in Japanese, review by hand"
+418,line,蒼,「綺麗だ……」,,"FLAG: left in Japanese, review by hand"
+419,line,凪,「そんな風に言わないでちょうだい……」,,"FLAG: left in Japanese, review by hand"
+420,line,蒼,「事実を言ったまでだ。好きな女が肌を晒してるんだからな」,,"FLAG: left in Japanese, review by hand"
+421,line,凪,「もう……バカ……」,,"FLAG: left in Japanese, review by hand"
+422,line,,経験のなさはお互い様だが、男としてリードしたい。,,"FLAG: left in Japanese, review by hand"
+423,line,,凪の隣に横たわりながら、胸に手を伸ばす。,,"FLAG: left in Japanese, review by hand"
+424,line,凪,「あっ……ふ、んんっ……」,,"FLAG: left in Japanese, review by hand"
+425,line,,手のひらから凪の熱が伝わる。,,"FLAG: left in Japanese, review by hand"
+426,line,,高級感のある下着は絹みたいに滑らかで、布越しでもその下にある膨らみの柔らかさを十分に感じ取れる。,,"FLAG: left in Japanese, review by hand"
+427,line,,胸は口の中で蕩ける洋菓子のようで、力を入れたら入れるほど形が変わっていた。,,"FLAG: left in Japanese, review by hand"
+428,line,凪,「ダメ、やっ、んん……！」,,"FLAG: left in Japanese, review by hand"
+429,line,蒼,「悪い、痛かったか？力加減がわからなくて、つい」,,"FLAG: left in Japanese, review by hand"
+430,line,凪,「ううん、違うの……初めての感覚だから戸惑っていて……」,,"FLAG: left in Japanese, review by hand"
+431,line,凪,「これが気持ちいいってことなのね……慣れるまでは時間がかかり……{1}あんっ……」,,"FLAG: left in Japanese, review by hand"
+432,line,,凪は甘い吐息を漏らしながら、俺の愛撫を受け入れる。,,"FLAG: left in Japanese, review by hand"
+433,line,,ベッドの上で身じろぐ度に髪が乱れて、スカートにも皺が寄っていく。,,"FLAG: left in Japanese, review by hand"
+434,line,凪,「あ、つっ……んん……はぁっ……」,,"FLAG: left in Japanese, review by hand"
+435,line,,力加減はわからないが、時折何かに耐えるように眉を寄せている。,,"FLAG: left in Japanese, review by hand"
+436,line,,気を遣うなと言いたいが、凪はこんな時にも気丈に振る舞うだろう。,,"FLAG: left in Japanese, review by hand"
+437,line,蒼,「まったく、意地っ張りなお姫様だ……」,,"FLAG: left in Japanese, review by hand"
+438,line,凪,「も、もう……こんな時にまで姫様って呼ばないで……」,,"FLAG: left in Japanese, review by hand"
+439,line,蒼,「だったら、もっと素直になってくれないと。俺も未経験なんだからな」,,"FLAG: left in Japanese, review by hand"
+440,line,,そんな風に大人ぶりながらも、俺は先走らないように耐えるだけで精一杯だった。,,"FLAG: left in Japanese, review by hand"
+441,line,,布一枚隔てた状態でお預けの気分になりながら、その障害を取り除いていく。,,"FLAG: left in Japanese, review by hand"
+442,line,凪,「あ、あぁ……」,,"FLAG: left in Japanese, review by hand"
+443,line,,下着を取り、凪の胸があらわになった。,,"FLAG: left in Japanese, review by hand"
+444,line,,傷一つない柔肌が双丘のように盛り上がって、その頂上には桃色の突起がある。,,"FLAG: left in Japanese, review by hand"
+445,line,,まさしく純粋培養で育てられたような体に、俺は食い入るように見つめてしまう。,,"FLAG: left in Japanese, review by hand"
+446,line,凪,「さらし者に、しないでください……私も恥ずかしいんですから……」,,"FLAG: left in Japanese, review by hand"
+447,line,蒼,「目に焼き付けておこうと思ってな」,,"FLAG: left in Japanese, review by hand"
+448,line,凪,「いつでも見られます……私たちがこうして一緒にいる限り、離れることはないんですから…………」,,"FLAG: left in Japanese, review by hand"
+449,line,凪,「だから温めてください……今こうしている間は、たった一人の女として……」,,"FLAG: left in Japanese, review by hand"
+450,line,,俺は返事をするように口付けし、乳房に直接触れる。,,"FLAG: left in Japanese, review by hand"
+451,line,凪,「あっ……はぁ……」,,"FLAG: left in Japanese, review by hand"
+452,line,,下着で支えられていた乳房の形が崩れて、胸が上下する度に揺れる。,,"FLAG: left in Japanese, review by hand"
+453,line,,その感触を堪能するように手のひらで包み込むと、凪はぴくりと揺れた。,,"FLAG: left in Japanese, review by hand"
+454,line,凪,「そ、蒼っ……熱い……あなたの手で火傷しちゃい……んあっ……」,,"FLAG: left in Japanese, review by hand"
+455,line,,最初はマッサージするように優しく、上下に揺らしていく。,,"FLAG: left in Japanese, review by hand"
+456,line,凪,「はぁっ……はっ、ん、そこっ……！」,,"FLAG: left in Japanese, review by hand"
+457,line,,凪が感じやすい動きを見つけると、それを重点的に……。,,"FLAG: left in Japanese, review by hand"
+458,line,,手のひらで自在に変化する乳房は揉みしだきたくなる衝動を目覚めさせる。,,"FLAG: left in Japanese, review by hand"
+459,line,凪,「あぁっ……はっ、ん、んんっ……くっ……」,,"FLAG: left in Japanese, review by hand"
+460,line,,眉を寄せる回数は徐々に減って、その体は熱を帯びていた。,,"FLAG: left in Japanese, review by hand"
+461,line,,小高い丘にある突起はぷっくりと膨らんで、指の腹で擦るだけでさらに熱くなる。,,"FLAG: left in Japanese, review by hand"
+462,line,凪,「んっ……{1}はぁっ！　あ、んん、んっ……！」,,"FLAG: left in Japanese, review by hand"
+463,line,,凪は唇をきゅっと閉じて、声が部屋の外に漏れないようにしていた。,,"FLAG: left in Japanese, review by hand"
+464,line,,加虐心がくすぐられてしまい、しばらく続けていると、凪は拗ねるような目で見つけてくる。,,"FLAG: left in Japanese, review by hand"
+465,line,凪,「あ、あなたって上手なのね……本当に未経験なの……？」,,"FLAG: left in Japanese, review by hand"
+466,line,蒼,「ただの受け売りだ。男は好きな女の前では格好つけたくなるんだよ」,,"FLAG: left in Japanese, review by hand"
+467,line,凪,「本当……？それにしては手慣れているけど……」,,"FLAG: left in Japanese, review by hand"
+468,line,,やけに突っかかる凪。,,"FLAG: left in Japanese, review by hand"
+469,line,蒼,「もしかして、焼きもちを焼いてるのか？」,,"FLAG: left in Japanese, review by hand"
+470,line,凪,「ち、違うわ……そういう意味じゃなくて、ただ興味本位で……」,,"FLAG: left in Japanese, review by hand"
+471,line,,そこまで言葉にして、凪は恥ずかしそうに視線をそらす。,,"FLAG: left in Japanese, review by hand"
+472,line,凪,「だって、私だけ戸惑っているみたいだもの……せめて同じ気持ちを共有したいわ……」,,"FLAG: left in Japanese, review by hand"
+473,line,蒼,「心配しなくていい……俺のすべては凪のものだ……」,,"FLAG: left in Japanese, review by hand"
+474,line,,俺は唇を重ねつつ、溢れんばかりの想いを凪に注ぐ。,,"FLAG: left in Japanese, review by hand"
+475,line,凪,「んんっ……んっ、ちゅっ……ん、はぁ……」,,"FLAG: left in Japanese, review by hand"
+476,line,凪,「まだ……ちゅっ、もっと……蒼の、欲しい……んぁっ、んっ……」,,"FLAG: left in Japanese, review by hand"
+477,line,蒼,「俺だって、凪が欲しい……誰にも奪われないように……」,,"FLAG: left in Japanese, review by hand"
+478,line,凪,「ええ、そうして……あなた以外が触れられないように……」,,"FLAG: left in Japanese, review by hand"
+479,line,,凪も俺に応えて、お互いの舌を蛇のように絡めていく。,,"FLAG: left in Japanese, review by hand"
+480,line,,二人で口内のすべてを共有しながら、息が続く限り延々と……想いの強さを主張するように繰り返す。,,"FLAG: left in Japanese, review by hand"
+481,line,凪,「ちゅっ、ちゅっ、んっ……んんっ、ぁっ……！」,,"FLAG: left in Japanese, review by hand"
+482,line,,その間も胸への愛撫を続けながら、俺は徐々に片手を下半身へと向けていた。,,"FLAG: left in Japanese, review by hand"
+483,line,,脇腹から下腹を伝い、太股の付け根まで……じんわりと汗ばんだ肌を指先で撫でていく。,,"FLAG: left in Japanese, review by hand"
+484,line,凪,「ちゅっ、んはっ……ぁっ……そこ……」,,"FLAG: left in Japanese, review by hand"
+485,line,,スカートの中に手を入れたところで凪が反応し、息づかいを感じる距離で見つめてくる。,,"FLAG: left in Japanese, review by hand"
+486,line,凪,「はぁっ、はっ……あ……んっ……」,,"FLAG: left in Japanese, review by hand"
+487,line,,しばらくの間、俺達は何もせずに見つめ合う。,,"FLAG: left in Japanese, review by hand"
+488,line,,鼓動は緩やかになるものの、まるで気持ちが加速するように感情の高ぶりが止まらない。,,"FLAG: left in Japanese, review by hand"
+489,line,凪,「蒼、好きよ……こんな気持ちは初めて……」,,"FLAG: left in Japanese, review by hand"
+490,line,蒼,「ああ、俺もだ……」,,"FLAG: left in Japanese, review by hand"
+491,line,,だからこそ、もっと先に進みたい。今自分が感じているすべてを注いでしまいたい。,,"FLAG: left in Japanese, review by hand"
+492,line,,俺は下着に指を引っかけて、凪に視線で問いかける。,,"FLAG: left in Japanese, review by hand"
+493,line,凪,「…………」,"""......""",
+494,line,,顔を赤らめたまま、小さく頷く凪。,,"FLAG: left in Japanese, review by hand"
+495,line,凪,「優しくして、くださいね……」,,"FLAG: left in Japanese, review by hand"
+496,line,蒼,「凪もそんなことを言うんだな」,,"FLAG: left in Japanese, review by hand"
+497,line,凪,「当たり前です……私だって、女の子なんですから……」,,"FLAG: left in Japanese, review by hand"
+498,line,,もしも今抱きしめたら、破裂しそうなほどの鼓動が聞こえるだろう。,,"FLAG: left in Japanese, review by hand"
+499,line,,俺はまだ誰も立ち入った事がない場所に踏み込むため、下着を脱がせようとした。,,"FLAG: left in Japanese, review by hand"
+503,line,みさき,だめっ、そこから先は私のものっ……！,,"FLAG: left in Japanese, review by hand"
+504,line,蒼,「……っ……！？」,"""......!?""",
+505,line,,とっさに身を引き離す。,,"FLAG: left in Japanese, review by hand"
+506,line,,見れば、凪も頭を押さえ、驚きと怯えに表情を歪ませていた。,,"FLAG: left in Japanese, review by hand"
+507,line,凪,「今のは、いったい……？」,"""What on earth was that just now...?""",
+508,line,蒼,「もしかして、お前もみさきの声を聞いたのか？」,"""Did you maybe hear Misaki's voice, too?""",
+509,line,凪,「え、ええ……」,"""Y-Yes...""",
+510,line,,凪が頷く。,Nagi nods.,
+511,line,,……どういうことだ？みさきの声は俺だけの空想のはずだ。,...What does this mean? Misaki's voice should only be in my imagination.,
+512,line,,それが、凪にまで聞こえるなんて……。,"And yet, even Nagi could hear it...",
+513,line,蒼,《みさき、お前、どこかから俺たちを見ているのか？》,"《Misaki, are you watching us from somewhere?》",
+514,line,,おそるおそる呼びかけるが、もちろんみさきからの返事は無い。,"I timidly call out to her, but of course, there's no answer from Misaki.",
+515,line,,そこで凪が中空に目を見据えて、誰かから通話を受けている様子を見せた。,"Just then, Nagi fixes her eyes on empty space and seemed to be receiving a call from someone.",
+516,line,凪,「……」,"""...""",
+517,line,蒼,「どうした、凪？」,"""What's wrong, Nagi?""",
+518,line,凪,「思わぬお誘いよ。神免会長との会談の前に、執行部の人たちが別口で面会を求めて来ているの」,"""It is an unexpected invitation. Before the meeting with Chairman Shinmen, the people of the executive board are asking to meet us separately.""",
+519,line,蒼,「執行部って、府嶽の執行部がか？」,"""The executive board? You mean Fugaku's executive board?""",
+520,line,凪,「ええ……。それも内密かつ大至急、できれば明朝にでも会いたいらしいわ」,"""Yes... And it seems that they want to meet us in secret and as soon as possible, tomorrow morning if we can.""",
+521,line,,凪が不審な顔を浮かべる。,Nagi has a suspicious look on her face.,
+522,line,,なぜ会長と会談する前に、このような提案がなされるのだろうか？,Why would they make such a proposal before the meeting with the chairman?,
+523,line,,可能性はいくつも考えられるが、今は断定できるものはない。,"I can think of any number of possibilities, but there's nothing that I can say for certain right now.",
+524,line,蒼,「行くしかなさそうだな……」,"""It looks like we have no choice but to go...""",
+525,line,,何か嫌な予感がする。,I have a bad feeling about this.,
+526,line,,俺達の上空に立ちこめている暗雲がさらに{蜷局|とぐろ}を巻いたように思えた。,I felt as if the dark clouds hanging over us had coiled up even further.,
+527,notice,,セーブしますか？,Do you want to save?,

@@ -1,0 +1,11 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+2,line,,適当にボタンを連打していたら連続して攻撃が繋がったりした事ありませんか？,Have you ever mashed the buttons and seen your attacks connect one after another?,
+3,line,,例えばこういう風に…,"Like this, for example...",
+4,line,,このように連続して攻撃をヒットさせるテクニックを『コンボ』といいます。,"Landing attacks in a row like this is called a ""combo"".",
+5,line,,やり方は簡単です。今決めたコンボは…,It's easy to do. The combo you just saw was...,
+6,line,,Ａボタン,A button,
+7,continued,,"　→　Ｂボタン",→ B button,
+8,continued,,"　→　Ｃボタン",→ C button,
+9,line,,…こんな感じで、攻撃がヒットしたら別のボタンを押してテンポ良く兵装を出せばＯＫです。,"...Just like that. When an attack hits, press another button and bring out your weapons in a steady rhythm.",
+10,line,,ただ、一度出した兵装はヒートゲージが０に戻るまで出せない為、無限に当て続ける事はできません。,"However, a weapon you've used can't be used again until the Heat Gauge is back to 0, so you can't go on forever.",
+11,line,,装備画面で繋がりやすい兵装の組み合わせを色々と考えてみてはいかがでしょうか。,Why not visit the Equipment menu and look for weapons that link together well?,

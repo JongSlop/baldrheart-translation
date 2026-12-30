@@ -1,0 +1,546 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+4,line,ヴィルヘルム,「ご苦労だったな、二人とも」,"""Good work, you two.""",
+6,line,茉緒,「あの！　今、戦争の状況は……！」,"""Um! What's the state of the war right now...!?""",
+7,line,ヴィルヘルム,「連中の目的は施設の占拠だったらしい。府嶽の全部隊が進軍を停止している」,"""It seems that their objective was to occupy the facility. All of Fugaku's troops have halted their advance.""",
+8,line,,親父が作戦室のスクリーンの方を顎で指し示した。,My old man pointed his chin at the screen in the operations room.,
+9,line,ヴィルヘルム,「今、凪様と代行が、府嶽のトップと交渉中だ」,"""Nagi-sama and the acting head are in negotiations with Fugaku's top brass right now.""",
+10,line,,スクリーンには府嶽のお偉方らしい顔が映し出され、解放されたばかりとおぼしき代行が、それを見上げている。,"The screen shows the faces of what seem to be Fugaku's bigwigs, and the acting head, who looks to have only just been freed, is looking up at them.",
+12,line,府嶽幹部,《君たちは狂ったか？そんな事をすれば、統合政府の介入を招くだけだぞ！？》,"《Have you people lost your minds? If you do such a thing, you will only invite the Union government to intervene!》",
+13,line,府嶽幹部,《間違い無く、衛星軌道上からの猛爆を受けてお終いだ。島民を巻き添えにする気かね？》,"《Without a doubt, it will end in heavy bombardment from satellite orbit. Do you mean to drag the islanders into it?》",
+14,line,茉緒,「府嶽の人たち、何をあんなに怒っているんですか？」,"""What are the people from Fugaku so angry about?""",
+15,line,ヴィルヘルム,「凪様が代行を通じて警告した。停戦交渉に応じなければ、バイオアセンブラにて腐食性増殖ナノ物質の増殖を開始すると……」,"""Nagi-sama warned them through the acting head. If they don't agree to ceasefire talks, she'll start growing corrosive, self-replicating nanomaterial in the bio-assembler...""",
+16,line,ヴィルヘルム,「すでに、プラントには違法レシピがセットされ、起動されれば数分でプラント施設は上陸した府嶽の部隊もろとも崩壊する」,"""An illegal recipe has already been set in the plant. Once it's started, the plant facility will collapse within minutes, along with the Fugaku troops who have landed.""",
+17,line,茉緒,「なっ！？姫、あんた、海神を滅ぼす気なのっ！？」,"""What!? Princess, do you mean to destroy Watatsumi!?""",
+19,line,蒼,「落ち着け！凪にだって考えがあるんだろう。ヤケクソで自爆テロを引き起こすわけはない」,"""Calm down! Nagi must have something in mind, too. She wouldn't carry out a suicide bombing out of desperation.""",
+20,line,ヴィルヘルム,「無論、これはブラフだ。それにこうしておけば、府嶽もうかつにはバイオアセンブラに手を出せないだろうからな」,"""Of course, this is a bluff. Besides, as long as we do this, Fugaku can't carelessly lay a hand on the bio-assembler, either.""",
+21,line,茉緒,「そう……。危ない駆け引きだけど、姫を信じるしかないのね」,"""I see... It's a dangerous game, but we have no choice but to believe in the princess.""",
+22,line,,茉緒は歯を食いしばって、交渉の行方を見守る。,Mao clenches her teeth and watches over the course of the negotiations.,
+23,line,,一方、代行は凪の代理として、府嶽の面々と交渉を続けていた。,"Meanwhile, the acting head was going on with the negotiations with Fugaku's people as Nagi's proxy.",
+25,line,沖,「凪様……」,"""Nagi-sama...""",
+27,line,凪,「相当、効いているようですね。再度、暮沼市議と府嶽の密約を掴んでいる事を匂わせてください」,"""It seems to be working quite well. Please hint once more that we know of the secret pact between Councilman Kurenuma and Fugaku.""",
+28,line,沖,「よろしいのですか？まだ、雄大の尋問は終わっておりませんが？」,"""Are you sure? Yuudai's interrogation isn't over yet, you know?""",
+29,line,,凪が無言で頷くと、代行は府嶽の幹部らに呼びかけた。,"Nagi nods without a word, and the acting head called out to Fugaku's executives.",
+30,line,沖,「すでに暮沼雄大は確保した。統合が介入することになれば、彼と府嶽の間で結ばれた密約も明るみになるだろう」,"""We have already secured Kurenuma Yuudai. If the Union should intervene, the secret pact made between him and Fugaku will come to light, too.""",
+31,line,沖,「しかし、我々が望むのは海神の存続、島民の自治と自活できる環境の維持だけだ。諸君らと共倒れになるのは本意ではない」,"""But all we want is for Watatsumi to survive, and for the islanders to keep their self-government and a livable environment. We have no wish to go down together with you.""",
+32,line,府嶽幹部,《私達の権限では即答できん。返答は会長の指示を仰いでからにさせてくれ》,《We do not have the authority to give you an immediate answer. Let us reply after we have asked for the chairman's instructions.》,
+33,line,府嶽幹部,《四十八時間の休戦を受け入れよう。聞こえていましたね、{将軍|ジェネラル}？》,"《We will accept a forty-eight-hour ceasefire. You heard that, did you not, General?》",
+35,line,岩永中将,《承知した。やれやれ、小細工を労した結果がこれかね……》,"《Understood. Good grief, so this is what comes of petty tricks...》",
+36,line,,将軍の目つきが険しい。どうやら中将は事の成り行きに不満を抱いているらしかった。,The look in the General's eyes is grim. It seems that the lieutenant general was dissatisfied with how things had turned out.,
+38,line,,そして交渉が終わり、府嶽の幹部らの姿がスクリーンから消失する。,"And then the negotiations end, and Fugaku's executives disappear from the screen.",
+39,line,凪,「ふうっ……」,"""Phew...""",
+40,line,沖,「お疲れ様でした。どうやら、これで時間稼ぎはできそうですな」,"""Thank you for your hard work. It looks like this will buy us some time.""",
+41,line,凪,「それにしても……この場に至っても、私に直接、交渉させてはくれないのですね？」,"""Still... even now that it has come to this, you will not let me negotiate directly, will you?""",
+42,line,沖,「この件が終われば、結果の如何に関わらず、我々は統合から責任を追及される事になるでしょう」,"""Once this matter is over, whatever the outcome may be, the Union will hold us responsible.""",
+43,line,沖,「鈴宮家あっての海神です。お嬢様は、今回の件には一切関わっていない。全責任は私と現幹部にあります」,"""There is no Watatsumi without the Suzumiya family. My lady had nothing whatsoever to do with this matter. The entire responsibility lies with me and the current executives.""",
+44,line,凪,「……何があっても{御輿|みこし}として生き延びよという事ですね」,"""...So you are telling me to survive as a figurehead, whatever may happen.""",
+45,line,,代行は作戦室を見回した。皆にも黙っていろという事だろう。,"The acting head looked around the operations room. He must mean that everyone is to keep quiet about it, too.",
+46,line,凪,「蒼、茉緒、無事で本当によかったわ。救出が遅くなって、ごめんなさい」,"""Sou, Mao, I am truly glad that you are safe. I am sorry that it took us so long to rescue you.""",
+47,line,,俺たちに気付いた凪が、話しかけてくる。,Nagi noticed us and speaks to us.,
+48,line,茉緒,「そんな事より、雄大は？それと、みんなは無事なの？」,"""Never mind that, what about Yuudai? And is everyone safe?""",
+49,line,ヴィルヘルム,「暮沼雄大は我々の手で尋問中だ。ご苦労だった、お前達はもう休め」,"""We're interrogating Kurenuma Yuudai ourselves. Good work. You two get some rest now.""",
+50,line,凪,「会議室を休憩所として開放しているわ。みんなもそこに居るはずよ」,"""We have opened the conference room as a rest area. Everyone should be there, too.""",
+58,line,茉緒,「みんな！」,"""Everyone!""",
+60,line,学園生,「茉緒先輩！　蒼先輩っ……！」,"""Mao-senpai! Sou-senpai...!""",
+61,line,,会議室に飛び込むと、学園生らが一斉に集まってきた。,"When we rushed into the conference room, the students all gathered around us at once.",
+63,line,博巳,「本当によかった。元気そうでホッとしたよ……」,"""I'm so glad. It's a relief to see that you're well...""",
+64,line,蒼,「お前らこそ、無事でよかった。しかし、どうやって、雄大の陰謀に気づけたんだ？」,"""I'm glad that you're all safe, too. But how were you able to see through Yuudai's plot?""",
+66,line,月詠,「トリックスターさんと妖精さんのおかげですよ」,"""It is thanks to Trickster-san and the Fairy-san.""",
+67,line,蒼,「月詠！　お前も無事だったんだな……」,"""Tsukuyomi! So you were safe, too...""",
+68,line,月詠,「はい、ですが……。申し訳ありません、紅音を取り逃がしてしまいました」,"""Yes, but... I am terribly sorry, I let Akane get away.""",
+69,line,茉緒,「ううん、生き延びてくれただけで十分よ。でも、トリックスターと妖精のおかげって？」,"""No, it's more than enough that you survived. But what do you mean, thanks to Trickster and the Fairy?""",
+70,line,月詠,「あの日、トリックスターさんのアジトが襲撃された時、か……彼はアジトを自爆させて私を逃がしあの場に私がいた証拠を完璧に消してくれたのです」,"""That day, when Trickster-san's hideout was attacked, th... he blew up the hideout to let me escape and completely erased the evidence that I had been there.""",
+71,line,蒼,「それで、雄大は月詠を放置していたのか……」,"""So that's why Yuudai had left you alone...""",
+72,line,博巳,「だから、二人がバイオ部門に捕らわれたのは、わかってたんだ」,"""That's how we knew that the bio division had captured the two of you.""",
+73,line,学園生,「それで、あたしらは姫先輩と中佐と相談して、暮沼雄大の裏をかくことにしたんです」,"""So we talked it over with Princess-senpai and the lieutenant colonel and decided to outwit Kurenuma Yuudai.""",
+74,line,学園生,「それからも、あの妖精とかいう変なのが、時々現れて、二人がどうしているのか教えてくれて……」,"""And after that, that weird thing called the Fairy or something showed up from time to time and told us how you two were doing...""",
+75,line,蒼,「そうか……。あいつが俺たちの無事を伝えてくれたのか……」,"""I see... So she let you know that we were safe...""",
+76,line,茉緒,「ところで、奈々夏や他のみんなは！？医務室にでも行っているの？」,"""By the way, where are Nanaka and the others!? Are they at the infirmary or something?""",
+77,line,,茉緒に言われて気付いたが、数人の学園生がいないようだ。いつもうるさい奈々夏の姿も見当たらない。,"I noticed it when Mao said it. A few of the students don't seem to be here. There's no sign of Nanaka, who's always so noisy, either.",
+78,line,博巳,「……茉緒さんと、蒼くんが居ない間、人手不足を補うために、何度か出撃しなくちゃいけなかったんだ」,"""...While you and Sou-kun weren't here, Mao-san, we had to sortie a few times to make up for the shortage of people.""",
+79,line,,博巳は言葉を詰まらせるが、顔を見れば、その先は言われずともわかってしまった。,"Hiromi falters, but one look at his face told us the rest without him having to say it.",
+80,line,,ここに居ない学園生らは、おそらく{脳死|フラットライン}してしまったのだ。,The students who aren't here have probably flatlined.,
+81,line,茉緒,「そんな……」,"""Oh no...""",
+82,line,博巳,「ごめん、茉緒さん……。ボクたちじゃ、蒼くんや茉緒さんの代わりにはなれなくて……」,"""I'm sorry, Mao-san... We couldn't take your place or Sou-kun's...""",
+83,line,茉緒,「……ううん、ごめんなさい。肝心な時、側にいてあげられなくて……」,"""...No, I'm the one who's sorry. I couldn't be at your side when it mattered...""",
+84,line,,茉緒は涙声で詫びながら、博巳の肩を抱く。,Mao apologizes in a tearful voice and puts her arm around Hiromi's shoulder.,
+86,line,,悲しみに暮れる仲間達を、俺は見守ってやる事しかできなかった。,All I could do was watch over my grieving friends.,
+87,line,月詠,「……」,"""...""",
+88,line,,月詠も学園生らを悲しげな目で見つめていた。,"Tsukuyomi, too, was gazing at the students with sad eyes.",
+89,line,月詠,「……申し訳ありません。私がついていながら、皆さんをお守りできず」,"""...I am terribly sorry. Though I was with them, I could not protect everyone.""",
+90,line,蒼,「むしろ、謝るのは俺の方だ。肝心な時に、間抜けにも捕らわれの身になっていたんだからな」,"""If anything, I'm the one who should apologize. When it mattered most, I was stupid enough to have gotten myself captured.""",
+91,line,,素人が戦場に出たのだから、全滅していても不思議じゃない。数人の犠牲で済んだのがむしろ幸運だった。,"Amateurs had gone out onto the battlefield, so it wouldn't have been strange if they'd been wiped out. It was actually fortunate that it ended with only a few victims.",
+92,line,,……理性で考えればそうだ。しかし、感情がそれを受け入れられるかは別問題だ……。,...That's how it is if I think about it rationally. But whether my feelings can accept that is another matter...,
+93,line,月詠,「少し、部屋から出てお話しませんか？」,"""Would you leave the room with me for a little while, so that we can talk?""",
+94,line,,月詠に誘われ、俺は会議室を出た。,"At Tsukuyomi's invitation, I left the conference room.",
+96,line,蒼,「その様子だと、調子は芳しくなさそうだな？」,"""From the look of you, you're not doing so well, are you?""",
+97,line,月詠,「はい。依然、絢夜歌の記憶は蘇り続けています」,"""No. Ayaka's memories are still coming back to me.""",
+98,line,月詠,「もし、仲間がもっと大勢死んでいれば……あるいは、蒼様や茉緒さんの生存を知らねば、絢夜歌に意識を呑まれてしまっていたかもしれません」,"""If many more of our friends had died... or if I had not known that you and Mao-san were alive, Sou-sama, my consciousness might have been swallowed up by Ayaka.""",
+99,line,蒼,「意識を呑まれる？」,"""Swallowed up?""",
+100,line,月詠,「私が月詠である事を忘れ、自分が絢夜歌として、三十年前の海神にいる様な錯覚に囚われてしまいそうになる事があるのです……」,"""There are times when I forget that I am Tsukuyomi and nearly fall under the illusion that I am in the Watatsumi of thirty years ago as Ayaka...""",
+101,line,,その時の事を思い出したのか、月詠がぶるっと身を震わせた。,Maybe she remembered what it was like. Tsukuyomi shuddered.,
+102,line,月詠,「ただ、おかげで絢夜歌についていろいろとわかってきた事もあります」,"""However, thanks to that, I have also come to understand various things about Ayaka.""",
+103,line,蒼,「そうなのか？じゃあ、三十年前のクーデターの件とか……」,"""Really? Then about the coup thirty years ago, too...""",
+104,line,月詠,「……。もう少しだけ時間を頂けませんか？まだ、整理できていない部分もありますので……」,"""... Could you give me just a little more time? There are still some things that I have not been able to sort out...""",
+105,line,,月詠が言葉を濁す。,Tsukuyomi answers evasively.,
+106,line,月詠,〔蒼様……〕,〔Sou-sama...〕,
+107,line,,月詠が{秘話|チャント}で呼びかけてきたかと思うと、何かのデータを送りつけてきた。,"I thought that Tsukuyomi was calling out to me by chant, when she sent me some kind of data.",
+108,line,蒼,〔これは？〕,〔What's this?〕,
+109,line,月詠,〔トリックスターさんが引き抜いたここ数十年分のバイオアセンブラ起動のログです〕,"〔It is the log of the bio-assembler's operation over the last few decades, which Trickster-san pulled out.〕",
+110,line,蒼,〔そういえば、ログデータが見つからないと言っていたな……月詠が持ち出していたか〕,"〔Come to think of it, he did say that they couldn't find the log data... So you were the one who took it out, Tsukuyomi.〕",
+111,line,月詠,〔これをあなたに委ねます。どうか、か……彼のためにも有効に活用してあげてください〕,"〔I entrust this to you. Please, make good use of it, for th... for his sake, too.〕",
+112,line,,目を見ればなんとなくわかる。月詠はおそらく、データの内容を確かめてあるのだろう。,I can more or less tell when I look at her eyes. Tsukuyomi has probably already checked what's in the data.,
+113,line,,そして、その内容には、よほど重大な何かが記されているのだろう。,And something very serious must be recorded in it.,
+114,line,蒼,〔わかった、こいつは預かるよ〕,"〔Got it, I'll hold on to this.〕",
+116,line,,学園に戻ると、校門でユーリが待っていた。,"When we returned to the academy, Yuri was waiting at the school gate.",
+118,line,ユーリ,「兄貴、おかえり」,"""Welcome back, aniki.""",
+119,line,蒼,「ユーリ、さっきは助かった、ありがとう」,"""Yuri, you saved us back there. Thanks.""",
+120,line,茉緒,「私からもありがとうと言わせて。あなたが居てくれなかったら、雄大を逃がしてしまったかもしれないわ……」,"""Let me thank you, too. If you hadn't been there, we might have let Yuudai get away...""",
+121,line,ユーリ,「逃がすわけがないよ。兄貴にあれだけの事をしたんだもん」,"""There's no way I'd let him get away. After what he did to aniki.""",
+122,line,ユーリ,「ずっと、ダクトの中を逃げ隠れながら、あの糞親父にどんな復讐をしてやるかを考えていたんだ……」,"""The whole time I was running and hiding in the ducts, I was thinking about what kind of revenge I'd take on that shitty old man...""",
+123,line,,ユーリが凄みのある笑顔を浮かべ、茉緒の笑顔が引きつった。,"Yuri gives a menacing smile, and Mao's smile stiffened.",
+124,line,,それから、学園生らは学園の現状を確かめはじめた。,"After that, the students began to check on the current state of the academy.",
+125,line,博巳,「旧校舎一帯は完全に壊れてるね……。トリックスターが学園のデータベースごと自爆して吹っ飛ばしたみたい」,"""The whole area of the old school building is completely destroyed... It looks like Trickster blew it up along with himself and the academy's database.""",
+126,line,学園生,「寮や畑まで荒らされてるわっ！苦労して作った施設が……」,"""They've even wrecked the dorm and the fields! After we worked so hard to build it all...""",
+127,line,月詠,「雄大の部下が、トリックスターさんのアジトを探る際に侵入したのでしょう……」,"""Yuudai's subordinates must have broken in when they were searching for Trickster-san's hideout...""",
+128,line,茉緒,「とにかく、今日は大事なものだけ持ち出しましょう。幸い、司令塔の宿泊設備を貸してくれるそうだし……」,"""Anyway, let's just take the important things with us today. Luckily, they said that they'll lend us the lodgings in the control tower...""",
+129,line,,寮の方に歩いて行く皆の背中を見ながら、茉緒が深く吐息を漏らした。,"As she watched everyone walk off toward the dorm, Mao let out a deep sigh.",
+130,line,茉緒,「これは、修復するのが大変そうね……」,"""It looks like it'll be hard to repair all this...""",
+131,line,蒼,「また、一からやり直せばいいさ」,"""We'll just start over from the beginning.""",
+132,line,茉緒,「そうね……」,"""You're right...""",
+133,line,,茉緒が沈んだ顔で頷く。あきらかにいつもの気合いを失っている。,Mao nods with a downcast face. She has clearly lost her usual spirit.,
+134,line,,やはり、仲間の死が堪えているのだろう……。,The death of her friends must be weighing on her after all...,
+135,line,,考えていると、学園生の一人がおずおずと尋ねて来た。,"As I was thinking about that, one of the students timidly asked:",
+136,line,学園生,「茉緒先輩。今晩は実家に帰っていいですか？家族が無事なのか心配で……」,"""Mao-senpai. Can I go home to my family tonight? I'm worried if they're safe...""",
+137,line,茉緒,「ええ、勿論よ。もし、何かあったら司令塔に来ればいいわ」,"""Yes, of course. If anything happens, just come to the control tower.""",
+138,line,学園生,「じゃ、じゃあ、私もっ！」,"""Th-Then me, too!""",
+139,line,茉緒,「ええ、いってらっしゃい。どの道、これからしばらくは休戦だから、みんな自由に過ごしなさい」,"""Yes, off you go. Either way, there's a ceasefire for a while now, so spend the time as you like, everyone.""",
+140,line,,結局、半数近くの学園生が、実家の様子を確かめに帰って行った。,"In the end, nearly half of the students went home to see how their families were doing.",
+141,line,,その背中を見送る茉緒の姿は、やたら寂しげに感じられた。,"As she watched them leave, Mao looked terribly lonely to me.",
+142,line,,そして、校庭には俺と茉緒、ユーリと月詠の四人だけが残された。,"And then only the four of us were left in the schoolyard: Mao and I, Yuri and Tsukuyomi.",
+143,line,茉緒,「みんなはこれからどうするの？」,"""What are you all going to do now?""",
+144,line,ユーリ,「あたしは中佐に呼ばれてるんだ。なんかいろいろ野暮用があるみたい」,"""The lieutenant colonel called for me. Looks like he's got all sorts of chores for me.""",
+145,line,月詠,「私は司令塔で待機しています。帰る場所の無い子らの面倒をみてあげないといけませんし」,"""I will be standing by at the control tower. I have to look after the children who have no home to return to.""",
+146,line,月詠,「茉緒さん、これを受け取ってください」,"""Mao-san, please accept this.""",
+148,line,,月詠が手を差し出して、茉緒の手に何かを握らせた。,Tsukuyomi held out her hand and pressed something into Mao's hand.,
+149,line,茉緒,「これは教室の鍵？」,"""Is this the key to the classroom?""",
+150,line,月詠,「はい……。しばらく、休校同然でしたので、私が鍵を預かっておりました」,"""Yes... The academy has been as good as closed for a while, so I was looking after the key.""",
+151,line,月詠,「今晩は、お二人で誰にも邪魔をされずに過ごせます。毛布も運び込んでおきましたので、どうぞごゆっくり……」,,"FLAG: left in Japanese, review by hand"
+152,line,茉緒,「ちょ、ちょっと待ったっ！{1}{2}な、なんで私と蒼が二人っきりでっ……！」,,"FLAG: left in Japanese, review by hand"
+153,line,ユーリ,「いいから行ってきなよ。戦争は始まってしまったんだ。これが二人で過ごせる最後の夜になるかもしれないんだよ？」,"""Just go already. The war's started. This might be the last night you two can spend together, you know?""",
+154,line,茉緒,「あ……」,"""Ah...""",
+155,line,,茉緒が言葉を失って、そろそろと俺の顔を窺ってきた。,Mao is at a loss for words and timidly looked at my face.,
+156,line,,ユーリの言葉が突き刺さる。,Yuri's words pierce me.,
+157,line,,死に別れる可能性を思うと、{あいつ|みさき}を失った時の痛みが胸に蘇ってくる。,"When I think of the possibility that death might part us, the pain I felt when I lost Misaki comes back to my heart.",
+158,line,蒼,「……俺もお前と過ごしたい。茉緒は俺が相手じゃ嫌か？」,,"FLAG: left in Japanese, review by hand"
+159,line,茉緒,「それは……嫌じゃないけれど……」,,"FLAG: left in Japanese, review by hand"
+160,line,,ユーリと月詠は、気を利かせてくれたのだろう。目線だけで『がんばれ』とサインして、去って行く。,Yuri and Tsukuyomi must have been trying to be considerate. They signal 'good luck' with nothing but their eyes and leave.,
+161,line,蒼,「とりあえず、散歩でもしないか？」,"""For now, why don't we go for a walk?""",
+162,line,茉緒,「う、うん……」,"""Y-Yeah...""",
+163,line,,茉緒の小さく柔らかな手が、差し出した俺の手を握り返してくれた。,"Mao's small, soft hand grasped the hand that I held out to her.",
+165,line,茉緒,「こんな時でも、夕日は綺麗ね」,"""Even at a time like this, the evening sun is beautiful.""",
+166,line,蒼,「ああ、海上に無粋な軍艦の群れが無ければ、もっと綺麗だったんだろうな」,"""Yeah, it would've been even more beautiful without that crowd of ugly warships on the sea.""",
+167,line,茉緒,「このまま、戦いが終わってくれればいいのだけど……」,"""I hope that the fighting just ends like this...""",
+168,line,蒼,「きっと、凪と代行なら上手くやってくれるさ」,"""I'm sure that Nagi and the acting head will manage somehow.""",
+169,line,茉緒,「そうね……。そうでなくちゃ、亡くなった人たちが浮かばれないし」,"""You're right... Otherwise, the people who died couldn't rest in peace.""",
+170,line,,なんとなく、二人並んで夕日が沈むのを眺めていると、茉緒がぽつりと尋ねてきた。,"As the two of us were watching the setting sun side by side, Mao asked me quietly:",
+171,line,茉緒,「蒼は戦いが終わったら……やっぱり、この島を出ていくのよね？」,"""When the fighting is over, Sou... you're going to leave this island after all, aren't you?""",
+172,line,蒼,「……。正直、先の事は考えていない。まだ、戦いも終わったわけじゃないしな」,"""... To be honest, I haven't thought about what comes after. The fighting isn't even over yet, either.""",
+173,line,茉緒,「ちゃんと考えておいた方がいいわ。この島にはろくな職も無いんだし、傭兵となれば、尚更でしょうし……」,"""You'd better think about it properly. There are no decent jobs on this island, and even less so for a mercenary...""",
+174,line,蒼,「お前らしくない台詞だな？てっきり、学園に残って、復興を手伝えと言われるかと思っていた」,"""That doesn't sound like you. I was sure you'd tell me to stay at the academy and help with the reconstruction.""",
+175,line,茉緒,「蒼は出世するという夢があるんでしょ？だったら、この島に引き留めることなんかできないわ」,"""You have your dream of rising in the ranks, don't you, Sou? Then I can't keep you on this island.""",
+176,line,茉緒,「海神に留まっても、未来は開けない。私は蒼に……夢をあきらめて欲しくないの」,"""There's no future for you if you stay in Watatsumi. Sou, I don't want you... to give up on your dream.""",
+177,line,,茉緒の言葉はなんとなく、自分に言い聞かせているように感じられた。,"Somehow, Mao's words sounded to me as if she were trying to persuade herself.",
+178,line,蒼,「まさか、この前の雄大の言葉を気にしているのか？」,"""Don't tell me you're worrying about what Yuudai said the other day?""",
+179,line,,茉緒は小さく頷く。,Mao gives a small nod.,
+180,line,茉緒,「海神には未来が無い。ろくな産業も無いこの島が昔の賑わいを取り戻すことは多分二度と無い」,"""Watatsumi has no future. This island doesn't have any real industry, and it'll probably never be as lively as it once was again.""",
+181,line,茉緒,「心の底ではわかっていたはずなのに、どうしても認められなくて、おかげで、仲間を巻き添えにして……」,"""I should have known it at the bottom of my heart, but I just couldn't admit it, and because of that, I dragged my friends into it...""",
+182,line,,気付けば、茉緒の目には大粒の涙が浮かんでいた。,"Before I knew it, there were big tears in Mao's eyes.",
+183,line,蒼,「しっかりしろよ。お前が学園の再興をあきらめたりしたら、それこそ、散っていった連中が浮かばれない」,"""Pull yourself together. If you give up on reviving the academy, then the ones who fell really won't be able to rest in peace.""",
+184,line,茉緒,「わかってる……。残ったみんなのためにも、これからも、頑張らなくちゃいけないなんてわかってるわ」,"""I know... I know that I have to keep doing my best from now on, too, for the sake of those who are left.""",
+185,line,茉緒,「……本当に蒼やフレイアの言った通りね」,"""...It's really just as you and Freja said, Sou.""",
+186,line,茉緒,「覚悟していたはずなのに……付いてきてくれた仲間を失うのがこんなに辛いと……思ってなかった……」,"""I should have been prepared for it... but I never thought... that it'd be this painful to lose friends who had followed me...""",
+187,line,,こんな時、言葉は無力だ。,"At times like this, words are powerless.",
+189,line,,俺は、茉緒を力一杯抱き寄せる。,I hold Mao close with all my strength.,
+190,line,,それをきっかけに、茉緒は堰を切ったように大声をあげて泣きだした。,"With that, Mao began to cry out loud as if a dam had burst.",
+191,line,,俺の胸に顔を埋めたままひたすら泣き続ける茉緒を腕の中に感じながら、俺は沈んでいく夕日を見続けていた。,"Feeling Mao in my arms as she just went on crying with her face buried in my chest, I kept watching the setting sun.",
+194,line,,日が完全に没した頃、やっと茉緒は顔を上げた。,"Around the time the sun had completely gone down, Mao finally raised her face.",
+195,line,茉緒,「ありがとう、蒼。なんか、思いっきり泣いたらすっきりしちゃった」,"""Thank you, Sou. Somehow, I feel refreshed now that I've cried my heart out.""",
+196,line,,茉緒が照れ臭そうに微笑む。目元は赤く腫れているが、笑顔には無理が感じられない。,"Mao smiles as if she were embarrassed. Her eyes are red and swollen, but her smile doesn't seem forced.",
+197,line,蒼,「そりゃ良かった。だったら、胸を貸した甲斐があったってもんだ」,"""I'm glad. Then it was worth lending you my shoulder to cry on.""",
+198,line,茉緒,「本当に私、あなたに助けて貰ってばかりね……」,"""You really are always helping me...""",
+199,line,茉緒,「もっとしっかりしないとね。これからは、あなたに頼らずに頑張っていかなくちゃいけないんだから」,"""I have to be stronger. From now on, I'll have to do my best without relying on you, after all.""",
+200,line,蒼,「おい、茉緒、俺は……」,"""Hey, Mao, I...""",
+201,line,茉緒,「今まで、本当にありがとう。おかげで、学園生の大半は生き延びられた。私達は、私達の夢を追いかけることができる」,"""Thank you so much for everything until now. Thanks to you, most of the students survived. We can chase our dream.""",
+202,line,茉緒,「だから、今度は自分の夢を追いかけて。今度は私達が蒼を応援する番だから……」,"""So now, go and chase your own dream. This time, it's our turn to support you, Sou...""",
+203,line,蒼,「……{1}本当に自分の夢を追いかけてもいいのか？本当に応援してくれるんだな？」,"""...{1} Is it really all right for me to chase my own dream? You'll really support me?""",
+204,line,茉緒,「う、うん……。勿論よ。{1}{2}……って、{3}蒼？　{4}{5}んううっ……？」,,"FLAG: left in Japanese, review by hand"
+205,line,,予告無しに唇を奪われ、茉緒が大きく目を見開いた。,,"FLAG: left in Japanese, review by hand"
+206,line,,唇を放しても、茉緒は絶句したままだった。,,"FLAG: left in Japanese, review by hand"
+207,line,蒼,「転入する時に言ったはずだ。俺の目的は異性とのコミュニケーションだと」,"""I should have told you when I transferred in. My goal is to communicate with the opposite sex.""",
+208,line,蒼,「それは、最終的には自分の家族を得る事だ。出世はそのための手段に過ぎない」,"""In the end, that means having a family of my own. Rising in the ranks is nothing but a means to that.""",
+209,line,,俺は思わず苦笑する。あの時苦し紛れに出た言い訳が、今は俺の決意を後押ししてくれている。,I can't help but smile wryly. The excuse that I had blurted out in desperation back then is now giving my resolve a push.,
+210,line,蒼,「俺は島に残る。やっと、一緒に家族を築きたい女の子に出会えたんだからな」,"""I'm staying on the island. After all, I've finally met the girl that I want to build a family with.""",
+211,line,茉緒,「蒼……」,"""Sou...""",
+212,line,蒼,「たとえ、海神の未来が暗くても、今日明日に滅ぶわけじゃない。俺たちが愛し合う時間ぐらいあるはずだ」,"""Even if Watatsumi's future is dark, it's not going to perish today or tomorrow. We should at least have enough time to love each other.""",
+213,line,茉緒,「うん……」,"""Yeah...""",
+214,line,蒼,「貰ってもいいか、茉緒……？」,,"FLAG: left in Japanese, review by hand"
+215,line,,茉緒は真っ赤になって俯いたまま、俺の顔も見れずにコクコクと頷いた。,,"FLAG: left in Japanese, review by hand"
+217,line,,俺たちは誰もいない教室にいた。,,"FLAG: left in Japanese, review by hand"
+218,line,,誰も入ってこられないように戸締まりを済ませて、今は２人だけの空間になっている。,,"FLAG: left in Japanese, review by hand"
+219,line,,ここなら何の邪魔も入らず、好きな人と肌を重ねることができる。,,"FLAG: left in Japanese, review by hand"
+220,line,茉緒,「ごめん、蒼……私、もう覚悟してるつもりなのに……」,,"FLAG: left in Japanese, review by hand"
+221,line,,茉緒は緊張のあまりガチガチで、普通にキスするだけでも強張っていた。,,"FLAG: left in Japanese, review by hand"
+222,line,蒼,「俺だって同じだ。,,"FLAG: left in Japanese, review by hand"
+223,continued,蒼,ほら……」,,"FLAG: left in Japanese, review by hand"
+224,line,,俺は茉緒の手を導いて、自分の胸を触れさせる。,,"FLAG: left in Japanese, review by hand"
+225,line,茉緒,「どくんどくんいってる……」,,"FLAG: left in Japanese, review by hand"
+226,line,蒼,「戦闘でもここまで緊張しない。茉緒がそうなってもおかしくないさ」,,"FLAG: left in Japanese, review by hand"
+227,line,,学生寮でもなく、俺の家までもなく、まっすぐ学園に来たせいか、心臓の鼓動が激しい。,,"FLAG: left in Japanese, review by hand"
+228,line,,俺たちがここにいても何もおかしくないのに、まるで心が透けているように思えた。,,"FLAG: left in Japanese, review by hand"
+229,line,茉緒,「でも、あなたは覚悟を決めてくれたのに私が普通にできないなんて……」,,"FLAG: left in Japanese, review by hand"
+230,line,蒼,「それが普通なんだよ。少なくとも俺たちにとってはな」,,"FLAG: left in Japanese, review by hand"
+231,line,,俺は手の平で頬を撫で、硬い表情をほぐす。,,"FLAG: left in Japanese, review by hand"
+232,line,蒼,「ただし、明かりは消さないけどな？茉緒の顔が見えないんじゃもったいなさすぎる」,,"FLAG: left in Japanese, review by hand"
+233,line,茉緒,「…………バカ……」,,"FLAG: left in Japanese, review by hand"
+235,line,,俺は茉緒の緊張が解けるようにと、机の上に寝かしつけた。,,"FLAG: left in Japanese, review by hand"
+236,line,,不安げな表情のままだけど、楽な体勢の分、リラックスできるはずだ。,,"FLAG: left in Japanese, review by hand"
+237,line,蒼,「無理に動かなくていいからな」,,"FLAG: left in Japanese, review by hand"
+238,line,,男としてリードしてやりたい。,,"FLAG: left in Japanese, review by hand"
+239,line,,俺は持てる知識を総動員して、茉緒の体に手を伸ばす。,,"FLAG: left in Japanese, review by hand"
+240,line,茉緒,「あ、んんっ……」,,"FLAG: left in Japanese, review by hand"
+241,line,,この前と同じように両手で胸を包み込んで、服の上から揉んだ。,,"FLAG: left in Japanese, review by hand"
+242,line,,あくまでもマッサージするように優しく、割れ物に触れるように注意する。,,"FLAG: left in Japanese, review by hand"
+243,line,茉緒,「こんな、に……んっ……優しくしなくて、い、いい……のに……」,,"FLAG: left in Japanese, review by hand"
+244,line,蒼,「俺がそうしたいだけだ」,,"FLAG: left in Japanese, review by hand"
+245,line,,乳房は風邪を引いたように火照っている。,,"FLAG: left in Japanese, review by hand"
+246,line,,この前みたいな固さはなくなって、手の平で自由自在に形を変えていた。,,"FLAG: left in Japanese, review by hand"
+247,line,茉緒,「あ、んんっ……やっ、はぁ……ぁ……」,,"FLAG: left in Japanese, review by hand"
+248,line,,ただ圧迫するのではなく、緊張をほぐすように寄せて上げて……。,,"FLAG: left in Japanese, review by hand"
+249,line,,女性の柔らかさを実感しながらも手の平から溢れそうになるように揉む。,,"FLAG: left in Japanese, review by hand"
+250,line,茉緒,「んっ、小さくてごめんね……」,,"FLAG: left in Japanese, review by hand"
+251,line,蒼,「え？　なんでそんなことを言うんだ？」,,"FLAG: left in Japanese, review by hand"
+252,line,茉緒,「だって、そんな風に大きくしてくるから……他の子と比べたら小さいし、物足りない、ん……あぁっ……！」,,"FLAG: left in Japanese, review by hand"
+253,line,,俺が布越しに乳首を引っかくと、艶めかしい声が漏れる。,,"FLAG: left in Japanese, review by hand"
+254,line,蒼,「小振りでも敏感だな」,,"FLAG: left in Japanese, review by hand"
+255,line,茉緒,「あ、蒼のバカ……」,,"FLAG: left in Japanese, review by hand"
+256,line,蒼,「バカでも茉緒の魅力は知ってる。他にも触りたいところはたくさんあるし……」,,"FLAG: left in Japanese, review by hand"
+257,line,,胸からおへそ、おへそから脇腹、脇腹からその下へと……。,,"FLAG: left in Japanese, review by hand"
+258,line,,俺はゆっくりと手の位置を下げていき、目的の場所までたどり着く。,,"FLAG: left in Japanese, review by hand"
+259,line,茉緒,「あ、そこは……」,,"FLAG: left in Japanese, review by hand"
+260,line,,俺はスカートの中に手を差し入れて、スパッツの上から指で撫でるように探る。,,"FLAG: left in Japanese, review by hand"
+261,line,蒼,「優しくする」,,"FLAG: left in Japanese, review by hand"
+262,line,茉緒,「う、うん……でも……あ、くっ……」,,"FLAG: left in Japanese, review by hand"
+263,line,,スカートの中は熱気で包まれて、指先にもじんわりと湿るものがあった。,,"FLAG: left in Japanese, review by hand"
+264,line,,下腹部にある双丘は押すだけで形が分かって、その谷間を重点的に擦ろうとした。,,"FLAG: left in Japanese, review by hand"
+265,line,茉緒,「あ、くぅ……んぁ……そ、そう……はっ……つっ……」,,"FLAG: left in Japanese, review by hand"
+266,line,,茉緒は身悶え、何かに耐えるような仕草をする。,,"FLAG: left in Japanese, review by hand"
+267,line,蒼,「もしかして痛いんじゃないのか？」,,"FLAG: left in Japanese, review by hand"
+268,line,茉緒,「え？　そ、そんなことないわよ……あなたにしてもらえて嬉しいんだから……」,,"FLAG: left in Japanese, review by hand"
+269,line,蒼,「経験がなくても、痛がってる顔は分かる。こんな所で強がらなくてもいい」,,"FLAG: left in Japanese, review by hand"
+270,line,,俺がもう一度聞き直すと、申し訳なさそうに視線をそらす。,,"FLAG: left in Japanese, review by hand"
+271,line,茉緒,「この前も私の都合で終わったから、ちゃんとさせてあげたいと思って……」,,"FLAG: left in Japanese, review by hand"
+272,line,蒼,「バカだな。好きな女の痛がる姿で楽しむ趣味はない」,,"FLAG: left in Japanese, review by hand"
+273,line,,俺は茉緒にキスをし、一度秘所から手を離した。,,"FLAG: left in Japanese, review by hand"
+274,line,,軽い刺激だけで痛がる敏感な箇所をどうしたら解せるか考え、あることを思いつく。,,"FLAG: left in Japanese, review by hand"
+275,line,蒼,「今から恥ずかしいとか見ないでなんて台詞は禁止な」,,"FLAG: left in Japanese, review by hand"
+276,line,茉緒,「え？　どういう……{1}きゃっ！」,,"FLAG: left in Japanese, review by hand"
+278,line,,俺は茉緒のスパッツと下着をずらして、秘所を露わにした。,,"FLAG: left in Japanese, review by hand"
+279,line,茉緒,「だ、ダメっ！恥ずかしいから見ないでっ！」,,"FLAG: left in Japanese, review by hand"
+280,line,蒼,「残念だな。禁止だと言っただろ？」,,"FLAG: left in Japanese, review by hand"
+281,line,,俺はスカートの中に顔を近づけた。,,"FLAG: left in Japanese, review by hand"
+282,line,,長い間、熱気にさらされていたせいか、秘所は全体的に汗ばんでいた。,,"FLAG: left in Japanese, review by hand"
+283,line,,その周りにある産毛はしっとりと濡れて、甘酸っぱい匂いで充満している。,,"FLAG: left in Japanese, review by hand"
+284,line,茉緒,「で、でも、朝から穿いてたから汗くさいし！きっと汚いからダメ！」,,"FLAG: left in Japanese, review by hand"
+285,line,蒼,「だったら、尚更キレイにしてやらないとな」,,"FLAG: left in Japanese, review by hand"
+286,line,,秘所はただ痛いだけじゃなくて、強い刺激に慣れていないだけだ。,,"FLAG: left in Japanese, review by hand"
+287,line,,俺はできるだけ優しくできるように注意して、しおれた産毛を脇に寄せて、舌で陰唇を上下に這わせる。,,"FLAG: left in Japanese, review by hand"
+288,line,茉緒,「はぅ……んっ、やっ、あぁぁ……ぁ……」,,"FLAG: left in Japanese, review by hand"
+289,line,,体液は塩気がある上に粘ついていた。,,"FLAG: left in Japanese, review by hand"
+290,line,,俺が数往復してから舌を離すと、つぅーっと糸を引いていく。,,"FLAG: left in Japanese, review by hand"
+291,line,茉緒,「ダメ……ダメ、なのにっ……本当にベトベトしてて……やんっ、んん……」,,"FLAG: left in Japanese, review by hand"
+292,line,茉緒,「う、動いてる……私のエッチなところを、あっ、やだっ……音を立てないでっ……！」,,"FLAG: left in Japanese, review by hand"
+293,line,,ぴちゃぴちゃと……舌ですくうように舐める度、卑猥な音が出る。,,"FLAG: left in Japanese, review by hand"
+294,line,,摩擦が起きないよう、唾液を舌に伝わせているだけだが、茉緒は気づいていないようだ。,,"FLAG: left in Japanese, review by hand"
+295,line,茉緒,「あぁ……はっ、やだ、そこっ……んっ……」,,"FLAG: left in Japanese, review by hand"
+296,line,茉緒,「キレイにされちゃってる……んっ、ああっ……蒼に舐められて……やっ、奥に入ってこないでっ……」,,"FLAG: left in Japanese, review by hand"
+297,line,,舌が陰唇の間に入り込もうとする。,,"FLAG: left in Japanese, review by hand"
+298,line,,茉緒は恥じらって股を閉じようとするが、既に密着しているので何の意味もない。,,"FLAG: left in Japanese, review by hand"
+299,line,茉緒,「んんっ、そこは、まだっ……やっ、恥ずかしいから……」,,"FLAG: left in Japanese, review by hand"
+300,line,蒼,「その割には反応が悪くないな」,,"FLAG: left in Japanese, review by hand"
+301,line,茉緒,「んっ、あぁっ、だ、だって……しょうがないじゃ、はっ……ないっ……」,,"FLAG: left in Japanese, review by hand"
+302,line,茉緒,「あ、あなたにされてるんだもの……嬉しい、のにっ……あっ、やんっ、んんっ……恥ずかしいのと怖いのが一緒にっ……！」,,"FLAG: left in Japanese, review by hand"
+303,line,蒼,「だったらよかった。男としてリードしてやらないとな」,,"FLAG: left in Japanese, review by hand"
+304,line,,舌が陰唇の奥にある二つの穴を見つける。,,"FLAG: left in Japanese, review by hand"
+305,line,,小さくて舌が入る隙間がない穴と、透明で粘り気のある体液を漏らす穴……。,,"FLAG: left in Japanese, review by hand"
+306,line,茉緒,「あっ、ああっ……は、入って……ん、きてっ……！」,,"FLAG: left in Japanese, review by hand"
+307,line,,俺は後者を選び、その入り口を突くように弄った。,,"FLAG: left in Japanese, review by hand"
+308,line,茉緒,「あ、んんっ！　ふぁ……はっ、あぁっ……！」,,"FLAG: left in Japanese, review by hand"
+309,line,,舌を尖らせ、ねじり込むように動かすと、膣口は予期してきゅっと締まる。,,"FLAG: left in Japanese, review by hand"
+310,line,,まるで感情の変化を示しているようで、俺は時折そこを弄りつつ、全体を舐めていく。,,"FLAG: left in Japanese, review by hand"
+311,line,茉緒,「あっ、ふわふわ……してるっ……あなたに……される度っ、ピリッてして……お、おかしくなりっ、そう……！」,,"FLAG: left in Japanese, review by hand"
+312,line,茉緒,「も、もう大丈夫だからっ……キレイになったから、ん、もうっ……！ま、まだ入ってきちゃダメだってばぁ……！」,,"FLAG: left in Japanese, review by hand"
+313,line,蒼,「茉緒の反応が可愛すぎるからいけない。もっとしたくなる」,,"FLAG: left in Japanese, review by hand"
+314,line,茉緒,「そ、そんなこと言われ、ても……あ、んんっ……！」,,"FLAG: left in Japanese, review by hand"
+315,line,,膣口の隙間から体液が漏れて、その色が透明から白濁に変化する。,,"FLAG: left in Japanese, review by hand"
+316,line,,スカートの中はすえた匂いで充満して、その熱気はサウナの中に入っているようだった。,,"FLAG: left in Japanese, review by hand"
+317,line,茉緒,「このままじゃ私っ、私っ……んぁっ、はっ……我慢できなくっ……！あなたの舌でイカされっ……あ、あぁっ……！」,,"FLAG: left in Japanese, review by hand"
+318,line,茉緒,「一緒なのにっ、私だけこんなのっ……！やんっ！　あっ、ま、待って、お願いっ……！も、もういいからっ……！」,,"FLAG: left in Japanese, review by hand"
+319,line,,茉緒の希望とは反対に、舌の動きは激しくなるばかり。,,"FLAG: left in Japanese, review by hand"
+320,line,,彼女の声にも余裕が消えて、体が何かを堪えるように強張っていく。,,"FLAG: left in Japanese, review by hand"
+321,line,茉緒,「あぁっ！　ん、んんぅ……はっ、ふあぁっ……！」,,"FLAG: left in Japanese, review by hand"
+322,line,茉緒,「そ、そうっ……ごめんっ……！私、私っ、我慢しなくちゃっ、いけないのにっ……！１人でっ……あ、ああっ！　１人でぇっ……！」,,"FLAG: left in Japanese, review by hand"
+323,line,茉緒,「あっ、あぁあああっ！　あっ！　イクッ！{1}んっ、,,"FLAG: left in Japanese, review by hand"
+324,continued,茉緒,んんぅ――――っ！」,,"FLAG: left in Japanese, review by hand"
+325,line,,嬌声が教室中に響いた。,,"FLAG: left in Japanese, review by hand"
+326,line,,茉緒は背筋をぴんと反らして硬直し、一気に弛緩する。,,"FLAG: left in Japanese, review by hand"
+327,line,茉緒,「はぁっ……！　はっ、はぁ……ぁ……イカされ……ちゃった……」,,"FLAG: left in Japanese, review by hand"
+328,line,蒼,「すっごく可愛かった」,,"FLAG: left in Japanese, review by hand"
+329,line,茉緒,「ば、バカ……こんな姿、あなた以外に見せられないんだから……」,,"FLAG: left in Japanese, review by hand"
+330,line,,絶頂の余韻に浸っているのか、茉緒は気だるそうに机の上で寝ていた。,,"FLAG: left in Japanese, review by hand"
+331,line,,刺激にも慣れてきたようで、膣口もひくひくと収縮している。,,"FLAG: left in Japanese, review by hand"
+332,line,蒼,「茉緒、そろそろいいか……？」,,"FLAG: left in Japanese, review by hand"
+333,line,茉緒,「あっ、う、うん……」,,"FLAG: left in Japanese, review by hand"
+334,line,,俺は茉緒の返事を聞いてから、ズボンの中で暴走しかけていた逸物を出す。,,"FLAG: left in Japanese, review by hand"
+336,line,茉緒,「な、何それ……聞いた話よりずっと大きい……」,,"FLAG: left in Japanese, review by hand"
+337,line,蒼,「どこで聞いた話か知らないけど、残念ながら標準サイズだ」,,"FLAG: left in Japanese, review by hand"
+338,line,茉緒,「し、知らないわよ……他の子から聞いただけだもの……」,,"FLAG: left in Japanese, review by hand"
+339,line,,茉緒は不安を滲ませながらも逃げようとしない。,,"FLAG: left in Japanese, review by hand"
+340,line,蒼,「やっぱり怖いか？」,,"FLAG: left in Japanese, review by hand"
+341,line,茉緒,「怖くはないわ……ただこれからどういう関係になるか不安なだけ……」,,"FLAG: left in Japanese, review by hand"
+342,line,蒼,「大丈夫……俺たちはずっと俺たちのままだ……」,,"FLAG: left in Japanese, review by hand"
+343,line,,俺は一度だけ触れるだけのキスをして、逸物を膣口の先にあてがった。,,"FLAG: left in Japanese, review by hand"
+344,line,,そのままぐっと力を入れて、繋がろうとする。,,"FLAG: left in Japanese, review by hand"
+345,line,,が――,,"FLAG: left in Japanese, review by hand"
+346,line,蒼,「あ、あれ……」,,"FLAG: left in Japanese, review by hand"
+347,line,,愛液が潤滑油になっているせいか、力を入れた途端にズレて、ぬるっと滑ってしまう。,,"FLAG: left in Japanese, review by hand"
+348,line,,失敗すればするほどドツボにはまって、緊張感と羞恥心が増していく。,,"FLAG: left in Japanese, review by hand"
+349,line,茉緒,「くすっ、忘れてた……蒼も初めてだったのよね……」,,"FLAG: left in Japanese, review by hand"
+350,line,蒼,「やり方は知ってたんだけどな……」,,"FLAG: left in Japanese, review by hand"
+351,line,,ガチガチだった逸物も、失敗の連続に萎えかけていた。,,"FLAG: left in Japanese, review by hand"
+352,line,,再挑戦するために扱こうとした時、茉緒はそっと手を添えてきた。,,"FLAG: left in Japanese, review by hand"
+353,line,茉緒,「今度は私の番、だよね……」,,"FLAG: left in Japanese, review by hand"
+354,line,蒼,「茉緒……」,"""Mao...""",
+355,line,茉緒,「私にも気持ちよくさせて……やり方は知ってるつもりだから……」,,"FLAG: left in Japanese, review by hand"
+356,line,,俺は茉緒の導きに従うように横たわった。,,"FLAG: left in Japanese, review by hand"
+357,line,,逸物が彼女の前に突き出されて、見られているという刺激で勃起する。,,"FLAG: left in Japanese, review by hand"
+358,line,茉緒,「ま、間近だと、余計に大きく見えるのね……」,,"FLAG: left in Japanese, review by hand"
+359,line,蒼,「してくれるのは嬉しいけど、無理しなくてもいいんだぞ」,,"FLAG: left in Japanese, review by hand"
+360,line,茉緒,「む、無理なんてしてないわよ……どう触ったらいいのか分からないだけだから……」,,"FLAG: left in Japanese, review by hand"
+361,line,,茉緒は恐る恐る逸物に顔を近づけ、舌を突き出す。,,"FLAG: left in Japanese, review by hand"
+362,line,茉緒,「んっ、ぺろ……」,,"FLAG: left in Japanese, review by hand"
+363,line,,亀頭を舐められた途端、ぞわりとした快感が走る。,,"FLAG: left in Japanese, review by hand"
+364,line,,相手が茉緒というだけで、感度が数倍になっているようだ。,,"FLAG: left in Japanese, review by hand"
+365,line,茉緒,「変な味……苦くて、ぺろ……ぷぁ……んっ、それに先っぽが粘ついてる……」,,"FLAG: left in Japanese, review by hand"
+366,line,,クンニしている間に、逸物は我慢汁を漏らしていた。,,"FLAG: left in Japanese, review by hand"
+367,line,,ぺろりと舐める度に糸を引き、すくえなかった分が机に垂れる。,,"FLAG: left in Japanese, review by hand"
+368,line,茉緒,「んっ、ぺろ……ぺろっ……むわっとしてて、潮の臭いがする……」,,"FLAG: left in Japanese, review by hand"
+369,line,,最初はおずおずと……確かめるように先端だけを舐める。,,"FLAG: left in Japanese, review by hand"
+370,line,茉緒,「はぁ……はっ、れろ……んぁ……ふっ、れろ……んんっ……」,,"FLAG: left in Japanese, review by hand"
+371,line,,尿道口から下るようにじわじわと、次第に範囲を広げながら丹念に……。,,"FLAG: left in Japanese, review by hand"
+372,line,茉緒,「ぺろっ、んぁっ……さっきより、ちゅっ……おっきくなってる……びくびくして熱い……」,,"FLAG: left in Japanese, review by hand"
+373,line,茉緒,「蒼、気持ちいいんだ……私にされて……くすっ、んっ、れろ……」,,"FLAG: left in Japanese, review by hand"
+374,line,蒼,「当たり前だ……さっきから興奮しっぱなしでヤバイ……」,,"FLAG: left in Japanese, review by hand"
+375,line,,ついさっきまで萎えていたのが嘘みたいだ。,,"FLAG: left in Japanese, review by hand"
+376,line,,触り程度で舐められているだけなのに、いつ射精してもおかしくない。,,"FLAG: left in Japanese, review by hand"
+377,line,茉緒,「そっか……いつもあなたには助けられてばかりだから、やっと並べた感じ……」,,"FLAG: left in Japanese, review by hand"
+378,line,茉緒,「じゃあ、今だけは……私がリードしてあげるから……{1}んぁ……」,,"FLAG: left in Japanese, review by hand"
+379,line,,茉緒は一瞬大人びた表情を浮かべると、今よりも顔を近づけて、逸物を口内に含んだ。,,"FLAG: left in Japanese, review by hand"
+380,line,蒼,「う、あっ……！」,,"FLAG: left in Japanese, review by hand"
+381,line,,逸物は生温かい空気に包まれていた。,,"FLAG: left in Japanese, review by hand"
+382,line,,そこから流れる吐息は全体を撫でて、びくんと跳ねて、歯に当たってしまいそうになる。,,"FLAG: left in Japanese, review by hand"
+383,line,茉緒,「そのまま、じっとしてて……ん、んんっ……」,,"FLAG: left in Japanese, review by hand"
+384,line,,茉緒は異物感に眉を寄せながらも逸物を中程まで入れると、顔を前後に揺らす。,,"FLAG: left in Japanese, review by hand"
+385,line,茉緒,「んぁっ、ふっ……んんっ、んっ……」,,"FLAG: left in Japanese, review by hand"
+386,line,,ぎこちなく緩やかな動きだが、一生懸命さが伝わる。,,"FLAG: left in Japanese, review by hand"
+387,line,,茉緒は俺をリードするように振る舞うも、顔だけではなく、耳まで真っ赤になっていた。,,"FLAG: left in Japanese, review by hand"
+388,line,茉緒,「ま、またびくって……んっ……もうっ……暴れないでったら……ふぁっ……」,,"FLAG: left in Japanese, review by hand"
+389,line,蒼,「我慢できるわけないだろ……茉緒にこんなことしてもらってるんだ……」,,"FLAG: left in Japanese, review by hand"
+390,line,茉緒,「ふ、ふーん……気持ちよくなってくれてるんだ……だったらもっと……{1}れろっ……」,,"FLAG: left in Japanese, review by hand"
+391,line,,舌がぬるりと、逸物を舐め、そのまま口内で絡みついてくる。,,"FLAG: left in Japanese, review by hand"
+392,line,茉緒,「ちゅぱっ、ちゅっ……れろっ、ん、ふぁ……」,,"FLAG: left in Japanese, review by hand"
+393,line,,口内は唾液が溜まっていて、舌がすくい上げるように塗りつけた。,,"FLAG: left in Japanese, review by hand"
+394,line,茉緒,「あなたの、きもひいいとこ……ちゅぱっ……んっ、ちゅっ、分かってきた、かも……」,,"FLAG: left in Japanese, review by hand"
+395,line,,何度も俺の反応を確かめていたためか、茉緒は顔を動かす度、裏筋に舌を押し当てた。,,"FLAG: left in Japanese, review by hand"
+396,line,,顔が動くたび、逸物が舌のざらついた面で擦られる。,,"FLAG: left in Japanese, review by hand"
+397,line,茉緒,「あんっ、ぷぁっ、はっ……またネバネバしたのが出てる……」,,"FLAG: left in Japanese, review by hand"
+398,line,蒼,「茉緒が上手だからだ……そこまでしなくてもいいのに……」,,"FLAG: left in Japanese, review by hand"
+399,line,茉緒,「与えられてばかりじゃ嫌なの……蒼がしてくれたみたいに、私も……ちゅっ……」,,"FLAG: left in Japanese, review by hand"
+400,line,,茉緒は俺を喜ばせるため、より大胆になっていく。,,"FLAG: left in Japanese, review by hand"
+401,line,,このまま身を委ねるのも悪くないが、一方的にされるのは気がとがめる。,,"FLAG: left in Japanese, review by hand"
+402,line,蒼,「奇遇だな。俺も同じ気持ちだ」,,"FLAG: left in Japanese, review by hand"
+403,line,茉緒,「え？　{1}あっ、んんっ……！」,,"FLAG: left in Japanese, review by hand"
+404,line,,俺は目の前にあった秘所に顔を寄せ、さっきと同じようにクンニする。,,"FLAG: left in Japanese, review by hand"
+405,line,茉緒,「ん、んもう……今は何もしなくていいのに……」,,"FLAG: left in Japanese, review by hand"
+406,line,蒼,「一方的なのは性に合わないみたいだ。茉緒にも気持ちよくなってほしい」,,"FLAG: left in Japanese, review by hand"
+407,line,茉緒,「だったら、私だって……」,,"FLAG: left in Japanese, review by hand"
+408,line,,茉緒は自分の行為に専念し、より大胆に動く。,,"FLAG: left in Japanese, review by hand"
+409,line,茉緒,「ちゅぱっ、んっ、んんっ、んっ……ぷぁっ……」,,"FLAG: left in Japanese, review by hand"
+410,line,,俺のやり方を思い出したように、わざと音を立てながらフェラする。,,"FLAG: left in Japanese, review by hand"
+411,line,茉緒,「ちゅっ、れろっ……んっ、ちゅぱ……ぺろぺろ……あぁっ、苦い……」,,"FLAG: left in Japanese, review by hand"
+412,line,,茉緒が顔を動かす度、机は口元から垂れる唾液で濡れる。,,"FLAG: left in Japanese, review by hand"
+413,line,茉緒,「れろっ……はっ、ちゅぱぁ……あっ、このままイカせてあげる……んっ……」,,"FLAG: left in Japanese, review by hand"
+414,line,,骨休めで止まると、今度は舌でねっとりと逸物をなぶり、我慢汁がその上に垂れていく。,,"FLAG: left in Japanese, review by hand"
+415,line,,机の上には混ざり合った体液で水たまりができてしまいそうだった。,,"FLAG: left in Japanese, review by hand"
+416,line,茉緒,「はぅ……あ、ん、んんっ……！？」,,"FLAG: left in Japanese, review by hand"
+417,line,,俺もまた、茉緒の秘裂に舌を挟ませてねぶる。,,"FLAG: left in Japanese, review by hand"
+418,line,,間を置いてもなお熱く、秘肉は熟したように柔らかくなっていた。,,"FLAG: left in Japanese, review by hand"
+419,line,茉緒,「ちゅぷ……ぷぁっ、はっ……噛んじゃっても知らないんだから……」,,"FLAG: left in Japanese, review by hand"
+420,line,,俺たちはいつしか競うように奉仕していた。,,"FLAG: left in Japanese, review by hand"
+421,line,,相手の絶頂が近いことも察して、ねっとりと責め、快感に耐える表情を楽しむ。,,"FLAG: left in Japanese, review by hand"
+422,line,茉緒,「んぶっ……ちゅっ、ちゅぱっ……！あ、はふっ……んっ、れろぉ……んちゅっ……！」,,"FLAG: left in Japanese, review by hand"
+423,line,,茉緒は喉に絡みつくまで溜まった我慢汁を嚥下する。,,"FLAG: left in Japanese, review by hand"
+424,line,茉緒,「あ、んんっ……！　はっ、あぁっ！い、今はダメっ！　動かしてる時、はっ……！」,,"FLAG: left in Japanese, review by hand"
+425,line,,時折眉を寄せては、秘裂から走る快感に耐える。,,"FLAG: left in Japanese, review by hand"
+426,line,,逸物を噛むまではいかないものの、亀頭に歯が当たって、ぴくりと跳ねてしまう。,,"FLAG: left in Japanese, review by hand"
+427,line,蒼,「マズいな……茉緒、これ以上はもう……」,,"FLAG: left in Japanese, review by hand"
+428,line,茉緒,「ううん、このまま、でっ……れろっ、ふっ、最後までしてあげたい、から……！」,,"FLAG: left in Japanese, review by hand"
+429,line,,茉緒はより深く咥えて絶頂に導こうとする。,,"FLAG: left in Japanese, review by hand"
+430,line,茉緒,「んっ、んんっ、ぷぁっ……！ちゅぱっ、ちゅっ、はや、くっ……！」,,"FLAG: left in Japanese, review by hand"
+431,line,,それならばと、俺も今まで触れなかった陰核を包皮越しに舐める。,,"FLAG: left in Japanese, review by hand"
+432,line,茉緒,「あっ、なに、これっ……！　ビリってしてっ……こ、こんなの反則だったらっ……！」,,"FLAG: left in Japanese, review by hand"
+433,line,茉緒,「はっ、あぁああ……くぅっ……！私、だって……ちゅぱっ、ふっ、んぶっ……！」,,"FLAG: left in Japanese, review by hand"
+434,line,,お互いに求め合い、頭の芯まで快感に染まる。,,"FLAG: left in Japanese, review by hand"
+435,line,,俺たちは相手に身を委ねたまま、一緒に上り詰めようとする。,,"FLAG: left in Japanese, review by hand"
+436,line,蒼,「ああ、茉緒っ……！もう出るから離れてくれっ……！」,,"FLAG: left in Japanese, review by hand"
+437,line,茉緒,「ううんっ、このままっ……！　じゅぷっ、んっ！欲しい……からっ！　あなたの全部、感じたいっ……！」,,"FLAG: left in Japanese, review by hand"
+438,line,茉緒,「じゅぷっ！　じゅっ、んっ、ぷぁっ！んんっ、あっ、私っ、ん、んんんっ……！」,,"FLAG: left in Japanese, review by hand"
+439,line,蒼,「茉緒っ……茉緒っ！　くっ！」,,"FLAG: left in Japanese, review by hand"
+440,line,茉緒,「んんっ！？　んっ、んんんぅっ！！」,,"FLAG: left in Japanese, review by hand"
+441,line,,熱い塊が勢いよくほとばしった。,,"FLAG: left in Japanese, review by hand"
+442,line,蒼,「くっ、全然止まらないっ……」,,"FLAG: left in Japanese, review by hand"
+443,line,,どくんどくんと、自分でも大量の精液を吐き出していると分かる。,,"FLAG: left in Japanese, review by hand"
+444,line,,茉緒も強烈な風味に戸惑っているのか、飲めもせず、口内にただ溜めていく。,,"FLAG: left in Japanese, review by hand"
+445,line,蒼,「はぁっ……はっ……素直に吐き出した方がいいぞ……」,,"FLAG: left in Japanese, review by hand"
+446,line,茉緒,「うぅんっ！　んっ、ん――っ！」,,"FLAG: left in Japanese, review by hand"
+447,line,,茉緒は涙目になりながらも、首を左右に振って否定する。,,"FLAG: left in Japanese, review by hand"
+448,line,,口いっぱいに精液が溜まるよりも早く、こくりと喉を鳴らした。,,"FLAG: left in Japanese, review by hand"
+449,line,茉緒,「んくっ……んんっ、ん、んっ……！」,,"FLAG: left in Japanese, review by hand"
+450,line,,そのまま息苦しそうに嚥下し、全部飲み干してしまう。,,"FLAG: left in Japanese, review by hand"
+451,line,,そしてようやく口を離すと、微妙に残った精液が口元から垂れた。,,"FLAG: left in Japanese, review by hand"
+452,line,茉緒,「ぷあぁっ、はぁっ、はっ……はっ……ぁ……」,,"FLAG: left in Japanese, review by hand"
+453,line,蒼,「大丈夫か？何も飲む必要なんてなかったのに……」,,"FLAG: left in Japanese, review by hand"
+454,line,茉緒,「だって、喜んでくれると思ったし……で、でも……」,,"FLAG: left in Japanese, review by hand"
+455,line,茉緒,「に、苦くてすごく生臭くて……こんなの、蒼のじゃないと絶対に無理っ……」,,"FLAG: left in Japanese, review by hand"
+456,line,,茉緒は涙目で感想を漏らす。,,"FLAG: left in Japanese, review by hand"
+457,line,,愛おしさが溢れてきて抱きしめたくなるが、それ以上に欲しいものがあった。,,"FLAG: left in Japanese, review by hand"
+458,line,茉緒,「あっ、まだ大きく……」,,"FLAG: left in Japanese, review by hand"
+459,line,蒼,「まだ茉緒と繋がっていないんだ。満足できるわけないだろ？」,,"FLAG: left in Japanese, review by hand"
+460,line,茉緒,「うん、私も……蒼と一緒になりたい……」,,"FLAG: left in Japanese, review by hand"
+461,line,,体の火照りは収まらない。,,"FLAG: left in Japanese, review by hand"
+462,line,,俺は心臓の鼓動が早まる音を感じながら、,,"FLAG: left in Japanese, review by hand"
+463,continued,,次の行為へと移行する。,,"FLAG: left in Japanese, review by hand"
+464,line,茉緒,「ちゅっ、んんっ、ちゅっ、ちゅっ……」,,"FLAG: left in Japanese, review by hand"
+465,line,,茉緒は俺の上で体勢を変えた途端、キスを求めてきた。,,"FLAG: left in Japanese, review by hand"
+466,line,,自分の温もりを伝えるように抱き合って、ついばむように口付けする。,,"FLAG: left in Japanese, review by hand"
+467,line,茉緒,「はんっ……んっ、蒼っ、ちゅっ……」,,"FLAG: left in Japanese, review by hand"
+468,line,,ゆっくりと味わうように……何十回も繰り返した後、俺たちの目線が重なる。,,"FLAG: left in Japanese, review by hand"
+469,line,蒼,「いいか？」,,"FLAG: left in Japanese, review by hand"
+470,line,茉緒,「うん、来て……」,,"FLAG: left in Japanese, review by hand"
+471,line,,茉緒は頷き、腰を小さく上げた。,,"FLAG: left in Japanese, review by hand"
+472,line,茉緒,「…………ぅっ……！」,,"FLAG: left in Japanese, review by hand"
+473,line,,俺は逸物を膣口にあてがい、そのまま押し上げていく。,,"FLAG: left in Japanese, review by hand"
+474,line,茉緒,「くぅっ！　あ、あぁぁぁっ……！」,,"FLAG: left in Japanese, review by hand"
+475,line,茉緒,「そう、のっ……がっ……！んっ、くっ……は、入ってぇ……！」,,"FLAG: left in Japanese, review by hand"
+476,line,,膣口は錆びた扉のように固く、力ずくで押し広げられていた。,,"FLAG: left in Japanese, review by hand"
+477,line,,それでも簡単には挿入できなくて、茉緒は自分から体重をかけて、一気に腰を下ろす。,,"FLAG: left in Japanese, review by hand"
+478,line,蒼,「ま、茉緒、お前っ……」,,"FLAG: left in Japanese, review by hand"
+479,line,茉緒,「だ、だいっ……じょーぶっ……！こんなの、へっちゃら……なんだかっ、あ、くぅっー！」,,"FLAG: left in Japanese, review by hand"
+480,line,茉緒,「ずぶっ、ずぶって……くっ！あ、あと……少しでっ………んんっ……！」,,"FLAG: left in Japanese, review by hand"
+481,line,,ぎちぎちと……。,,"FLAG: left in Japanese, review by hand"
+482,line,,逸物は膣内が壊れんばかりの勢いで押し込まれて、ようやく根元まで埋まった。,,"FLAG: left in Japanese, review by hand"
+483,line,茉緒,「はぁっ！　はっ、はぁっ……んっ……」,,"FLAG: left in Japanese, review by hand"
+484,line,蒼,「入ったな……」,,"FLAG: left in Japanese, review by hand"
+485,line,茉緒,「ん、今まで待たせてごめんね……」,,"FLAG: left in Japanese, review by hand"
+486,line,,一筋の鮮血が秘所の隙間から伝う。,,"FLAG: left in Japanese, review by hand"
+487,line,茉緒,「蒼、動いて……あなたの好きなように……」,,"FLAG: left in Japanese, review by hand"
+488,line,,俺は茉緒の求めに従い、腰を持ち上げていく。,,"FLAG: left in Japanese, review by hand"
+489,line,茉緒,「はっ、ん、んんっ……！」,,"FLAG: left in Japanese, review by hand"
+490,line,,膣内は初めての逸物に驚いているのか、万力を回したように締めつけていた。,,"FLAG: left in Japanese, review by hand"
+491,line,茉緒,「あ、んんっ……くぁっ……！んっ、お腹……引っ張られっ、て……！」,,"FLAG: left in Japanese, review by hand"
+492,line,,今度はその状態で引き抜こうとするものだから、ぴったりとくっついて離れない。,,"FLAG: left in Japanese, review by hand"
+493,line,茉緒,「ま、待って……！そのまま下ろしちゃダメっ……！」,,"FLAG: left in Japanese, review by hand"
+494,line,,その感覚に耐えられないためか、茉緒まで一緒に腰を下ろす。,,"FLAG: left in Japanese, review by hand"
+495,line,蒼,「もしかして、結構痛かったりするか？」,,"FLAG: left in Japanese, review by hand"
+496,line,茉緒,「よ、よく分からない……火傷したみたいにジンジンして、他の感覚が消えたみたい……」,,"FLAG: left in Japanese, review by hand"
+497,line,,茉緒は俺の体に寄りかかる。,,"FLAG: left in Japanese, review by hand"
+498,line,,こちらにかけた体重だけ愛されてる気がして、思わずキスしてしまう。,,"FLAG: left in Japanese, review by hand"
+499,line,茉緒,「んちゅっ、ちゅっ……はっ、ふわぁ……」,,"FLAG: left in Japanese, review by hand"
+500,line,蒼,「このままじっとしてるか？」,,"FLAG: left in Japanese, review by hand"
+501,line,茉緒,「ううん、平気……今幸せすぎてふわふわしてるから……」,,"FLAG: left in Japanese, review by hand"
+502,line,茉緒,「だから……ね？動いて……」,,"FLAG: left in Japanese, review by hand"
+503,line,,耳元で囁かれては耐えられない。,,"FLAG: left in Japanese, review by hand"
+504,line,,俺はできるだけ優しくすると囁き返して、逸物を抽送させる。,,"FLAG: left in Japanese, review by hand"
+505,line,茉緒,「あっ、あ、あぁああああっ……」,,"FLAG: left in Japanese, review by hand"
+506,line,,俺は茉緒の体を抱きしめたまま、逸物に付いてこられないようにした。,,"FLAG: left in Japanese, review by hand"
+507,line,蒼,「くっ、すごいなこれ……」,,"FLAG: left in Japanese, review by hand"
+508,line,茉緒,「うん、私も……熱すぎて溶けてるみたい……」,,"FLAG: left in Japanese, review by hand"
+509,line,,まるで逸物を秘肉から引き剥がしてるみたいだ。,,"FLAG: left in Japanese, review by hand"
+510,line,,思わず射精しそうになったところで止めて、自分のペースで動かしていく。,,"FLAG: left in Japanese, review by hand"
+511,line,茉緒,「あっ、はぁぁぁぁ……ぁっ……」,,"FLAG: left in Japanese, review by hand"
+512,line,,膣内に溜まった愛液を押し出すように入れたり。,,"FLAG: left in Japanese, review by hand"
+513,line,茉緒,「ひあぁっ！　あっ、またっ……ん、くぅぅっ……」,,"FLAG: left in Japanese, review by hand"
+514,line,,今度はわざと抱きしめる力を緩めて、ゆっくりと引き抜いてみたりと。,,"FLAG: left in Japanese, review by hand"
+515,line,,茉緒がまだ苦痛を感じるのか分からないため、自分一人で先走らないように動かす。,,"FLAG: left in Japanese, review by hand"
+516,line,茉緒,「あぁんっ、あ、あ、くぅ……んっ……」,,"FLAG: left in Japanese, review by hand"
+517,line,蒼,「反応が違う……茉緒は奥で突かれる方がいいんだな」,,"FLAG: left in Japanese, review by hand"
+518,line,茉緒,「そう……なのかな……自分じゃよく分から……{1}あっ、あぁっ……！」,,"FLAG: left in Japanese, review by hand"
+519,line,蒼,「だったら試してみればいい」,,"FLAG: left in Japanese, review by hand"
+520,line,,俺は一度抱擁から解放して、挿入したばかりのように密着する。,,"FLAG: left in Japanese, review by hand"
+521,line,茉緒,「すご……いっ……これ、形が分かっちゃう……」,,"FLAG: left in Japanese, review by hand"
+522,line,茉緒,「先っぽも、デコボコしてるところも……あなたの形を全部覚えちゃいそう……」,,"FLAG: left in Japanese, review by hand"
+523,line,蒼,「またエロい発言を……その台詞はどこで覚えたんだ？」,,"FLAG: left in Japanese, review by hand"
+524,line,茉緒,「だって、本当のことだもの……今もびくびくしてるの伝わってるし……んっ、また……」,,"FLAG: left in Japanese, review by hand"
+525,line,,今まで茉緒の反応に集中していたせいか、膣内は煮えた鍋に突っ込んだみたいに熱かった。,,"FLAG: left in Japanese, review by hand"
+526,line,,まるで逸物との境目がなくなったようで、本当の意味で一つになっている。,,"FLAG: left in Japanese, review by hand"
+527,line,茉緒,「蒼も我慢しなくたっていいよ……初めてだからって気を遣わないで……」,,"FLAG: left in Japanese, review by hand"
+528,line,茉緒,「一緒に気持ちよくなりたい……私は多分、そうなってるから……」,,"FLAG: left in Japanese, review by hand"
+529,line,茉緒,「はぅっ……あっ、んんんぅっ……！」,,"FLAG: left in Japanese, review by hand"
+530,line,,密着したまま、俺は茉緒の体を上下に揺さぶる。,,"FLAG: left in Japanese, review by hand"
+531,line,茉緒,「あぁんっ、んっ！　あ、い、いいっ……！」,,"FLAG: left in Japanese, review by hand"
+532,line,蒼,「やっぱり反応が違うな。茉緒も気持ちよさそうだ」,,"FLAG: left in Japanese, review by hand"
+533,line,茉緒,「そ、そうみたい……全然激しくされてないのに、これっ……」,,"FLAG: left in Japanese, review by hand"
+534,line,茉緒,「ひうっ！　んっ、んあぁっ……と、トントンって……奥をノックされるのが……！いいっ、いいっ……！」,,"FLAG: left in Japanese, review by hand"
+535,line,,この密着感が心地いい。,,"FLAG: left in Japanese, review by hand"
+536,line,,ぐちゅぐちゅと淫猥な音が教室に響くと、茉緒からも嬌声が漏れる。,,"FLAG: left in Japanese, review by hand"
+537,line,,目が合う度に恥ずかしそうに逸らすため、逃げられないようにキスをする。,,"FLAG: left in Japanese, review by hand"
+538,line,茉緒,「ん、んんっ！？　ぷはぁっ……ちゅっ、んぁっ……」,,"FLAG: left in Japanese, review by hand"
+539,line,,茉緒は一瞬面食らうものの、すぐに受け入れる。,,"FLAG: left in Japanese, review by hand"
+540,line,茉緒,「蒼っ……そう……んぁっ、はっ、このまま一緒にっ……！」,,"FLAG: left in Japanese, review by hand"
+541,line,蒼,「ああ、ずっと一緒だ……これが終わってもずっと……」,,"FLAG: left in Japanese, review by hand"
+542,line,,そしてまた唇を重ねながら、抽送を繰り返す。,,"FLAG: left in Japanese, review by hand"
+543,line,茉緒,「あぁんっ！　はっ、んちゅっ……はっ！」,,"FLAG: left in Japanese, review by hand"
+544,line,,膣内の収縮する間隔が短くなって、茉緒の声からも余裕が消えていた。,,"FLAG: left in Japanese, review by hand"
+545,line,,俺もまた射精を堪えるのが難しくなり、自然とお互いの間隔を合わせていく。,,"FLAG: left in Japanese, review by hand"
+546,line,茉緒,「わ、私、イキたいっ……！蒼と一緒に……熱いの出してほしいっ……！」,,"FLAG: left in Japanese, review by hand"
+547,line,蒼,「このままでいいのか？俺はそうしたいけど……」,,"FLAG: left in Japanese, review by hand"
+548,line,茉緒,「ん、いっぱいにしてほしい……奥まであなたのが溢れるぐらい……だ、だから早く、してぇ……！」,,"FLAG: left in Japanese, review by hand"
+549,line,,俺は限界が来てもなお抑えていた熱を解放した。,,"FLAG: left in Japanese, review by hand"
+550,line,,陰嚢から送り込まれる精液が勢いを増し、堰を切ったように駆け上がる。,,"FLAG: left in Japanese, review by hand"
+551,line,茉緒,「はぁっ！　はっ、あぁっ……ん、ひあぁっ！」,,"FLAG: left in Japanese, review by hand"
+552,line,茉緒,「そう、のっ、膨らんでおっきくっ……！あっ、奥にくっついて……！　あん、も、もうっ……！」,,"FLAG: left in Japanese, review by hand"
+553,line,蒼,「わ、分かってる……！俺もこのまま一緒に……！」,,"FLAG: left in Japanese, review by hand"
+554,line,,茉緒は抱きしめる拍子にキスをねだり、俺も貪るように応える。,,"FLAG: left in Japanese, review by hand"
+555,line,茉緒,「ちゅっ、んぁっ！　んっ、んんっ……ぷぁっ！」,,"FLAG: left in Japanese, review by hand"
+556,line,茉緒,「蒼っ、私っ……私もうっ……！イクっ……いっ、あ、あぁあああっ……！」,,"FLAG: left in Japanese, review by hand"
+557,line,茉緒,「いっ、くぅぅぅぅ――――っ！」,,"FLAG: left in Japanese, review by hand"
+558,line,茉緒,「あ、あぁぁあああっ……！熱いのっ……出て、るっ……！」,,"FLAG: left in Japanese, review by hand"
+559,line,茉緒,「どくんどくんって……私の一番奥に……あはっ、んっ……！すごい、全然止まらないっ……！」,,"FLAG: left in Japanese, review by hand"
+560,line,蒼,「茉緒に搾り取られてるんだよ……締め付けがキツすぎて……」,,"FLAG: left in Japanese, review by hand"
+561,line,茉緒,「じゃあ、全部出してもいいよ……空っぽになるまで受け止めるから……」,,"FLAG: left in Japanese, review by hand"
+562,line,,茉緒は俺を両手で包み込むように抱きしめて、延々と続く射精を受け入れた。,,"FLAG: left in Japanese, review by hand"
+563,line,,気持ちが通じただけではなく、遺伝子を刻む行為で幸福感が満たされる。,,"FLAG: left in Japanese, review by hand"
+564,line,蒼,「ずっと一緒にいような……」,,"FLAG: left in Japanese, review by hand"
+565,line,茉緒,「うん、ずっと一緒……もう離してあげないんだから……」,,"FLAG: left in Japanese, review by hand"
+566,line,蒼,「そりゃ俺の台詞だ……」,,"FLAG: left in Japanese, review by hand"
+567,line,,射精が止まってもなお、俺たちはキスをする。,,"FLAG: left in Japanese, review by hand"
+568,line,,しばしの別れを惜しむようにして、夜が明けるまで体を重ね続けた。,,"FLAG: left in Japanese, review by hand"
+571,line,,その晩、俺は{幼馴染|あいつ}の夢を見た。,"That night, I had a dream about my childhood friend.",
+573,line,みさき,「蒼……」,"""Sou...""",
+574,line,,{幼馴染|あいつ}の微笑みは、どこか寂しそうだった。,Her smile looked somehow lonely.,
+575,line,,考えてみれば無理も無い。ここしばらく、俺はあいつの事を思い返す余裕も無かったから。,"It's no wonder, when I think about it. For a while now, I hadn't even had the time to think back on her.",
+576,line,みさき,「仕方がないよ。蒼は……現実で、好きな女の子ができちゃったんだもんね？」,"""It can't be helped. In reality... you've found a girl that you love, haven't you, Sou?""",
+577,line,,しかしだからと言って、お前の事を忘れられるはずなんて無い。,But that doesn't mean that I could ever forget you.,
+578,line,,けど、許してくれ。茉緒と出会う事で、やっと俺は希望という言葉を思い出せた気がするから……。,"But forgive me. I feel that by meeting Mao, I've finally been able to remember the word hope...",
+579,line,みさき,「別に責めたりしないよ？蒼の幸せは私の幸せ……。蒼が誰かを愛する喜びは私にも伝わっているから」,"""I'm not blaming you, you know? Your happiness is my happiness, Sou... The joy you feel in loving someone reaches me, too.""",
+580,line,みさき,「だから、今はその娘を愛してあげて」,"""So love that girl now.""",
+581,notice,,セーブしますか？,Do you want to save?,

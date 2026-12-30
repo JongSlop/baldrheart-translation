@@ -1,0 +1,7 @@
+﻿ID,Type,Speaker,Japanese,English,Notes
+2,line,,ヒートゲージは、攻撃を出して蓄積した熱の量を表しています。,The Heat Gauge shows how much heat has built up from your attacks.,
+3,line,,攻撃を出すと、,"When you attack,",
+4,continued,,兵装に応じた熱が上昇していき…熱がＭＡＸになるまでなら次々と兵装を出せます。,heat rises depending on the weapon. You can keep using weapons one after another until the heat reaches MAX.,
+5,line,,熱がＭＡＸを超えてしまいました。こうなるともう兵装は出せません。,Now the heat has gone past MAX. At this point you can't use any more weapons.,
+6,line,,熱は一定時間攻撃を出さなければ減っていきます。,Heat goes down once you stop attacking for a while.,
+7,continued,,減ってる間も攻撃は出来ないので、敵から離れて安全を確保しましょう。,"You can't attack while it's going down either, so get away from the enemy and stay safe.",
