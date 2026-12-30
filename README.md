@@ -1,4 +1,9 @@
-# BALDR HEART translation tool
+# BALDR HEART translation and tool
+This is a fully AI-made translation of the eroge "Baldr Heart".  
+Non-H lines and images were translated using Claude Opus 5.6, H-lines needed Deepseek V4.1 Flash Abliterated for obvious reasons.  
+Head to releases to download the patch file itself, then just place it in the Baldr Heart installation directory and launch the game.  
+  
+## How to translate
 
 1. Fill in the **English** column of the files in `translation\`. Leave a cell empty to keep that line Japanese. Edit pictures in `images\` (see Pictures).
 2. Run `node baldr.js build`.
