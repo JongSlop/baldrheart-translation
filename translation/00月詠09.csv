@@ -37,7 +37,7 @@
 57,line,蒼,「お、おう、おはよう……」,"""O-Oh, morning...""",
 58,line,,からかわれるのを覚悟していたのに、ユーリは何も言わずにそっぽを向いてしまった。,"I was prepared to be teased, but Yuri just looked away without saying anything.",
 59,line,,不思議に思っていると、{秘話|チャント}で俺に呼び掛けてきた。,"As I was wondering about it, she called out to me via chant.",
-60,line,ユーリ,〔朝帰りお疲れさん。ちゃんと男になってきたんだろうね？〕,,"FLAG: left in Japanese, review by hand"
+60,line,ユーリ,〔朝帰りお疲れさん。ちゃんと男になってきたんだろうね？〕,"〔Tired from coming home in the morning? I guess you properly became a man, huh?〕",
 61,line,蒼,〔まあな〕,"〔Yeah, I guess.〕",
 62,line,ユーリ,〔そっか……。だったらおめでとう。もう、これで思い残す事も無いよね？〕,"〔I see... Then congratulations. Now you've got nothing left to regret, right?〕",
 63,line,蒼,〔……ユーリ？〕,〔...Yuri?〕,
@@ -109,7 +109,7 @@
 144,line,月詠,〔……〕,〔...〕,
 145,line,月詠,〔私は、自分の中に眠る絢夜歌の記憶と、どう向き合えばいいか、ずっと悩んでおりました〕,"〔All this time, I have agonized over how I should face the memories of Ayaka that sleep within me.〕",
 146,line,月詠,〔正直申しますと、恐ろしかった……〕,"〔To be honest, I was afraid...〕",
-147,line,月詠,〔でも、蒼様に、その……抱かれてから、絢夜歌の事を、信じてみたいと思うようになりました〕,,"FLAG: left in Japanese, review by hand"
+147,line,月詠,〔でも、蒼様に、その……抱かれてから、絢夜歌の事を、信じてみたいと思うようになりました〕,"〔But after you held me in your arms, Sou-sama, I began to feel that I want to try believing in Ayaka.〕",
 148,line,,決意を込めて月詠が呟き、ふっと笑顔を浮かべてくれた。,Tsukuyomi murmured with resolve and then suddenly gave me a smile.,
 149,line,蒼,〔……そうか。それはよかった〕,〔...I see. I'm glad to hear it.〕,
 150,line,月詠,〔ありがとうございます。これで作戦にも集中することができます〕,"〔Thank you so very much. Now I can concentrate on the operation, too.〕",
@@ -118,7 +118,7 @@
 153,line,,目を潤ませながらも真剣に月詠が頷いてくれた。,"With moist eyes, but in all seriousness, Tsukuyomi nodded.",
 154,line,茉緒,《あー。お二人さん？{秘話|チャント}で内緒話をしていても、表情から甘ったるい何かが伝わってきてるんですけど？》,"《Umm, you two? You may be whispering in secret via chant, but something sickly sweet is coming across from your faces, you know?》",
 155,line,蒼,《誤解するな。俺はちょっと励ましていただけだ》,《Don't get the wrong idea. I was just giving her a little encouragement.》,
-156,line,ユーリ,《茉緒先輩、許してあげてね？月詠お姉ちゃんは、女の子から女になったばかりできっといろいろあると思うの》,,"FLAG: left in Japanese, review by hand"
+156,line,ユーリ,《茉緒先輩、許してあげてね？月詠お姉ちゃんは、女の子から女になったばかりできっといろいろあると思うの》,"《Mao-senpai, please forgive her, okay? Tsukuyomi-onee-chan just went from being a girl to being a woman, so I'm sure she's got a lot going on.》",
 158,line,全員,《えええええっ！？》,《Whaaaaat!?》,
 159,line,蒼,《バカっ、ユーリ、こんな時にいったい何を！？》,"《You idiot, Yuri, what are you saying at a time like this!?》",
 160,line,茉緒,《お姉ちゃんって……、,《She called her onee-chan...,
@@ -127,7 +127,7 @@
 163,line,蒼,《作戦前にあんまり月詠を弄るな。それに俺たちの通話は中佐も聞いているんだぞ》,"《Don't tease Tsukuyomi so much before an operation. And the lieutenant colonel is listening to our call, too, you know?》",
 164,line,ヴィルヘルム,《詳しく、話を聞かせてもらおうか》,《I'd like to hear the details.》,
 165,line,蒼,《親父……{1}中佐っ！,"《Old man...{1} I mean, sir!",
-166,continued,蒼,"　作戦中に不謹慎な……》",That's improper during an operation...》,
+166,continued,蒼,　作戦中に不謹慎な……》,That's improper during an operation...》,
 167,line,ユーリ,〔兄貴、もっと気楽にしてなよ。兄貴たちが渋い顔をしているからガキ共がますます緊張しちまってるよ？〕,"〔Relax a bit, aniki. The kids are getting more and more nervous because you're all making such sour faces.〕",
 168,line,蒼,〔……。そうか、すまん。そんなに硬い顔をしていたか？〕,"〔... I see, sorry. Did I look that tense?〕",
 169,line,ユーリ,〔まあね。泣こうが笑おうがくたばる時は一緒なんだ。上っ面だけでもどっしりと構えていなよ〕,"〔Kinda. Whether you cry or laugh, dying's the same when your time comes. So at least on the surface, act like nothing can shake you.〕",

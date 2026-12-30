@@ -124,15 +124,15 @@
 148,line,,月詠が手を差し出して、茉緒の手に何かを握らせた。,Tsukuyomi held out her hand and pressed something into Mao's hand.,
 149,line,茉緒,「これは教室の鍵？」,"""Is this the key to the classroom?""",
 150,line,月詠,「はい……。しばらく、休校同然でしたので、私が鍵を預かっておりました」,"""Yes... The academy has been as good as closed for a while, so I was looking after the key.""",
-151,line,月詠,「今晩は、お二人で誰にも邪魔をされずに過ごせます。毛布も運び込んでおきましたので、どうぞごゆっくり……」,,"FLAG: left in Japanese, review by hand"
-152,line,茉緒,「ちょ、ちょっと待ったっ！{1}{2}な、なんで私と蒼が二人っきりでっ……！」,,"FLAG: left in Japanese, review by hand"
+151,line,月詠,「今晩は、お二人で誰にも邪魔をされずに過ごせます。毛布も運び込んでおきましたので、どうぞごゆっくり……」,"""Tonight the two of you can spend the night without anyone disturbing you. I've brought in a blanket as well, so please take your time...""",
+152,line,茉緒,「ちょ、ちょっと待ったっ！{1}{2}な、なんで私と蒼が二人っきりでっ……！」,"""W-Wait a second!{1}{2} Wh-Why am I alone with Sou...!""",
 153,line,ユーリ,「いいから行ってきなよ。戦争は始まってしまったんだ。これが二人で過ごせる最後の夜になるかもしれないんだよ？」,"""Just go already. The war's started. This might be the last night you two can spend together, you know?""",
 154,line,茉緒,「あ……」,"""Ah...""",
 155,line,,茉緒が言葉を失って、そろそろと俺の顔を窺ってきた。,Mao is at a loss for words and timidly looked at my face.,
 156,line,,ユーリの言葉が突き刺さる。,Yuri's words pierce me.,
 157,line,,死に別れる可能性を思うと、{あいつ|みさき}を失った時の痛みが胸に蘇ってくる。,"When I think of the possibility that death might part us, the pain I felt when I lost Misaki comes back to my heart.",
-158,line,蒼,「……俺もお前と過ごしたい。茉緒は俺が相手じゃ嫌か？」,,"FLAG: left in Japanese, review by hand"
-159,line,茉緒,「それは……嫌じゃないけれど……」,,"FLAG: left in Japanese, review by hand"
+158,line,蒼,「……俺もお前と過ごしたい。茉緒は俺が相手じゃ嫌か？」,"""...I want to spend the night with you, too. Mao, do you hate the idea of it being me?""",
+159,line,茉緒,「それは……嫌じゃないけれど……」,"""That's... not that I hate it...""",
 160,line,,ユーリと月詠は、気を利かせてくれたのだろう。目線だけで『がんばれ』とサインして、去って行く。,Yuri and Tsukuyomi must have been trying to be considerate. They signal 'good luck' with nothing but their eyes and leave.,
 161,line,蒼,「とりあえず、散歩でもしないか？」,"""For now, why don't we go for a walk?""",
 162,line,茉緒,「う、うん……」,"""Y-Yeah...""",
@@ -173,9 +173,9 @@
 201,line,茉緒,「今まで、本当にありがとう。おかげで、学園生の大半は生き延びられた。私達は、私達の夢を追いかけることができる」,"""Thank you so much for everything until now. Thanks to you, most of the students survived. We can chase our dream.""",
 202,line,茉緒,「だから、今度は自分の夢を追いかけて。今度は私達が蒼を応援する番だから……」,"""So now, go and chase your own dream. This time, it's our turn to support you, Sou...""",
 203,line,蒼,「……{1}本当に自分の夢を追いかけてもいいのか？本当に応援してくれるんだな？」,"""...{1} Is it really all right for me to chase my own dream? You'll really support me?""",
-204,line,茉緒,「う、うん……。勿論よ。{1}{2}……って、{3}蒼？　{4}{5}んううっ……？」,,"FLAG: left in Japanese, review by hand"
-205,line,,予告無しに唇を奪われ、茉緒が大きく目を見開いた。,,"FLAG: left in Japanese, review by hand"
-206,line,,唇を放しても、茉緒は絶句したままだった。,,"FLAG: left in Japanese, review by hand"
+204,line,茉緒,「う、うん……。勿論よ。{1}{2}……って、{3}蒼？　{4}{5}んううっ……？」,"""S-Sure... Of course.{1}{2} ...Wait, {3}Sou? {4}{5}Mmmph...?""",
+205,line,,予告無しに唇を奪われ、茉緒が大きく目を見開いた。,"Without warning, I stole her lips, and Mao's eyes flew wide open.",
+206,line,,唇を放しても、茉緒は絶句したままだった。,"Even after I released her lips, Mao was still speechless.",
 207,line,蒼,「転入する時に言ったはずだ。俺の目的は異性とのコミュニケーションだと」,"""I should have told you when I transferred in. My goal is to communicate with the opposite sex.""",
 208,line,蒼,「それは、最終的には自分の家族を得る事だ。出世はそのための手段に過ぎない」,"""In the end, that means having a family of my own. Rising in the ranks is nothing but a means to that.""",
 209,line,,俺は思わず苦笑する。あの時苦し紛れに出た言い訳が、今は俺の決意を後押ししてくれている。,I can't help but smile wryly. The excuse that I had blurted out in desperation back then is now giving my resolve a push.,
@@ -183,357 +183,357 @@
 211,line,茉緒,「蒼……」,"""Sou...""",
 212,line,蒼,「たとえ、海神の未来が暗くても、今日明日に滅ぶわけじゃない。俺たちが愛し合う時間ぐらいあるはずだ」,"""Even if Watatsumi's future is dark, it's not going to perish today or tomorrow. We should at least have enough time to love each other.""",
 213,line,茉緒,「うん……」,"""Yeah...""",
-214,line,蒼,「貰ってもいいか、茉緒……？」,,"FLAG: left in Japanese, review by hand"
-215,line,,茉緒は真っ赤になって俯いたまま、俺の顔も見れずにコクコクと頷いた。,,"FLAG: left in Japanese, review by hand"
-217,line,,俺たちは誰もいない教室にいた。,,"FLAG: left in Japanese, review by hand"
-218,line,,誰も入ってこられないように戸締まりを済ませて、今は２人だけの空間になっている。,,"FLAG: left in Japanese, review by hand"
-219,line,,ここなら何の邪魔も入らず、好きな人と肌を重ねることができる。,,"FLAG: left in Japanese, review by hand"
-220,line,茉緒,「ごめん、蒼……私、もう覚悟してるつもりなのに……」,,"FLAG: left in Japanese, review by hand"
-221,line,,茉緒は緊張のあまりガチガチで、普通にキスするだけでも強張っていた。,,"FLAG: left in Japanese, review by hand"
-222,line,蒼,「俺だって同じだ。,,"FLAG: left in Japanese, review by hand"
-223,continued,蒼,ほら……」,,"FLAG: left in Japanese, review by hand"
-224,line,,俺は茉緒の手を導いて、自分の胸を触れさせる。,,"FLAG: left in Japanese, review by hand"
-225,line,茉緒,「どくんどくんいってる……」,,"FLAG: left in Japanese, review by hand"
-226,line,蒼,「戦闘でもここまで緊張しない。茉緒がそうなってもおかしくないさ」,,"FLAG: left in Japanese, review by hand"
-227,line,,学生寮でもなく、俺の家までもなく、まっすぐ学園に来たせいか、心臓の鼓動が激しい。,,"FLAG: left in Japanese, review by hand"
-228,line,,俺たちがここにいても何もおかしくないのに、まるで心が透けているように思えた。,,"FLAG: left in Japanese, review by hand"
-229,line,茉緒,「でも、あなたは覚悟を決めてくれたのに私が普通にできないなんて……」,,"FLAG: left in Japanese, review by hand"
-230,line,蒼,「それが普通なんだよ。少なくとも俺たちにとってはな」,,"FLAG: left in Japanese, review by hand"
-231,line,,俺は手の平で頬を撫で、硬い表情をほぐす。,,"FLAG: left in Japanese, review by hand"
-232,line,蒼,「ただし、明かりは消さないけどな？茉緒の顔が見えないんじゃもったいなさすぎる」,,"FLAG: left in Japanese, review by hand"
-233,line,茉緒,「…………バカ……」,,"FLAG: left in Japanese, review by hand"
-235,line,,俺は茉緒の緊張が解けるようにと、机の上に寝かしつけた。,,"FLAG: left in Japanese, review by hand"
-236,line,,不安げな表情のままだけど、楽な体勢の分、リラックスできるはずだ。,,"FLAG: left in Japanese, review by hand"
-237,line,蒼,「無理に動かなくていいからな」,,"FLAG: left in Japanese, review by hand"
-238,line,,男としてリードしてやりたい。,,"FLAG: left in Japanese, review by hand"
-239,line,,俺は持てる知識を総動員して、茉緒の体に手を伸ばす。,,"FLAG: left in Japanese, review by hand"
-240,line,茉緒,「あ、んんっ……」,,"FLAG: left in Japanese, review by hand"
-241,line,,この前と同じように両手で胸を包み込んで、服の上から揉んだ。,,"FLAG: left in Japanese, review by hand"
-242,line,,あくまでもマッサージするように優しく、割れ物に触れるように注意する。,,"FLAG: left in Japanese, review by hand"
-243,line,茉緒,「こんな、に……んっ……優しくしなくて、い、いい……のに……」,,"FLAG: left in Japanese, review by hand"
-244,line,蒼,「俺がそうしたいだけだ」,,"FLAG: left in Japanese, review by hand"
-245,line,,乳房は風邪を引いたように火照っている。,,"FLAG: left in Japanese, review by hand"
-246,line,,この前みたいな固さはなくなって、手の平で自由自在に形を変えていた。,,"FLAG: left in Japanese, review by hand"
-247,line,茉緒,「あ、んんっ……やっ、はぁ……ぁ……」,,"FLAG: left in Japanese, review by hand"
-248,line,,ただ圧迫するのではなく、緊張をほぐすように寄せて上げて……。,,"FLAG: left in Japanese, review by hand"
-249,line,,女性の柔らかさを実感しながらも手の平から溢れそうになるように揉む。,,"FLAG: left in Japanese, review by hand"
-250,line,茉緒,「んっ、小さくてごめんね……」,,"FLAG: left in Japanese, review by hand"
-251,line,蒼,「え？　なんでそんなことを言うんだ？」,,"FLAG: left in Japanese, review by hand"
-252,line,茉緒,「だって、そんな風に大きくしてくるから……他の子と比べたら小さいし、物足りない、ん……あぁっ……！」,,"FLAG: left in Japanese, review by hand"
-253,line,,俺が布越しに乳首を引っかくと、艶めかしい声が漏れる。,,"FLAG: left in Japanese, review by hand"
-254,line,蒼,「小振りでも敏感だな」,,"FLAG: left in Japanese, review by hand"
-255,line,茉緒,「あ、蒼のバカ……」,,"FLAG: left in Japanese, review by hand"
-256,line,蒼,「バカでも茉緒の魅力は知ってる。他にも触りたいところはたくさんあるし……」,,"FLAG: left in Japanese, review by hand"
-257,line,,胸からおへそ、おへそから脇腹、脇腹からその下へと……。,,"FLAG: left in Japanese, review by hand"
-258,line,,俺はゆっくりと手の位置を下げていき、目的の場所までたどり着く。,,"FLAG: left in Japanese, review by hand"
-259,line,茉緒,「あ、そこは……」,,"FLAG: left in Japanese, review by hand"
-260,line,,俺はスカートの中に手を差し入れて、スパッツの上から指で撫でるように探る。,,"FLAG: left in Japanese, review by hand"
-261,line,蒼,「優しくする」,,"FLAG: left in Japanese, review by hand"
-262,line,茉緒,「う、うん……でも……あ、くっ……」,,"FLAG: left in Japanese, review by hand"
-263,line,,スカートの中は熱気で包まれて、指先にもじんわりと湿るものがあった。,,"FLAG: left in Japanese, review by hand"
-264,line,,下腹部にある双丘は押すだけで形が分かって、その谷間を重点的に擦ろうとした。,,"FLAG: left in Japanese, review by hand"
-265,line,茉緒,「あ、くぅ……んぁ……そ、そう……はっ……つっ……」,,"FLAG: left in Japanese, review by hand"
-266,line,,茉緒は身悶え、何かに耐えるような仕草をする。,,"FLAG: left in Japanese, review by hand"
-267,line,蒼,「もしかして痛いんじゃないのか？」,,"FLAG: left in Japanese, review by hand"
-268,line,茉緒,「え？　そ、そんなことないわよ……あなたにしてもらえて嬉しいんだから……」,,"FLAG: left in Japanese, review by hand"
-269,line,蒼,「経験がなくても、痛がってる顔は分かる。こんな所で強がらなくてもいい」,,"FLAG: left in Japanese, review by hand"
-270,line,,俺がもう一度聞き直すと、申し訳なさそうに視線をそらす。,,"FLAG: left in Japanese, review by hand"
-271,line,茉緒,「この前も私の都合で終わったから、ちゃんとさせてあげたいと思って……」,,"FLAG: left in Japanese, review by hand"
-272,line,蒼,「バカだな。好きな女の痛がる姿で楽しむ趣味はない」,,"FLAG: left in Japanese, review by hand"
-273,line,,俺は茉緒にキスをし、一度秘所から手を離した。,,"FLAG: left in Japanese, review by hand"
-274,line,,軽い刺激だけで痛がる敏感な箇所をどうしたら解せるか考え、あることを思いつく。,,"FLAG: left in Japanese, review by hand"
-275,line,蒼,「今から恥ずかしいとか見ないでなんて台詞は禁止な」,,"FLAG: left in Japanese, review by hand"
-276,line,茉緒,「え？　どういう……{1}きゃっ！」,,"FLAG: left in Japanese, review by hand"
-278,line,,俺は茉緒のスパッツと下着をずらして、秘所を露わにした。,,"FLAG: left in Japanese, review by hand"
-279,line,茉緒,「だ、ダメっ！恥ずかしいから見ないでっ！」,,"FLAG: left in Japanese, review by hand"
-280,line,蒼,「残念だな。禁止だと言っただろ？」,,"FLAG: left in Japanese, review by hand"
-281,line,,俺はスカートの中に顔を近づけた。,,"FLAG: left in Japanese, review by hand"
-282,line,,長い間、熱気にさらされていたせいか、秘所は全体的に汗ばんでいた。,,"FLAG: left in Japanese, review by hand"
-283,line,,その周りにある産毛はしっとりと濡れて、甘酸っぱい匂いで充満している。,,"FLAG: left in Japanese, review by hand"
-284,line,茉緒,「で、でも、朝から穿いてたから汗くさいし！きっと汚いからダメ！」,,"FLAG: left in Japanese, review by hand"
-285,line,蒼,「だったら、尚更キレイにしてやらないとな」,,"FLAG: left in Japanese, review by hand"
-286,line,,秘所はただ痛いだけじゃなくて、強い刺激に慣れていないだけだ。,,"FLAG: left in Japanese, review by hand"
-287,line,,俺はできるだけ優しくできるように注意して、しおれた産毛を脇に寄せて、舌で陰唇を上下に這わせる。,,"FLAG: left in Japanese, review by hand"
-288,line,茉緒,「はぅ……んっ、やっ、あぁぁ……ぁ……」,,"FLAG: left in Japanese, review by hand"
-289,line,,体液は塩気がある上に粘ついていた。,,"FLAG: left in Japanese, review by hand"
-290,line,,俺が数往復してから舌を離すと、つぅーっと糸を引いていく。,,"FLAG: left in Japanese, review by hand"
-291,line,茉緒,「ダメ……ダメ、なのにっ……本当にベトベトしてて……やんっ、んん……」,,"FLAG: left in Japanese, review by hand"
-292,line,茉緒,「う、動いてる……私のエッチなところを、あっ、やだっ……音を立てないでっ……！」,,"FLAG: left in Japanese, review by hand"
-293,line,,ぴちゃぴちゃと……舌ですくうように舐める度、卑猥な音が出る。,,"FLAG: left in Japanese, review by hand"
-294,line,,摩擦が起きないよう、唾液を舌に伝わせているだけだが、茉緒は気づいていないようだ。,,"FLAG: left in Japanese, review by hand"
-295,line,茉緒,「あぁ……はっ、やだ、そこっ……んっ……」,,"FLAG: left in Japanese, review by hand"
-296,line,茉緒,「キレイにされちゃってる……んっ、ああっ……蒼に舐められて……やっ、奥に入ってこないでっ……」,,"FLAG: left in Japanese, review by hand"
-297,line,,舌が陰唇の間に入り込もうとする。,,"FLAG: left in Japanese, review by hand"
-298,line,,茉緒は恥じらって股を閉じようとするが、既に密着しているので何の意味もない。,,"FLAG: left in Japanese, review by hand"
-299,line,茉緒,「んんっ、そこは、まだっ……やっ、恥ずかしいから……」,,"FLAG: left in Japanese, review by hand"
-300,line,蒼,「その割には反応が悪くないな」,,"FLAG: left in Japanese, review by hand"
-301,line,茉緒,「んっ、あぁっ、だ、だって……しょうがないじゃ、はっ……ないっ……」,,"FLAG: left in Japanese, review by hand"
-302,line,茉緒,「あ、あなたにされてるんだもの……嬉しい、のにっ……あっ、やんっ、んんっ……恥ずかしいのと怖いのが一緒にっ……！」,,"FLAG: left in Japanese, review by hand"
-303,line,蒼,「だったらよかった。男としてリードしてやらないとな」,,"FLAG: left in Japanese, review by hand"
-304,line,,舌が陰唇の奥にある二つの穴を見つける。,,"FLAG: left in Japanese, review by hand"
-305,line,,小さくて舌が入る隙間がない穴と、透明で粘り気のある体液を漏らす穴……。,,"FLAG: left in Japanese, review by hand"
-306,line,茉緒,「あっ、ああっ……は、入って……ん、きてっ……！」,,"FLAG: left in Japanese, review by hand"
-307,line,,俺は後者を選び、その入り口を突くように弄った。,,"FLAG: left in Japanese, review by hand"
-308,line,茉緒,「あ、んんっ！　ふぁ……はっ、あぁっ……！」,,"FLAG: left in Japanese, review by hand"
-309,line,,舌を尖らせ、ねじり込むように動かすと、膣口は予期してきゅっと締まる。,,"FLAG: left in Japanese, review by hand"
-310,line,,まるで感情の変化を示しているようで、俺は時折そこを弄りつつ、全体を舐めていく。,,"FLAG: left in Japanese, review by hand"
-311,line,茉緒,「あっ、ふわふわ……してるっ……あなたに……される度っ、ピリッてして……お、おかしくなりっ、そう……！」,,"FLAG: left in Japanese, review by hand"
-312,line,茉緒,「も、もう大丈夫だからっ……キレイになったから、ん、もうっ……！ま、まだ入ってきちゃダメだってばぁ……！」,,"FLAG: left in Japanese, review by hand"
-313,line,蒼,「茉緒の反応が可愛すぎるからいけない。もっとしたくなる」,,"FLAG: left in Japanese, review by hand"
-314,line,茉緒,「そ、そんなこと言われ、ても……あ、んんっ……！」,,"FLAG: left in Japanese, review by hand"
-315,line,,膣口の隙間から体液が漏れて、その色が透明から白濁に変化する。,,"FLAG: left in Japanese, review by hand"
-316,line,,スカートの中はすえた匂いで充満して、その熱気はサウナの中に入っているようだった。,,"FLAG: left in Japanese, review by hand"
-317,line,茉緒,「このままじゃ私っ、私っ……んぁっ、はっ……我慢できなくっ……！あなたの舌でイカされっ……あ、あぁっ……！」,,"FLAG: left in Japanese, review by hand"
-318,line,茉緒,「一緒なのにっ、私だけこんなのっ……！やんっ！　あっ、ま、待って、お願いっ……！も、もういいからっ……！」,,"FLAG: left in Japanese, review by hand"
-319,line,,茉緒の希望とは反対に、舌の動きは激しくなるばかり。,,"FLAG: left in Japanese, review by hand"
-320,line,,彼女の声にも余裕が消えて、体が何かを堪えるように強張っていく。,,"FLAG: left in Japanese, review by hand"
-321,line,茉緒,「あぁっ！　ん、んんぅ……はっ、ふあぁっ……！」,,"FLAG: left in Japanese, review by hand"
-322,line,茉緒,「そ、そうっ……ごめんっ……！私、私っ、我慢しなくちゃっ、いけないのにっ……！１人でっ……あ、ああっ！　１人でぇっ……！」,,"FLAG: left in Japanese, review by hand"
-323,line,茉緒,「あっ、あぁあああっ！　あっ！　イクッ！{1}んっ、,,"FLAG: left in Japanese, review by hand"
-324,continued,茉緒,んんぅ――――っ！」,,"FLAG: left in Japanese, review by hand"
-325,line,,嬌声が教室中に響いた。,,"FLAG: left in Japanese, review by hand"
-326,line,,茉緒は背筋をぴんと反らして硬直し、一気に弛緩する。,,"FLAG: left in Japanese, review by hand"
-327,line,茉緒,「はぁっ……！　はっ、はぁ……ぁ……イカされ……ちゃった……」,,"FLAG: left in Japanese, review by hand"
-328,line,蒼,「すっごく可愛かった」,,"FLAG: left in Japanese, review by hand"
-329,line,茉緒,「ば、バカ……こんな姿、あなた以外に見せられないんだから……」,,"FLAG: left in Japanese, review by hand"
-330,line,,絶頂の余韻に浸っているのか、茉緒は気だるそうに机の上で寝ていた。,,"FLAG: left in Japanese, review by hand"
-331,line,,刺激にも慣れてきたようで、膣口もひくひくと収縮している。,,"FLAG: left in Japanese, review by hand"
-332,line,蒼,「茉緒、そろそろいいか……？」,,"FLAG: left in Japanese, review by hand"
-333,line,茉緒,「あっ、う、うん……」,,"FLAG: left in Japanese, review by hand"
-334,line,,俺は茉緒の返事を聞いてから、ズボンの中で暴走しかけていた逸物を出す。,,"FLAG: left in Japanese, review by hand"
-336,line,茉緒,「な、何それ……聞いた話よりずっと大きい……」,,"FLAG: left in Japanese, review by hand"
-337,line,蒼,「どこで聞いた話か知らないけど、残念ながら標準サイズだ」,,"FLAG: left in Japanese, review by hand"
-338,line,茉緒,「し、知らないわよ……他の子から聞いただけだもの……」,,"FLAG: left in Japanese, review by hand"
-339,line,,茉緒は不安を滲ませながらも逃げようとしない。,,"FLAG: left in Japanese, review by hand"
-340,line,蒼,「やっぱり怖いか？」,,"FLAG: left in Japanese, review by hand"
-341,line,茉緒,「怖くはないわ……ただこれからどういう関係になるか不安なだけ……」,,"FLAG: left in Japanese, review by hand"
-342,line,蒼,「大丈夫……俺たちはずっと俺たちのままだ……」,,"FLAG: left in Japanese, review by hand"
-343,line,,俺は一度だけ触れるだけのキスをして、逸物を膣口の先にあてがった。,,"FLAG: left in Japanese, review by hand"
-344,line,,そのままぐっと力を入れて、繋がろうとする。,,"FLAG: left in Japanese, review by hand"
-345,line,,が――,,"FLAG: left in Japanese, review by hand"
-346,line,蒼,「あ、あれ……」,,"FLAG: left in Japanese, review by hand"
-347,line,,愛液が潤滑油になっているせいか、力を入れた途端にズレて、ぬるっと滑ってしまう。,,"FLAG: left in Japanese, review by hand"
-348,line,,失敗すればするほどドツボにはまって、緊張感と羞恥心が増していく。,,"FLAG: left in Japanese, review by hand"
-349,line,茉緒,「くすっ、忘れてた……蒼も初めてだったのよね……」,,"FLAG: left in Japanese, review by hand"
-350,line,蒼,「やり方は知ってたんだけどな……」,,"FLAG: left in Japanese, review by hand"
-351,line,,ガチガチだった逸物も、失敗の連続に萎えかけていた。,,"FLAG: left in Japanese, review by hand"
-352,line,,再挑戦するために扱こうとした時、茉緒はそっと手を添えてきた。,,"FLAG: left in Japanese, review by hand"
-353,line,茉緒,「今度は私の番、だよね……」,,"FLAG: left in Japanese, review by hand"
+214,line,蒼,「貰ってもいいか、茉緒……？」,"""Can I have you, Mao...?""",
+215,line,,茉緒は真っ赤になって俯いたまま、俺の顔も見れずにコクコクと頷いた。,"Mao turned bright red, kept her head down, and gave several tiny nods without being able to look at my face.",
+217,line,,俺たちは誰もいない教室にいた。,We were in an empty classroom.,
+218,line,,誰も入ってこられないように戸締まりを済ませて、今は２人だけの空間になっている。,"We'd locked the doors so nobody could come in, and now it was a space for just the two of us.",
+219,line,,ここなら何の邪魔も入らず、好きな人と肌を重ねることができる。,"Here, with nobody to interfere, we could share our skin with the person we loved.",
+220,line,茉緒,「ごめん、蒼……私、もう覚悟してるつもりなのに……」,"""Sorry, Sou... Even though I thought I'd already made up my mind...""",
+221,line,,茉緒は緊張のあまりガチガチで、普通にキスするだけでも強張っていた。,Mao was so nervous she was stiff as a board; even for a normal kiss she was all tense.,
+222,line,蒼,「俺だって同じだ。,"""It's the same for me.",
+223,continued,蒼,ほら……」,"Look...""",
+224,line,,俺は茉緒の手を導いて、自分の胸を触れさせる。,I guided Mao's hand and made her touch my chest.,
+225,line,茉緒,「どくんどくんいってる……」,"""It's going doki doki...""",
+226,line,蒼,「戦闘でもここまで緊張しない。茉緒がそうなってもおかしくないさ」,"""I don't get this nervous even in combat. It's no wonder you feel the same way, Mao.""",
+227,line,,学生寮でもなく、俺の家までもなく、まっすぐ学園に来たせいか、心臓の鼓動が激しい。,"Maybe because we'd come straight to the academy, not the student dorm or my house, my heart was pounding hard.",
+228,line,,俺たちがここにいても何もおかしくないのに、まるで心が透けているように思えた。,"Even though there was nothing strange about us being here, it felt like our hearts were completely exposed.",
+229,line,茉緒,「でも、あなたは覚悟を決めてくれたのに私が普通にできないなんて……」,"""But you made up your mind for me, and yet I can't even do this normally...""",
+230,line,蒼,「それが普通なんだよ。少なくとも俺たちにとってはな」,"""This is normal, you know. At least for us.""",
+231,line,,俺は手の平で頬を撫で、硬い表情をほぐす。,I brushed her cheek with the palm of my hand and eased her stiff expression.,
+232,line,蒼,「ただし、明かりは消さないけどな？茉緒の顔が見えないんじゃもったいなさすぎる」,"""But I'm not turning the lights off, remember? Not being able to see Mao's face would be way too much of a waste.""",
+233,line,茉緒,「…………バカ……」,"""... ...Idiot...""",
+235,line,,俺は茉緒の緊張が解けるようにと、机の上に寝かしつけた。,"To help Mao relax, I laid her down on top of the desk.",
+236,line,,不安げな表情のままだけど、楽な体勢の分、リラックスできるはずだ。,"She still looked uneasy, but in a more comfortable position she should be able to relax.",
+237,line,蒼,「無理に動かなくていいからな」,"""You don't have to force yourself to move.""",
+238,line,,男としてリードしてやりたい。,"I wanted to take the lead, as a man.",
+239,line,,俺は持てる知識を総動員して、茉緒の体に手を伸ばす。,I mobilized all the knowledge I had and reached for Mao's body.,
+240,line,茉緒,「あ、んんっ……」,"""Ah, mmm...""",
+241,line,,この前と同じように両手で胸を包み込んで、服の上から揉んだ。,"Just like last time, I cupped her breasts with both hands and kneaded them through her clothes.",
+242,line,,あくまでもマッサージするように優しく、割れ物に触れるように注意する。,"Very gently, as if giving a massage, careful as if touching something fragile.",
+243,line,茉緒,「こんな、に……んっ……優しくしなくて、い、いい……のに……」,"""Making, this... mmh... so gentle, is... okay... you know...""",
+244,line,蒼,「俺がそうしたいだけだ」,"""I just want to do it this way.""",
+245,line,,乳房は風邪を引いたように火照っている。,"Her breasts were flushed and hot, as if she had a fever.",
+246,line,,この前みたいな固さはなくなって、手の平で自由自在に形を変えていた。,"The hardness from last time was gone, and they changed shape freely under my palms.",
+247,line,茉緒,「あ、んんっ……やっ、はぁ……ぁ……」,"""Ah, mmm... no... haah... aah...""",
+248,line,,ただ圧迫するのではなく、緊張をほぐすように寄せて上げて……。,"Not just pressing down, but squeezing them up toward each other to loosen the tension...",
+249,line,,女性の柔らかさを実感しながらも手の平から溢れそうになるように揉む。,"Feeling their feminine softness, I kneaded them as if they might overflow from my palms.",
+250,line,茉緒,「んっ、小さくてごめんね……」,"""Mmh, sorry they're so small...""",
+251,line,蒼,「え？　なんでそんなことを言うんだ？」,"""Huh? Why would you say something like that?""",
+252,line,茉緒,「だって、そんな風に大きくしてくるから……他の子と比べたら小さいし、物足りない、ん……あぁっ……！」,"""Because you're making them seem so big... Compared to other girls they're small, and not enough, mm... ahh...!""",
+253,line,,俺が布越しに乳首を引っかくと、艶めかしい声が漏れる。,"When I scratched her nipples through the cloth, a seductive sound escaped her.",
+254,line,蒼,「小振りでも敏感だな」,"""Small, but sensitive, huh.""",
+255,line,茉緒,「あ、蒼のバカ……」,"""Ah, Sou, you idiot...""",
+256,line,蒼,「バカでも茉緒の魅力は知ってる。他にも触りたいところはたくさんあるし……」,"""Even an idiot knows Mao's charm. There are plenty of other places I want to touch, too...""",
+257,line,,胸からおへそ、おへそから脇腹、脇腹からその下へと……。,"From my chest to my navel, from my navel to my side, from my side to below that...",
+258,line,,俺はゆっくりと手の位置を下げていき、目的の場所までたどり着く。,I slowly lowered the position of my hand until I reached the place I was aiming for.,
+259,line,茉緒,「あ、そこは……」,"""Ah, there is...""",
+260,line,,俺はスカートの中に手を差し入れて、スパッツの上から指で撫でるように探る。,"I slipped my hand under her skirt, and, running my fingers over her leggings, I felt around gently.",
+261,line,蒼,「優しくする」,"""I'll be gentle.""",
+262,line,茉緒,「う、うん……でも……あ、くっ……」,"""Y-Yeah... but... ah, ngh...""",
+263,line,,スカートの中は熱気で包まれて、指先にもじんわりと湿るものがあった。,"Under her skirt it was wrapped in heat, and my fingertips found something slowly growing damp.",
+264,line,,下腹部にある双丘は押すだけで形が分かって、その谷間を重点的に擦ろうとした。,"The two hills of her lower abdomen could be shaped just by pressing, and I tried to rub especially in the valley between them.",
+265,line,茉緒,「あ、くぅ……んぁ……そ、そう……はっ……つっ……」,"""Ah, kuh... nnh... th-that's... hah... ugh...""",
+266,line,,茉緒は身悶え、何かに耐えるような仕草をする。,"Mao squirmed, doing her best to hold something back.",
+267,line,蒼,「もしかして痛いんじゃないのか？」,"""Hey, maybe it hurts?""",
+268,line,茉緒,「え？　そ、そんなことないわよ……あなたにしてもらえて嬉しいんだから……」,"""Huh? N-No, not at all... I'm happy that you're doing this for me...""",
+269,line,蒼,「経験がなくても、痛がってる顔は分かる。こんな所で強がらなくてもいい」,"""Even without experience, I can tell when a face is in pain. You don't have to put up a brave front here.""",
+270,line,,俺がもう一度聞き直すと、申し訳なさそうに視線をそらす。,"When I asked again, she looked away apologetically.",
+271,line,茉緒,「この前も私の都合で終わったから、ちゃんとさせてあげたいと思って……」,"""Last time it ended because of me, so I wanted to make sure you could have your way this time...""",
+272,line,蒼,「バカだな。好きな女の痛がる姿で楽しむ趣味はない」,"""You're a fool. I'm not the kind of guy who gets off on seeing the girl he likes in pain.""",
+273,line,,俺は茉緒にキスをし、一度秘所から手を離した。,I kissed Mao and took my hand off her privates for a moment.,
+274,line,,軽い刺激だけで痛がる敏感な箇所をどうしたら解せるか考え、あることを思いつく。,"Thinking about how to make her sensitive spot, which hurt even from light stimulation, relax, I hit on an idea.",
+275,line,蒼,「今から恥ずかしいとか見ないでなんて台詞は禁止な」,"""From now on, we're banning lines like 'I'm embarrassed' or 'don't look'.""",
+276,line,茉緒,「え？　どういう……{1}きゃっ！」,"""Huh? What do you mean...{1}Kyaah!""",
+278,line,,俺は茉緒のスパッツと下着をずらして、秘所を露わにした。,I pulled aside Mao's leggings and panties and exposed her down there.,
+279,line,茉緒,「だ、ダメっ！恥ずかしいから見ないでっ！」,"""N-No! It's embarrassing, don't look!""",
+280,line,蒼,「残念だな。禁止だと言っただろ？」,"""Too bad. I told you, it's banned, right?""",
+281,line,,俺はスカートの中に顔を近づけた。,I moved my face close to under her skirt.,
+282,line,,長い間、熱気にさらされていたせいか、秘所は全体的に汗ばんでいた。,"Perhaps because it had been exposed to heat for so long, her privates were covered in sweat.",
+283,line,,その周りにある産毛はしっとりと濡れて、甘酸っぱい匂いで充満している。,"The down around it was soaked and glistening, filling the air with a sweet-and-sour scent.",
+284,line,茉緒,「で、でも、朝から穿いてたから汗くさいし！きっと汚いからダメ！」,"""B-But I've been wearing these since this morning, so it's sweaty! I'm sure it's dirty, so no!""",
+285,line,蒼,「だったら、尚更キレイにしてやらないとな」,"""Then I'll just have to clean it up even more.""",
+286,line,,秘所はただ痛いだけじゃなくて、強い刺激に慣れていないだけだ。,Her privates were not just hurting; they simply weren't used to strong stimulation.,
+287,line,,俺はできるだけ優しくできるように注意して、しおれた産毛を脇に寄せて、舌で陰唇を上下に這わせる。,"Carefully trying to be as gentle as I could, I pushed the wilted down aside and ran my tongue up and down her labia.",
+288,line,茉緒,「はぅ……んっ、やっ、あぁぁ……ぁ……」,"""Hau... mmh, no, aaaah... aah...""",
+289,line,,体液は塩気がある上に粘ついていた。,Her bodily fluids were salty and sticky.,
+290,line,,俺が数往復してから舌を離すと、つぅーっと糸を引いていく。,"After several passes, when I pulled my tongue away, a thin strand trailed along.",
+291,line,茉緒,「ダメ……ダメ、なのにっ……本当にベトベトしてて……やんっ、んん……」,"""No... no, even though... it's really so slimy... yaahn, mmm...""",
+292,line,茉緒,「う、動いてる……私のエッチなところを、あっ、やだっ……音を立てないでっ……！」,"""It-It's moving... my naughty spot, ah, no... Don't make sounds...!""",
+293,line,,ぴちゃぴちゃと……舌ですくうように舐める度、卑猥な音が出る。,"With a wet, lapping sound... Every time I licked, scooping her up, an obscene sound rose.",
+294,line,,摩擦が起きないよう、唾液を舌に伝わせているだけだが、茉緒は気づいていないようだ。,"It was only to avoid friction, just coating my tongue with saliva, but Mao didn't seem to notice.",
+295,line,茉緒,「あぁ……はっ、やだ、そこっ……んっ……」,"""Aah... hah, no, there... mmh...""",
+296,line,茉緒,「キレイにされちゃってる……んっ、ああっ……蒼に舐められて……やっ、奥に入ってこないでっ……」,"""I'm being made all clean... mmh, aah... Sou is licking me... no, don't go inside...""",
+297,line,,舌が陰唇の間に入り込もうとする。,My tongue tried to push between her labia.,
+298,line,,茉緒は恥じらって股を閉じようとするが、既に密着しているので何の意味もない。,"Mao tried to close her legs in embarrassment, but we were already pressed so close together that it was pointless.",
+299,line,茉緒,「んんっ、そこは、まだっ……やっ、恥ずかしいから……」,"""Mmmh, there, not yet... no, it's embarrassing...""",
+300,line,蒼,「その割には反応が悪くないな」,"""For something like that, your reaction isn't bad at all.""",
+301,line,茉緒,「んっ、あぁっ、だ、だって……しょうがないじゃ、はっ……ないっ……」,"""Mmh, aah, b-because... it can't be helped, hah... right...""",
+302,line,茉緒,「あ、あなたにされてるんだもの……嬉しい、のにっ……あっ、やんっ、んんっ……恥ずかしいのと怖いのが一緒にっ……！」,"""Y-You're the one doing it to me... I'm happy, and yet... ah, yaahn, mmm... Embarrassment and fear at the same time...!""",
+303,line,蒼,「だったらよかった。男としてリードしてやらないとな」,"""Then good. I have to take the lead as a man.""",
+304,line,,舌が陰唇の奥にある二つの穴を見つける。,My tongue found the two holes beyond her labia.,
+305,line,,小さくて舌が入る隙間がない穴と、透明で粘り気のある体液を漏らす穴……。,"The small hole with no room for my tongue, and the hole leaking clear, sticky fluid...",
+306,line,茉緒,「あっ、ああっ……は、入って……ん、きてっ……！」,"""Ah, aah... P-Put it in... mmh, come in...!""",
+307,line,,俺は後者を選び、その入り口を突くように弄った。,"I chose the latter and teased it, poking at the entrance.",
+308,line,茉緒,「あ、んんっ！　ふぁ……はっ、あぁっ……！」,"""Ah, mmmh! Fuah... hah, aah...!""",
+309,line,,舌を尖らせ、ねじり込むように動かすと、膣口は予期してきゅっと締まる。,I pointed my tongue and moved it as if twisting it in. Her vaginal entrance tightened in anticipation.,
+310,line,,まるで感情の変化を示しているようで、俺は時折そこを弄りつつ、全体を舐めていく。,"As if showing the change in her feelings, I played with that spot now and then while licking everywhere else.",
+311,line,茉緒,「あっ、ふわふわ……してるっ……あなたに……される度っ、ピリッてして……お、おかしくなりっ、そう……！」,"""Ah, it's all fluffy... When you do it... it tingles... I-I'm going to go strange...!""",
+312,line,茉緒,「も、もう大丈夫だからっ……キレイになったから、ん、もうっ……！ま、まだ入ってきちゃダメだってばぁ……！」,"""I-It's fine now! It's clean, mmh, enough...! I keep telling you, don't come in anymore...!""",
+313,line,蒼,「茉緒の反応が可愛すぎるからいけない。もっとしたくなる」,"""It's your fault for reacting so cutely, Mao. It makes me want to do more.""",
+314,line,茉緒,「そ、そんなこと言われ、ても……あ、んんっ……！」,"""E-Even if you say that... ah, mmmh...!""",
+315,line,,膣口の隙間から体液が漏れて、その色が透明から白濁に変化する。,"Fluid leaked from the gap of her vaginal entrance, its color changing from clear to milky white.",
+316,line,,スカートの中はすえた匂いで充満して、その熱気はサウナの中に入っているようだった。,"The inside of her skirt was filled with a musky smell, and the heat was like being inside a sauna.",
+317,line,茉緒,「このままじゃ私っ、私っ……んぁっ、はっ……我慢できなくっ……！あなたの舌でイカされっ……あ、あぁっ……！」,"""At this rate I... I... nnah, hah... I can't hold it...! I'm going to come from your tongue... aah...!""",
+318,line,茉緒,「一緒なのにっ、私だけこんなのっ……！やんっ！　あっ、ま、待って、お願いっ……！も、もういいからっ……！」,"""We're supposed to be together, and I'm the only one...! Yaahn! Ah, w-wait, please...! That's enough...!""",
+319,line,,茉緒の希望とは反対に、舌の動きは激しくなるばかり。,"Contrary to Mao's wishes, my tongue only grew more intense.",
+320,line,,彼女の声にも余裕が消えて、体が何かを堪えるように強張っていく。,"The ease disappeared from her voice, and her body tensed as though holding something back.",
+321,line,茉緒,「あぁっ！　ん、んんぅ……はっ、ふあぁっ……！」,"""Aah! Mmm, mmh... hah, fuah...!""",
+322,line,茉緒,「そ、そうっ……ごめんっ……！私、私っ、我慢しなくちゃっ、いけないのにっ……！１人でっ……あ、ああっ！　１人でぇっ……！」,"""Th-That's right... sorry...! I have to hold back, and yet...! Alone... ah, aah! Alone!""",
+323,line,茉緒,「あっ、あぁあああっ！　あっ！　イクッ！{1}んっ、,"""Ah, aaaaah! Ah! I'm coming!{1}Mmh,",
+324,continued,茉緒,んんぅ――――っ！」,"mmmmh--!""",
+325,line,,嬌声が教室中に響いた。,A shrill cry rang through the entire classroom.,
+326,line,,茉緒は背筋をぴんと反らして硬直し、一気に弛緩する。,"Mao arched her back straight and froze, then went limp all at once.",
+327,line,茉緒,「はぁっ……！　はっ、はぁ……ぁ……イカされ……ちゃった……」,"""Haah...! Hah, haah... aah... I... came...""",
+328,line,蒼,「すっごく可愛かった」,"""You were so cute.""",
+329,line,茉緒,「ば、バカ……こんな姿、あなた以外に見せられないんだから……」,"""Y-You idiot... I can't show this side of me to anyone but you...""",
+330,line,,絶頂の余韻に浸っているのか、茉緒は気だるそうに机の上で寝ていた。,"Maybe lost in the afterglow of climax, Mao lay on the desk, looking languid.",
+331,line,,刺激にも慣れてきたようで、膣口もひくひくと収縮している。,"It seemed she had gotten used to the stimulation, and her vaginal opening was twitching and contracting.",
+332,line,蒼,「茉緒、そろそろいいか……？」,"""Mao, is it about time...?""",
+333,line,茉緒,「あっ、う、うん……」,"""Ah, y-yeah...""",
+334,line,,俺は茉緒の返事を聞いてから、ズボンの中で暴走しかけていた逸物を出す。,"After hearing her answer, I took out the thing that had nearly gone out of control inside my pants.",
+336,line,茉緒,「な、何それ……聞いた話よりずっと大きい……」,"""Wh-What is that... It's way bigger than what I heard...""",
+337,line,蒼,「どこで聞いた話か知らないけど、残念ながら標準サイズだ」,"""I don't know where you heard it, but unfortunately that's a standard size.""",
+338,line,茉緒,「し、知らないわよ……他の子から聞いただけだもの……」,"""I-I don't know... I only heard it from other girls...""",
+339,line,,茉緒は不安を滲ませながらも逃げようとしない。,"Mao showed her unease, but she did not try to run away.",
+340,line,蒼,「やっぱり怖いか？」,"""You're scared after all?""",
+341,line,茉緒,「怖くはないわ……ただこれからどういう関係になるか不安なだけ……」,"""I'm not scared... I'm just worried about what kind of relationship we'll have from now on...""",
+342,line,蒼,「大丈夫……俺たちはずっと俺たちのままだ……」,"""It's fine... We'll always stay ourselves...""",
+343,line,,俺は一度だけ触れるだけのキスをして、逸物を膣口の先にあてがった。,"I gave her one brief, touching kiss and pressed my cock to the tip of her entrance.",
+344,line,,そのままぐっと力を入れて、繋がろうとする。,"I kept it there, pushed in with force, and tried to connect.",
+345,line,,が――,But--,
+346,line,蒼,「あ、あれ……」,"""Huh, what...""",
+347,line,,愛液が潤滑油になっているせいか、力を入れた途端にズレて、ぬるっと滑ってしまう。,"Perhaps because her love juice was acting as lubricant, it slipped as soon as I pushed, gliding away slickly.",
+348,line,,失敗すればするほどドツボにはまって、緊張感と羞恥心が増していく。,"The more I failed, the worse I got stuck, and the tension and embarrassment kept growing.",
+349,line,茉緒,「くすっ、忘れてた……蒼も初めてだったのよね……」,"""Heheh, I forgot... It was Sou's first time, too, right...""",
+350,line,蒼,「やり方は知ってたんだけどな……」,"""I knew how it works, though...""",
+351,line,,ガチガチだった逸物も、失敗の連続に萎えかけていた。,The cock that had been so stiff was starting to go limp from the string of failures.,
+352,line,,再挑戦するために扱こうとした時、茉緒はそっと手を添えてきた。,"Just as I tried to grip it for another attempt, Mao gently placed her hand over it.",
+353,line,茉緒,「今度は私の番、だよね……」,"""It's my turn now, isn't it...?""",
 354,line,蒼,「茉緒……」,"""Mao...""",
-355,line,茉緒,「私にも気持ちよくさせて……やり方は知ってるつもりだから……」,,"FLAG: left in Japanese, review by hand"
-356,line,,俺は茉緒の導きに従うように横たわった。,,"FLAG: left in Japanese, review by hand"
-357,line,,逸物が彼女の前に突き出されて、見られているという刺激で勃起する。,,"FLAG: left in Japanese, review by hand"
-358,line,茉緒,「ま、間近だと、余計に大きく見えるのね……」,,"FLAG: left in Japanese, review by hand"
-359,line,蒼,「してくれるのは嬉しいけど、無理しなくてもいいんだぞ」,,"FLAG: left in Japanese, review by hand"
-360,line,茉緒,「む、無理なんてしてないわよ……どう触ったらいいのか分からないだけだから……」,,"FLAG: left in Japanese, review by hand"
-361,line,,茉緒は恐る恐る逸物に顔を近づけ、舌を突き出す。,,"FLAG: left in Japanese, review by hand"
-362,line,茉緒,「んっ、ぺろ……」,,"FLAG: left in Japanese, review by hand"
-363,line,,亀頭を舐められた途端、ぞわりとした快感が走る。,,"FLAG: left in Japanese, review by hand"
-364,line,,相手が茉緒というだけで、感度が数倍になっているようだ。,,"FLAG: left in Japanese, review by hand"
-365,line,茉緒,「変な味……苦くて、ぺろ……ぷぁ……んっ、それに先っぽが粘ついてる……」,,"FLAG: left in Japanese, review by hand"
-366,line,,クンニしている間に、逸物は我慢汁を漏らしていた。,,"FLAG: left in Japanese, review by hand"
-367,line,,ぺろりと舐める度に糸を引き、すくえなかった分が机に垂れる。,,"FLAG: left in Japanese, review by hand"
-368,line,茉緒,「んっ、ぺろ……ぺろっ……むわっとしてて、潮の臭いがする……」,,"FLAG: left in Japanese, review by hand"
-369,line,,最初はおずおずと……確かめるように先端だけを舐める。,,"FLAG: left in Japanese, review by hand"
-370,line,茉緒,「はぁ……はっ、れろ……んぁ……ふっ、れろ……んんっ……」,,"FLAG: left in Japanese, review by hand"
-371,line,,尿道口から下るようにじわじわと、次第に範囲を広げながら丹念に……。,,"FLAG: left in Japanese, review by hand"
-372,line,茉緒,「ぺろっ、んぁっ……さっきより、ちゅっ……おっきくなってる……びくびくして熱い……」,,"FLAG: left in Japanese, review by hand"
-373,line,茉緒,「蒼、気持ちいいんだ……私にされて……くすっ、んっ、れろ……」,,"FLAG: left in Japanese, review by hand"
-374,line,蒼,「当たり前だ……さっきから興奮しっぱなしでヤバイ……」,,"FLAG: left in Japanese, review by hand"
-375,line,,ついさっきまで萎えていたのが嘘みたいだ。,,"FLAG: left in Japanese, review by hand"
-376,line,,触り程度で舐められているだけなのに、いつ射精してもおかしくない。,,"FLAG: left in Japanese, review by hand"
-377,line,茉緒,「そっか……いつもあなたには助けられてばかりだから、やっと並べた感じ……」,,"FLAG: left in Japanese, review by hand"
-378,line,茉緒,「じゃあ、今だけは……私がリードしてあげるから……{1}んぁ……」,,"FLAG: left in Japanese, review by hand"
-379,line,,茉緒は一瞬大人びた表情を浮かべると、今よりも顔を近づけて、逸物を口内に含んだ。,,"FLAG: left in Japanese, review by hand"
-380,line,蒼,「う、あっ……！」,,"FLAG: left in Japanese, review by hand"
-381,line,,逸物は生温かい空気に包まれていた。,,"FLAG: left in Japanese, review by hand"
-382,line,,そこから流れる吐息は全体を撫でて、びくんと跳ねて、歯に当たってしまいそうになる。,,"FLAG: left in Japanese, review by hand"
-383,line,茉緒,「そのまま、じっとしてて……ん、んんっ……」,,"FLAG: left in Japanese, review by hand"
-384,line,,茉緒は異物感に眉を寄せながらも逸物を中程まで入れると、顔を前後に揺らす。,,"FLAG: left in Japanese, review by hand"
-385,line,茉緒,「んぁっ、ふっ……んんっ、んっ……」,,"FLAG: left in Japanese, review by hand"
-386,line,,ぎこちなく緩やかな動きだが、一生懸命さが伝わる。,,"FLAG: left in Japanese, review by hand"
-387,line,,茉緒は俺をリードするように振る舞うも、顔だけではなく、耳まで真っ赤になっていた。,,"FLAG: left in Japanese, review by hand"
-388,line,茉緒,「ま、またびくって……んっ……もうっ……暴れないでったら……ふぁっ……」,,"FLAG: left in Japanese, review by hand"
-389,line,蒼,「我慢できるわけないだろ……茉緒にこんなことしてもらってるんだ……」,,"FLAG: left in Japanese, review by hand"
-390,line,茉緒,「ふ、ふーん……気持ちよくなってくれてるんだ……だったらもっと……{1}れろっ……」,,"FLAG: left in Japanese, review by hand"
-391,line,,舌がぬるりと、逸物を舐め、そのまま口内で絡みついてくる。,,"FLAG: left in Japanese, review by hand"
-392,line,茉緒,「ちゅぱっ、ちゅっ……れろっ、ん、ふぁ……」,,"FLAG: left in Japanese, review by hand"
-393,line,,口内は唾液が溜まっていて、舌がすくい上げるように塗りつけた。,,"FLAG: left in Japanese, review by hand"
-394,line,茉緒,「あなたの、きもひいいとこ……ちゅぱっ……んっ、ちゅっ、分かってきた、かも……」,,"FLAG: left in Japanese, review by hand"
-395,line,,何度も俺の反応を確かめていたためか、茉緒は顔を動かす度、裏筋に舌を押し当てた。,,"FLAG: left in Japanese, review by hand"
-396,line,,顔が動くたび、逸物が舌のざらついた面で擦られる。,,"FLAG: left in Japanese, review by hand"
-397,line,茉緒,「あんっ、ぷぁっ、はっ……またネバネバしたのが出てる……」,,"FLAG: left in Japanese, review by hand"
-398,line,蒼,「茉緒が上手だからだ……そこまでしなくてもいいのに……」,,"FLAG: left in Japanese, review by hand"
-399,line,茉緒,「与えられてばかりじゃ嫌なの……蒼がしてくれたみたいに、私も……ちゅっ……」,,"FLAG: left in Japanese, review by hand"
-400,line,,茉緒は俺を喜ばせるため、より大胆になっていく。,,"FLAG: left in Japanese, review by hand"
-401,line,,このまま身を委ねるのも悪くないが、一方的にされるのは気がとがめる。,,"FLAG: left in Japanese, review by hand"
-402,line,蒼,「奇遇だな。俺も同じ気持ちだ」,,"FLAG: left in Japanese, review by hand"
-403,line,茉緒,「え？　{1}あっ、んんっ……！」,,"FLAG: left in Japanese, review by hand"
-404,line,,俺は目の前にあった秘所に顔を寄せ、さっきと同じようにクンニする。,,"FLAG: left in Japanese, review by hand"
-405,line,茉緒,「ん、んもう……今は何もしなくていいのに……」,,"FLAG: left in Japanese, review by hand"
-406,line,蒼,「一方的なのは性に合わないみたいだ。茉緒にも気持ちよくなってほしい」,,"FLAG: left in Japanese, review by hand"
-407,line,茉緒,「だったら、私だって……」,,"FLAG: left in Japanese, review by hand"
-408,line,,茉緒は自分の行為に専念し、より大胆に動く。,,"FLAG: left in Japanese, review by hand"
-409,line,茉緒,「ちゅぱっ、んっ、んんっ、んっ……ぷぁっ……」,,"FLAG: left in Japanese, review by hand"
-410,line,,俺のやり方を思い出したように、わざと音を立てながらフェラする。,,"FLAG: left in Japanese, review by hand"
-411,line,茉緒,「ちゅっ、れろっ……んっ、ちゅぱ……ぺろぺろ……あぁっ、苦い……」,,"FLAG: left in Japanese, review by hand"
-412,line,,茉緒が顔を動かす度、机は口元から垂れる唾液で濡れる。,,"FLAG: left in Japanese, review by hand"
-413,line,茉緒,「れろっ……はっ、ちゅぱぁ……あっ、このままイカせてあげる……んっ……」,,"FLAG: left in Japanese, review by hand"
-414,line,,骨休めで止まると、今度は舌でねっとりと逸物をなぶり、我慢汁がその上に垂れていく。,,"FLAG: left in Japanese, review by hand"
-415,line,,机の上には混ざり合った体液で水たまりができてしまいそうだった。,,"FLAG: left in Japanese, review by hand"
-416,line,茉緒,「はぅ……あ、ん、んんっ……！？」,,"FLAG: left in Japanese, review by hand"
-417,line,,俺もまた、茉緒の秘裂に舌を挟ませてねぶる。,,"FLAG: left in Japanese, review by hand"
-418,line,,間を置いてもなお熱く、秘肉は熟したように柔らかくなっていた。,,"FLAG: left in Japanese, review by hand"
-419,line,茉緒,「ちゅぷ……ぷぁっ、はっ……噛んじゃっても知らないんだから……」,,"FLAG: left in Japanese, review by hand"
-420,line,,俺たちはいつしか競うように奉仕していた。,,"FLAG: left in Japanese, review by hand"
-421,line,,相手の絶頂が近いことも察して、ねっとりと責め、快感に耐える表情を楽しむ。,,"FLAG: left in Japanese, review by hand"
-422,line,茉緒,「んぶっ……ちゅっ、ちゅぱっ……！あ、はふっ……んっ、れろぉ……んちゅっ……！」,,"FLAG: left in Japanese, review by hand"
-423,line,,茉緒は喉に絡みつくまで溜まった我慢汁を嚥下する。,,"FLAG: left in Japanese, review by hand"
-424,line,茉緒,「あ、んんっ……！　はっ、あぁっ！い、今はダメっ！　動かしてる時、はっ……！」,,"FLAG: left in Japanese, review by hand"
-425,line,,時折眉を寄せては、秘裂から走る快感に耐える。,,"FLAG: left in Japanese, review by hand"
-426,line,,逸物を噛むまではいかないものの、亀頭に歯が当たって、ぴくりと跳ねてしまう。,,"FLAG: left in Japanese, review by hand"
-427,line,蒼,「マズいな……茉緒、これ以上はもう……」,,"FLAG: left in Japanese, review by hand"
-428,line,茉緒,「ううん、このまま、でっ……れろっ、ふっ、最後までしてあげたい、から……！」,,"FLAG: left in Japanese, review by hand"
-429,line,,茉緒はより深く咥えて絶頂に導こうとする。,,"FLAG: left in Japanese, review by hand"
-430,line,茉緒,「んっ、んんっ、ぷぁっ……！ちゅぱっ、ちゅっ、はや、くっ……！」,,"FLAG: left in Japanese, review by hand"
-431,line,,それならばと、俺も今まで触れなかった陰核を包皮越しに舐める。,,"FLAG: left in Japanese, review by hand"
-432,line,茉緒,「あっ、なに、これっ……！　ビリってしてっ……こ、こんなの反則だったらっ……！」,,"FLAG: left in Japanese, review by hand"
-433,line,茉緒,「はっ、あぁああ……くぅっ……！私、だって……ちゅぱっ、ふっ、んぶっ……！」,,"FLAG: left in Japanese, review by hand"
-434,line,,お互いに求め合い、頭の芯まで快感に染まる。,,"FLAG: left in Japanese, review by hand"
-435,line,,俺たちは相手に身を委ねたまま、一緒に上り詰めようとする。,,"FLAG: left in Japanese, review by hand"
-436,line,蒼,「ああ、茉緒っ……！もう出るから離れてくれっ……！」,,"FLAG: left in Japanese, review by hand"
-437,line,茉緒,「ううんっ、このままっ……！　じゅぷっ、んっ！欲しい……からっ！　あなたの全部、感じたいっ……！」,,"FLAG: left in Japanese, review by hand"
-438,line,茉緒,「じゅぷっ！　じゅっ、んっ、ぷぁっ！んんっ、あっ、私っ、ん、んんんっ……！」,,"FLAG: left in Japanese, review by hand"
-439,line,蒼,「茉緒っ……茉緒っ！　くっ！」,,"FLAG: left in Japanese, review by hand"
-440,line,茉緒,「んんっ！？　んっ、んんんぅっ！！」,,"FLAG: left in Japanese, review by hand"
-441,line,,熱い塊が勢いよくほとばしった。,,"FLAG: left in Japanese, review by hand"
-442,line,蒼,「くっ、全然止まらないっ……」,,"FLAG: left in Japanese, review by hand"
-443,line,,どくんどくんと、自分でも大量の精液を吐き出していると分かる。,,"FLAG: left in Japanese, review by hand"
-444,line,,茉緒も強烈な風味に戸惑っているのか、飲めもせず、口内にただ溜めていく。,,"FLAG: left in Japanese, review by hand"
-445,line,蒼,「はぁっ……はっ……素直に吐き出した方がいいぞ……」,,"FLAG: left in Japanese, review by hand"
-446,line,茉緒,「うぅんっ！　んっ、ん――っ！」,,"FLAG: left in Japanese, review by hand"
-447,line,,茉緒は涙目になりながらも、首を左右に振って否定する。,,"FLAG: left in Japanese, review by hand"
-448,line,,口いっぱいに精液が溜まるよりも早く、こくりと喉を鳴らした。,,"FLAG: left in Japanese, review by hand"
-449,line,茉緒,「んくっ……んんっ、ん、んっ……！」,,"FLAG: left in Japanese, review by hand"
-450,line,,そのまま息苦しそうに嚥下し、全部飲み干してしまう。,,"FLAG: left in Japanese, review by hand"
-451,line,,そしてようやく口を離すと、微妙に残った精液が口元から垂れた。,,"FLAG: left in Japanese, review by hand"
-452,line,茉緒,「ぷあぁっ、はぁっ、はっ……はっ……ぁ……」,,"FLAG: left in Japanese, review by hand"
-453,line,蒼,「大丈夫か？何も飲む必要なんてなかったのに……」,,"FLAG: left in Japanese, review by hand"
-454,line,茉緒,「だって、喜んでくれると思ったし……で、でも……」,,"FLAG: left in Japanese, review by hand"
-455,line,茉緒,「に、苦くてすごく生臭くて……こんなの、蒼のじゃないと絶対に無理っ……」,,"FLAG: left in Japanese, review by hand"
-456,line,,茉緒は涙目で感想を漏らす。,,"FLAG: left in Japanese, review by hand"
-457,line,,愛おしさが溢れてきて抱きしめたくなるが、それ以上に欲しいものがあった。,,"FLAG: left in Japanese, review by hand"
-458,line,茉緒,「あっ、まだ大きく……」,,"FLAG: left in Japanese, review by hand"
-459,line,蒼,「まだ茉緒と繋がっていないんだ。満足できるわけないだろ？」,,"FLAG: left in Japanese, review by hand"
-460,line,茉緒,「うん、私も……蒼と一緒になりたい……」,,"FLAG: left in Japanese, review by hand"
-461,line,,体の火照りは収まらない。,,"FLAG: left in Japanese, review by hand"
-462,line,,俺は心臓の鼓動が早まる音を感じながら、,,"FLAG: left in Japanese, review by hand"
-463,continued,,次の行為へと移行する。,,"FLAG: left in Japanese, review by hand"
-464,line,茉緒,「ちゅっ、んんっ、ちゅっ、ちゅっ……」,,"FLAG: left in Japanese, review by hand"
-465,line,,茉緒は俺の上で体勢を変えた途端、キスを求めてきた。,,"FLAG: left in Japanese, review by hand"
-466,line,,自分の温もりを伝えるように抱き合って、ついばむように口付けする。,,"FLAG: left in Japanese, review by hand"
-467,line,茉緒,「はんっ……んっ、蒼っ、ちゅっ……」,,"FLAG: left in Japanese, review by hand"
-468,line,,ゆっくりと味わうように……何十回も繰り返した後、俺たちの目線が重なる。,,"FLAG: left in Japanese, review by hand"
-469,line,蒼,「いいか？」,,"FLAG: left in Japanese, review by hand"
-470,line,茉緒,「うん、来て……」,,"FLAG: left in Japanese, review by hand"
-471,line,,茉緒は頷き、腰を小さく上げた。,,"FLAG: left in Japanese, review by hand"
-472,line,茉緒,「…………ぅっ……！」,,"FLAG: left in Japanese, review by hand"
-473,line,,俺は逸物を膣口にあてがい、そのまま押し上げていく。,,"FLAG: left in Japanese, review by hand"
-474,line,茉緒,「くぅっ！　あ、あぁぁぁっ……！」,,"FLAG: left in Japanese, review by hand"
-475,line,茉緒,「そう、のっ……がっ……！んっ、くっ……は、入ってぇ……！」,,"FLAG: left in Japanese, review by hand"
-476,line,,膣口は錆びた扉のように固く、力ずくで押し広げられていた。,,"FLAG: left in Japanese, review by hand"
-477,line,,それでも簡単には挿入できなくて、茉緒は自分から体重をかけて、一気に腰を下ろす。,,"FLAG: left in Japanese, review by hand"
-478,line,蒼,「ま、茉緒、お前っ……」,,"FLAG: left in Japanese, review by hand"
-479,line,茉緒,「だ、だいっ……じょーぶっ……！こんなの、へっちゃら……なんだかっ、あ、くぅっー！」,,"FLAG: left in Japanese, review by hand"
-480,line,茉緒,「ずぶっ、ずぶって……くっ！あ、あと……少しでっ………んんっ……！」,,"FLAG: left in Japanese, review by hand"
-481,line,,ぎちぎちと……。,,"FLAG: left in Japanese, review by hand"
-482,line,,逸物は膣内が壊れんばかりの勢いで押し込まれて、ようやく根元まで埋まった。,,"FLAG: left in Japanese, review by hand"
-483,line,茉緒,「はぁっ！　はっ、はぁっ……んっ……」,,"FLAG: left in Japanese, review by hand"
-484,line,蒼,「入ったな……」,,"FLAG: left in Japanese, review by hand"
-485,line,茉緒,「ん、今まで待たせてごめんね……」,,"FLAG: left in Japanese, review by hand"
-486,line,,一筋の鮮血が秘所の隙間から伝う。,,"FLAG: left in Japanese, review by hand"
-487,line,茉緒,「蒼、動いて……あなたの好きなように……」,,"FLAG: left in Japanese, review by hand"
-488,line,,俺は茉緒の求めに従い、腰を持ち上げていく。,,"FLAG: left in Japanese, review by hand"
-489,line,茉緒,「はっ、ん、んんっ……！」,,"FLAG: left in Japanese, review by hand"
-490,line,,膣内は初めての逸物に驚いているのか、万力を回したように締めつけていた。,,"FLAG: left in Japanese, review by hand"
-491,line,茉緒,「あ、んんっ……くぁっ……！んっ、お腹……引っ張られっ、て……！」,,"FLAG: left in Japanese, review by hand"
-492,line,,今度はその状態で引き抜こうとするものだから、ぴったりとくっついて離れない。,,"FLAG: left in Japanese, review by hand"
-493,line,茉緒,「ま、待って……！そのまま下ろしちゃダメっ……！」,,"FLAG: left in Japanese, review by hand"
-494,line,,その感覚に耐えられないためか、茉緒まで一緒に腰を下ろす。,,"FLAG: left in Japanese, review by hand"
-495,line,蒼,「もしかして、結構痛かったりするか？」,,"FLAG: left in Japanese, review by hand"
-496,line,茉緒,「よ、よく分からない……火傷したみたいにジンジンして、他の感覚が消えたみたい……」,,"FLAG: left in Japanese, review by hand"
-497,line,,茉緒は俺の体に寄りかかる。,,"FLAG: left in Japanese, review by hand"
-498,line,,こちらにかけた体重だけ愛されてる気がして、思わずキスしてしまう。,,"FLAG: left in Japanese, review by hand"
-499,line,茉緒,「んちゅっ、ちゅっ……はっ、ふわぁ……」,,"FLAG: left in Japanese, review by hand"
-500,line,蒼,「このままじっとしてるか？」,,"FLAG: left in Japanese, review by hand"
-501,line,茉緒,「ううん、平気……今幸せすぎてふわふわしてるから……」,,"FLAG: left in Japanese, review by hand"
-502,line,茉緒,「だから……ね？動いて……」,,"FLAG: left in Japanese, review by hand"
-503,line,,耳元で囁かれては耐えられない。,,"FLAG: left in Japanese, review by hand"
-504,line,,俺はできるだけ優しくすると囁き返して、逸物を抽送させる。,,"FLAG: left in Japanese, review by hand"
-505,line,茉緒,「あっ、あ、あぁああああっ……」,,"FLAG: left in Japanese, review by hand"
-506,line,,俺は茉緒の体を抱きしめたまま、逸物に付いてこられないようにした。,,"FLAG: left in Japanese, review by hand"
-507,line,蒼,「くっ、すごいなこれ……」,,"FLAG: left in Japanese, review by hand"
-508,line,茉緒,「うん、私も……熱すぎて溶けてるみたい……」,,"FLAG: left in Japanese, review by hand"
-509,line,,まるで逸物を秘肉から引き剥がしてるみたいだ。,,"FLAG: left in Japanese, review by hand"
-510,line,,思わず射精しそうになったところで止めて、自分のペースで動かしていく。,,"FLAG: left in Japanese, review by hand"
-511,line,茉緒,「あっ、はぁぁぁぁ……ぁっ……」,,"FLAG: left in Japanese, review by hand"
-512,line,,膣内に溜まった愛液を押し出すように入れたり。,,"FLAG: left in Japanese, review by hand"
-513,line,茉緒,「ひあぁっ！　あっ、またっ……ん、くぅぅっ……」,,"FLAG: left in Japanese, review by hand"
-514,line,,今度はわざと抱きしめる力を緩めて、ゆっくりと引き抜いてみたりと。,,"FLAG: left in Japanese, review by hand"
-515,line,,茉緒がまだ苦痛を感じるのか分からないため、自分一人で先走らないように動かす。,,"FLAG: left in Japanese, review by hand"
-516,line,茉緒,「あぁんっ、あ、あ、くぅ……んっ……」,,"FLAG: left in Japanese, review by hand"
-517,line,蒼,「反応が違う……茉緒は奥で突かれる方がいいんだな」,,"FLAG: left in Japanese, review by hand"
-518,line,茉緒,「そう……なのかな……自分じゃよく分から……{1}あっ、あぁっ……！」,,"FLAG: left in Japanese, review by hand"
-519,line,蒼,「だったら試してみればいい」,,"FLAG: left in Japanese, review by hand"
-520,line,,俺は一度抱擁から解放して、挿入したばかりのように密着する。,,"FLAG: left in Japanese, review by hand"
-521,line,茉緒,「すご……いっ……これ、形が分かっちゃう……」,,"FLAG: left in Japanese, review by hand"
-522,line,茉緒,「先っぽも、デコボコしてるところも……あなたの形を全部覚えちゃいそう……」,,"FLAG: left in Japanese, review by hand"
-523,line,蒼,「またエロい発言を……その台詞はどこで覚えたんだ？」,,"FLAG: left in Japanese, review by hand"
-524,line,茉緒,「だって、本当のことだもの……今もびくびくしてるの伝わってるし……んっ、また……」,,"FLAG: left in Japanese, review by hand"
-525,line,,今まで茉緒の反応に集中していたせいか、膣内は煮えた鍋に突っ込んだみたいに熱かった。,,"FLAG: left in Japanese, review by hand"
-526,line,,まるで逸物との境目がなくなったようで、本当の意味で一つになっている。,,"FLAG: left in Japanese, review by hand"
-527,line,茉緒,「蒼も我慢しなくたっていいよ……初めてだからって気を遣わないで……」,,"FLAG: left in Japanese, review by hand"
-528,line,茉緒,「一緒に気持ちよくなりたい……私は多分、そうなってるから……」,,"FLAG: left in Japanese, review by hand"
-529,line,茉緒,「はぅっ……あっ、んんんぅっ……！」,,"FLAG: left in Japanese, review by hand"
-530,line,,密着したまま、俺は茉緒の体を上下に揺さぶる。,,"FLAG: left in Japanese, review by hand"
-531,line,茉緒,「あぁんっ、んっ！　あ、い、いいっ……！」,,"FLAG: left in Japanese, review by hand"
-532,line,蒼,「やっぱり反応が違うな。茉緒も気持ちよさそうだ」,,"FLAG: left in Japanese, review by hand"
-533,line,茉緒,「そ、そうみたい……全然激しくされてないのに、これっ……」,,"FLAG: left in Japanese, review by hand"
-534,line,茉緒,「ひうっ！　んっ、んあぁっ……と、トントンって……奥をノックされるのが……！いいっ、いいっ……！」,,"FLAG: left in Japanese, review by hand"
-535,line,,この密着感が心地いい。,,"FLAG: left in Japanese, review by hand"
-536,line,,ぐちゅぐちゅと淫猥な音が教室に響くと、茉緒からも嬌声が漏れる。,,"FLAG: left in Japanese, review by hand"
-537,line,,目が合う度に恥ずかしそうに逸らすため、逃げられないようにキスをする。,,"FLAG: left in Japanese, review by hand"
-538,line,茉緒,「ん、んんっ！？　ぷはぁっ……ちゅっ、んぁっ……」,,"FLAG: left in Japanese, review by hand"
-539,line,,茉緒は一瞬面食らうものの、すぐに受け入れる。,,"FLAG: left in Japanese, review by hand"
-540,line,茉緒,「蒼っ……そう……んぁっ、はっ、このまま一緒にっ……！」,,"FLAG: left in Japanese, review by hand"
-541,line,蒼,「ああ、ずっと一緒だ……これが終わってもずっと……」,,"FLAG: left in Japanese, review by hand"
-542,line,,そしてまた唇を重ねながら、抽送を繰り返す。,,"FLAG: left in Japanese, review by hand"
-543,line,茉緒,「あぁんっ！　はっ、んちゅっ……はっ！」,,"FLAG: left in Japanese, review by hand"
-544,line,,膣内の収縮する間隔が短くなって、茉緒の声からも余裕が消えていた。,,"FLAG: left in Japanese, review by hand"
-545,line,,俺もまた射精を堪えるのが難しくなり、自然とお互いの間隔を合わせていく。,,"FLAG: left in Japanese, review by hand"
-546,line,茉緒,「わ、私、イキたいっ……！蒼と一緒に……熱いの出してほしいっ……！」,,"FLAG: left in Japanese, review by hand"
-547,line,蒼,「このままでいいのか？俺はそうしたいけど……」,,"FLAG: left in Japanese, review by hand"
-548,line,茉緒,「ん、いっぱいにしてほしい……奥まであなたのが溢れるぐらい……だ、だから早く、してぇ……！」,,"FLAG: left in Japanese, review by hand"
-549,line,,俺は限界が来てもなお抑えていた熱を解放した。,,"FLAG: left in Japanese, review by hand"
-550,line,,陰嚢から送り込まれる精液が勢いを増し、堰を切ったように駆け上がる。,,"FLAG: left in Japanese, review by hand"
-551,line,茉緒,「はぁっ！　はっ、あぁっ……ん、ひあぁっ！」,,"FLAG: left in Japanese, review by hand"
-552,line,茉緒,「そう、のっ、膨らんでおっきくっ……！あっ、奥にくっついて……！　あん、も、もうっ……！」,,"FLAG: left in Japanese, review by hand"
-553,line,蒼,「わ、分かってる……！俺もこのまま一緒に……！」,,"FLAG: left in Japanese, review by hand"
-554,line,,茉緒は抱きしめる拍子にキスをねだり、俺も貪るように応える。,,"FLAG: left in Japanese, review by hand"
-555,line,茉緒,「ちゅっ、んぁっ！　んっ、んんっ……ぷぁっ！」,,"FLAG: left in Japanese, review by hand"
-556,line,茉緒,「蒼っ、私っ……私もうっ……！イクっ……いっ、あ、あぁあああっ……！」,,"FLAG: left in Japanese, review by hand"
-557,line,茉緒,「いっ、くぅぅぅぅ――――っ！」,,"FLAG: left in Japanese, review by hand"
-558,line,茉緒,「あ、あぁぁあああっ……！熱いのっ……出て、るっ……！」,,"FLAG: left in Japanese, review by hand"
-559,line,茉緒,「どくんどくんって……私の一番奥に……あはっ、んっ……！すごい、全然止まらないっ……！」,,"FLAG: left in Japanese, review by hand"
-560,line,蒼,「茉緒に搾り取られてるんだよ……締め付けがキツすぎて……」,,"FLAG: left in Japanese, review by hand"
-561,line,茉緒,「じゃあ、全部出してもいいよ……空っぽになるまで受け止めるから……」,,"FLAG: left in Japanese, review by hand"
-562,line,,茉緒は俺を両手で包み込むように抱きしめて、延々と続く射精を受け入れた。,,"FLAG: left in Japanese, review by hand"
-563,line,,気持ちが通じただけではなく、遺伝子を刻む行為で幸福感が満たされる。,,"FLAG: left in Japanese, review by hand"
-564,line,蒼,「ずっと一緒にいような……」,,"FLAG: left in Japanese, review by hand"
-565,line,茉緒,「うん、ずっと一緒……もう離してあげないんだから……」,,"FLAG: left in Japanese, review by hand"
-566,line,蒼,「そりゃ俺の台詞だ……」,,"FLAG: left in Japanese, review by hand"
-567,line,,射精が止まってもなお、俺たちはキスをする。,,"FLAG: left in Japanese, review by hand"
-568,line,,しばしの別れを惜しむようにして、夜が明けるまで体を重ね続けた。,,"FLAG: left in Japanese, review by hand"
+355,line,茉緒,「私にも気持ちよくさせて……やり方は知ってるつもりだから……」,"""Let me make you feel good too... I think I know how...""",
+356,line,,俺は茉緒の導きに従うように横たわった。,I lay down as if following Mao's lead.,
+357,line,,逸物が彼女の前に突き出されて、見られているという刺激で勃起する。,"My cock was pushed out before her, and the stimulation of being watched made it harden.",
+358,line,茉緒,「ま、間近だと、余計に大きく見えるのね……」,"""S-So close up, it looks even bigger...""",
+359,line,蒼,「してくれるのは嬉しいけど、無理しなくてもいいんだぞ」,"""I'm glad you're doing it, but you don't have to force yourself.""",
+360,line,茉緒,「む、無理なんてしてないわよ……どう触ったらいいのか分からないだけだから……」,"""I-I'm not forcing myself... I just don't know how to touch it...""",
+361,line,,茉緒は恐る恐る逸物に顔を近づけ、舌を突き出す。,Mao nervously brought her face close to my cock and stuck out her tongue.,
+362,line,茉緒,「んっ、ぺろ……」,"""Mmh, lick...""",
+363,line,,亀頭を舐められた途端、ぞわりとした快感が走る。,"The moment she licked the glans, a shivery pleasure ran through me.",
+364,line,,相手が茉緒というだけで、感度が数倍になっているようだ。,"Just because the one doing it was Mao, my sensitivity seemed to multiply several times over.",
+365,line,茉緒,「変な味……苦くて、ぺろ……ぷぁ……んっ、それに先っぽが粘ついてる……」,"""Weird taste... Bitter, lick... pwaah... mmh, and the tip is sticky...""",
+366,line,,クンニしている間に、逸物は我慢汁を漏らしていた。,"While I was eating her out, my cock had been leaking precum.",
+367,line,,ぺろりと舐める度に糸を引き、すくえなかった分が机に垂れる。,"Every lick drew a strand of it, and what she couldn't scoop up dripped onto the desk.",
+368,line,茉緒,「んっ、ぺろ……ぺろっ……むわっとしてて、潮の臭いがする……」,"""Mmh, lick... lick... It's damp and smells like the sea...""",
+369,line,,最初はおずおずと……確かめるように先端だけを舐める。,"At first she was timid... as if checking, she licked only the tip.",
+370,line,茉緒,「はぁ……はっ、れろ……んぁ……ふっ、れろ……んんっ……」,"""Haah... hah, curl... nnah... huh, lick... mmmh...""",
+371,line,,尿道口から下るようにじわじわと、次第に範囲を広げながら丹念に……。,"Gradually working her way down from the urethral opening, she slowly widened her range, with care...",
+372,line,茉緒,「ぺろっ、んぁっ……さっきより、ちゅっ……おっきくなってる……びくびくして熱い……」,"""Lick, nnah... More than before, chuu... it's getting bigger... Twitching and hot...""",
+373,line,茉緒,「蒼、気持ちいいんだ……私にされて……くすっ、んっ、れろ……」,"""Sou, it feels good... being done by me... *giggle*, mmh, lick...""",
+374,line,蒼,「当たり前だ……さっきから興奮しっぱなしでヤバイ……」,"""Of course it does... I've been constantly turned on for a while now, it's bad...""",
+375,line,,ついさっきまで萎えていたのが嘘みたいだ。,It seemed like a lie that it had been limp until just a moment ago.,
+376,line,,触り程度で舐められているだけなのに、いつ射精してもおかしくない。,"She was only licking it lightly, yet I could have come at any moment.",
+377,line,茉緒,「そっか……いつもあなたには助けられてばかりだから、やっと並べた感じ……」,"""I see... I'm always the one being saved by you, so it's like I've finally caught up to you...""",
+378,line,茉緒,「じゃあ、今だけは……私がリードしてあげるから……{1}んぁ……」,"""Then just for now... I'll be the one to lead...{1}nnaah...""",
+379,line,,茉緒は一瞬大人びた表情を浮かべると、今よりも顔を近づけて、逸物を口内に含んだ。,"Mao wore a fleeting mature expression, then brought her face even closer and took my cock into her mouth.",
+380,line,蒼,「う、あっ……！」,"""Ugh, ah...!""",
+381,line,,逸物は生温かい空気に包まれていた。,My cock was wrapped in lukewarm air.,
+382,line,,そこから流れる吐息は全体を撫でて、びくんと跳ねて、歯に当たってしまいそうになる。,"The breath spilling from her mouth brushed over all of it. It twitched, almost hitting her teeth.",
+383,line,茉緒,「そのまま、じっとしてて……ん、んんっ……」,"""Just stay still like that... mmm, mmh...""",
+384,line,,茉緒は異物感に眉を寄せながらも逸物を中程まで入れると、顔を前後に揺らす。,"Frowning at the feeling of something foreign, Mao took it in halfway and then began to move her head back and forth.",
+385,line,茉緒,「んぁっ、ふっ……んんっ、んっ……」,"""Nnah, huh... mmmh, mmh...""",
+386,line,,ぎこちなく緩やかな動きだが、一生懸命さが伝わる。,"Her movements were clumsy and slow, but her earnestness came through.",
+387,line,,茉緒は俺をリードするように振る舞うも、顔だけではなく、耳まで真っ赤になっていた。,"Mao acted as if she were guiding me, but her whole face, even her ears, were bright red.",
+388,line,茉緒,「ま、またびくって……んっ……もうっ……暴れないでったら……ふぁっ……」,"""I-It twitched again... mmh... Geez... Stop moving around... fuah...""",
+389,line,蒼,「我慢できるわけないだろ……茉緒にこんなことしてもらってるんだ……」,"""There's no way I can hold back... When Mao's doing this to me...""",
+390,line,茉緒,「ふ、ふーん……気持ちよくなってくれてるんだ……だったらもっと……{1}れろっ……」,"""H-Heh... You're feeling good... Then more...{1} lick...""",
+391,line,,舌がぬるりと、逸物を舐め、そのまま口内で絡みついてくる。,"My tongue was slick as it licked my cock, and then coiled around it inside her mouth.",
+392,line,茉緒,「ちゅぱっ、ちゅっ……れろっ、ん、ふぁ……」,"""Chupa, chuu... lick, mmh, fuah...""",
+393,line,,口内は唾液が溜まっていて、舌がすくい上げるように塗りつけた。,"Her mouth was full of saliva, and her tongue coated me as if scooping it up.",
+394,line,茉緒,「あなたの、きもひいいとこ……ちゅぱっ……んっ、ちゅっ、分かってきた、かも……」,"""Your... feel-good spots... chupa... mmh, chuu, I think I'm starting to figure them out...""",
+395,line,,何度も俺の反応を確かめていたためか、茉緒は顔を動かす度、裏筋に舌を押し当てた。,"Perhaps because she had been checking my reactions many times, Mao pressed her tongue against the underside ridge each time she moved her head.",
+396,line,,顔が動くたび、逸物が舌のざらついた面で擦られる。,"Each time her face moved, my cock was rubbed by the rough surface of her tongue.",
+397,line,茉緒,「あんっ、ぷぁっ、はっ……またネバネバしたのが出てる……」,"""Ahn, pwaah, hah... I'm leaking something sticky again...""",
+398,line,蒼,「茉緒が上手だからだ……そこまでしなくてもいいのに……」,"""It's because Mao is so good... You don't have to go that far...""",
+399,line,茉緒,「与えられてばかりじゃ嫌なの……蒼がしてくれたみたいに、私も……ちゅっ……」,"""I don't like always being the one receiving... Just like Sou did for me... I... chuu...""",
+400,line,,茉緒は俺を喜ばせるため、より大胆になっていく。,"To please me, Mao became bolder.",
+401,line,,このまま身を委ねるのも悪くないが、一方的にされるのは気がとがめる。,"There was nothing wrong with leaving myself to it like this, but being the only one receiving made me feel a bit guilty.",
+402,line,蒼,「奇遇だな。俺も同じ気持ちだ」,"""What a coincidence. I feel the same.""",
+403,line,茉緒,「え？　{1}あっ、んんっ……！」,"""Huh?{1}Ah, mmmh...!""",
+404,line,,俺は目の前にあった秘所に顔を寄せ、さっきと同じようにクンニする。,I brought my face to the privates in front of me and began to eat her out the same way as before.,
+405,line,茉緒,「ん、んもう……今は何もしなくていいのに……」,"""Mmh, geez... You don't have to do anything right now...""",
+406,line,蒼,「一方的なのは性に合わないみたいだ。茉緒にも気持ちよくなってほしい」,"""It seems being one-sided doesn't suit me. I want Mao to feel good, too.""",
+407,line,茉緒,「だったら、私だって……」,"""Then me too...""",
+408,line,,茉緒は自分の行為に専念し、より大胆に動く。,Mao focused on what she was doing and moved more boldly.,
+409,line,茉緒,「ちゅぱっ、んっ、んんっ、んっ……ぷぁっ……」,"""Chupa, mmh, mmmh, mmh... pwaah...""",
+410,line,,俺のやり方を思い出したように、わざと音を立てながらフェラする。,"As if recalling how I had done it, she gave a blowjob, making deliberate sounds.",
+411,line,茉緒,「ちゅっ、れろっ……んっ、ちゅぱ……ぺろぺろ……あぁっ、苦い……」,"""Chuu, lick... mmh, chupa... lick lick... Aah, bitter...""",
+412,line,,茉緒が顔を動かす度、机は口元から垂れる唾液で濡れる。,"Every time Mao moved her head, the desk got wet with the saliva dripping from the corner of her mouth.",
+413,line,茉緒,「れろっ……はっ、ちゅぱぁ……あっ、このままイカせてあげる……んっ……」,"""Lick... hah, chupaa... Ah, I'll make you come just like this... mmh...""",
+414,line,,骨休めで止まると、今度は舌でねっとりと逸物をなぶり、我慢汁がその上に垂れていく。,"When she paused to give herself a break, she then tormented my cock with her tongue until it was thick and glossy, and precum dripped down onto it.",
+415,line,,机の上には混ざり合った体液で水たまりができてしまいそうだった。,The mixed bodily fluids were on the point of making a puddle on the desk.,
+416,line,茉緒,「はぅ……あ、ん、んんっ……！？」,"""Hau... ah, mmh, mmmh...!?""",
+417,line,,俺もまた、茉緒の秘裂に舌を挟ませてねぶる。,"I, too, pressed my tongue into Mao's slit and lapped at it.",
+418,line,,間を置いてもなお熱く、秘肉は熟したように柔らかくなっていた。,"Even after the pause it was still hot, and her inner flesh had grown soft, as if ripe.",
+419,line,茉緒,「ちゅぷ……ぷぁっ、はっ……噛んじゃっても知らないんだから……」,"""Chupu... pwaah, hah... Don't blame me if I bite it...""",
+420,line,,俺たちはいつしか競うように奉仕していた。,"Before long, we were servicing each other as if competing.",
+421,line,,相手の絶頂が近いことも察して、ねっとりと責め、快感に耐える表情を楽しむ。,"Sensing that the other's climax was near, we teased each other langorously and enjoyed the face enduring the pleasure.",
+422,line,茉緒,「んぶっ……ちゅっ、ちゅぱっ……！あ、はふっ……んっ、れろぉ……んちゅっ……！」,"""Mmph... chuu, chupa...! Ah, hafu... mmh, lick... nchuu...!""",
+423,line,,茉緒は喉に絡みつくまで溜まった我慢汁を嚥下する。,Mao swallowed the precum that had pooled until it clung to her throat.,
+424,line,茉緒,「あ、んんっ……！　はっ、あぁっ！い、今はダメっ！　動かしてる時、はっ……！」,"""Ah, mmmh...! Hah, aah! N-Not now! When I'm moving, hah...!""",
+425,line,,時折眉を寄せては、秘裂から走る快感に耐える。,"She knitted her brows from time to time, enduring the pleasure running from her slit.",
+426,line,,逸物を噛むまではいかないものの、亀頭に歯が当たって、ぴくりと跳ねてしまう。,"She didn't bite down on my cock, but her teeth brushed the glans, making me twitch and jump.",
+427,line,蒼,「マズいな……茉緒、これ以上はもう……」,"""This is bad... Mao, any more than this, I'm...""",
+428,line,茉緒,「ううん、このまま、でっ……れろっ、ふっ、最後までしてあげたい、から……！」,"""No, like this... lick, huh, I want to do it to the end for you...!""",
+429,line,,茉緒はより深く咥えて絶頂に導こうとする。,Mao took me deeper and tried to bring me to climax.,
+430,line,茉緒,「んっ、んんっ、ぷぁっ……！ちゅぱっ、ちゅっ、はや、くっ……！」,"""Mmh, mmmh, pwaah...! Chupa, chuu, ha, hurry...!""",
+431,line,,それならばと、俺も今まで触れなかった陰核を包皮越しに舐める。,"If that was how it was going to be, I also licked the clitoris I hadn't touched until now, through its hood.",
+432,line,茉緒,「あっ、なに、これっ……！　ビリってしてっ……こ、こんなの反則だったらっ……！」,"""Ah, what, is this...! It's tingling... Th-This is cheating...!""",
+433,line,茉緒,「はっ、あぁああ……くぅっ……！私、だって……ちゅぱっ、ふっ、んぶっ……！」,"""Hah, aaaaah... kuh...! Me too... chupa, huh, mmph...!""",
+434,line,,お互いに求め合い、頭の芯まで快感に染まる。,"We wanted each other, and pleasure stained us to the core.",
+435,line,,俺たちは相手に身を委ねたまま、一緒に上り詰めようとする。,"Giving ourselves over to each other, we tried to climb together.",
+436,line,蒼,「ああ、茉緒っ……！もう出るから離れてくれっ……！」,"""Aah, Mao...! I'm about to come, so let go...!""",
+437,line,茉緒,「ううんっ、このままっ……！　じゅぷっ、んっ！欲しい……からっ！　あなたの全部、感じたいっ……！」,"""No, like this...! *jupu*, mmh! I want it...! I want to feel all of you...!""",
+438,line,茉緒,「じゅぷっ！　じゅっ、んっ、ぷぁっ！んんっ、あっ、私っ、ん、んんんっ……！」,"""*Jupu*! *Ju*, mmh, pwaah! Mmmh, ah, I, mmh, mmmmh...!""",
+439,line,蒼,「茉緒っ……茉緒っ！　くっ！」,"""Mao... Mao! Ngh!""",
+440,line,茉緒,「んんっ！？　んっ、んんんぅっ！！」,"""Mmmh!? Mmh, mmmmmh!!""",
+441,line,,熱い塊が勢いよくほとばしった。,A hot mass came spurting out with force.,
+442,line,蒼,「くっ、全然止まらないっ……」,"""Ngh, it won't stop at all...""",
+443,line,,どくんどくんと、自分でも大量の精液を吐き出していると分かる。,"With a throbbing pulse, I could tell I was pumping out a huge amount of semen.",
+444,line,,茉緒も強烈な風味に戸惑っているのか、飲めもせず、口内にただ溜めていく。,"Mao seemed bewildered by the intense flavor, unable to swallow, and simply let it pool in her mouth.",
+445,line,蒼,「はぁっ……はっ……素直に吐き出した方がいいぞ……」,"""Haah... hah... It's better if you just spit it out...""",
+446,line,茉緒,「うぅんっ！　んっ、ん――っ！」,"""Uuun! Mmh, mm--!""",
+447,line,,茉緒は涙目になりながらも、首を左右に振って否定する。,"Even with tears in her eyes, Mao shook her head from side to side in refusal.",
+448,line,,口いっぱいに精液が溜まるよりも早く、こくりと喉を鳴らした。,"Before her mouth could fill with semen, she made a gulping sound in her throat.",
+449,line,茉緒,「んくっ……んんっ、ん、んっ……！」,"""Nguh... mmmh, mm, mmh...!""",
+450,line,,そのまま息苦しそうに嚥下し、全部飲み干してしまう。,"She swallowed it down painfully slowly, and drank it all to the last drop.",
+451,line,,そしてようやく口を離すと、微妙に残った精液が口元から垂れた。,"Finally, when she pulled her mouth away, a bit of semen still left dripped from her lips.",
+452,line,茉緒,「ぷあぁっ、はぁっ、はっ……はっ……ぁ……」,"""Puhaah, haah, hah... hah... ah...""",
+453,line,蒼,「大丈夫か？何も飲む必要なんてなかったのに……」,"""Are you okay? You didn't have to drink it at all...""",
+454,line,茉緒,「だって、喜んでくれると思ったし……で、でも……」,"""I thought it would make you happy... b-but...""",
+455,line,茉緒,「に、苦くてすごく生臭くて……こんなの、蒼のじゃないと絶対に無理っ……」,"""I-It's bitter and so fishy... I could never do this with anyone but Sou...""",
+456,line,,茉緒は涙目で感想を漏らす。,Mao gave her impression with tears in her eyes.,
+457,line,,愛おしさが溢れてきて抱きしめたくなるが、それ以上に欲しいものがあった。,"My affection for her overflowed and I wanted to hug her, but there was something I wanted more.",
+458,line,茉緒,「あっ、まだ大きく……」,"""Ah, it's still big...""",
+459,line,蒼,「まだ茉緒と繋がっていないんだ。満足できるわけないだろ？」,"""I haven't connected with Mao yet. No way I'd be satisfied, right?""",
+460,line,茉緒,「うん、私も……蒼と一緒になりたい……」,"""Yeah, me too... I want to become one with Sou...""",
+461,line,,体の火照りは収まらない。,The heat in my body would not settle.,
+462,line,,俺は心臓の鼓動が早まる音を感じながら、,"Feeling my heartbeat quicken,",
+463,continued,,次の行為へと移行する。,I moved on to the next act.,
+464,line,茉緒,「ちゅっ、んんっ、ちゅっ、ちゅっ……」,"""Chuu, mmmh, chu, chu...""",
+465,line,,茉緒は俺の上で体勢を変えた途端、キスを求めてきた。,"As soon as Mao changed position on top of me, she sought a kiss.",
+466,line,,自分の温もりを伝えるように抱き合って、ついばむように口付けする。,We held each other close as if passing on our warmth and kissed like birds pecking.,
+467,line,茉緒,「はんっ……んっ、蒼っ、ちゅっ……」,"""Han... mmh, Sou, chuu...""",
+468,line,,ゆっくりと味わうように……何十回も繰り返した後、俺たちの目線が重なる。,"Savoring it slowly... After we had repeated it dozens of times, our eyes met.",
+469,line,蒼,「いいか？」,"""Ready?""",
+470,line,茉緒,「うん、来て……」,"""Yeah, come...""",
+471,line,,茉緒は頷き、腰を小さく上げた。,Mao nodded and lifted her hips a little.,
+472,line,茉緒,「…………ぅっ……！」,"""... ...ngh...!""",
+473,line,,俺は逸物を膣口にあてがい、そのまま押し上げていく。,I placed my cock at her entrance and pushed up.,
+474,line,茉緒,「くぅっ！　あ、あぁぁぁっ……！」,"""Kuh! A-Aaaaaah...!""",
+475,line,茉緒,「そう、のっ……がっ……！んっ、くっ……は、入ってぇ……！」,"""Sou's... in...! Mmh, ngh... It-It's going in...!""",
+476,line,,膣口は錆びた扉のように固く、力ずくで押し広げられていた。,"Her entrance was hard, like a rusted door. I forced it open by sheer strength.",
+477,line,,それでも簡単には挿入できなくて、茉緒は自分から体重をかけて、一気に腰を下ろす。,"Even so, it wouldn't go in easily, so Mao put her own weight into it and dropped her hips all at once.",
+478,line,蒼,「ま、茉緒、お前っ……」,"""M-Mao, you...!""",
+479,line,茉緒,「だ、だいっ……じょーぶっ……！こんなの、へっちゃら……なんだかっ、あ、くぅっー！」,"""I-I'm... f-fine...! This is nothing... somehow, ah, kuuh!""",
+480,line,茉緒,「ずぶっ、ずぶって……くっ！あ、あと……少しでっ………んんっ……！」,""">zubu<, >zubu<... ngh! Ah, just... a little more... mmmh...!""",
+481,line,,ぎちぎちと……。,With a creaking stretch...,
+482,line,,逸物は膣内が壊れんばかりの勢いで押し込まれて、ようやく根元まで埋まった。,"My cock was pushed in as if to break through her insides, and at last was buried to the root.",
+483,line,茉緒,「はぁっ！　はっ、はぁっ……んっ……」,"""Haah! Hah, haah... mmh...""",
+484,line,蒼,「入ったな……」,"""It's in...""",
+485,line,茉緒,「ん、今まで待たせてごめんね……」,"""Yeah, sorry for making you wait so long...""",
+486,line,,一筋の鮮血が秘所の隙間から伝う。,A thin trickle of blood ran from the gap of her privates.,
+487,line,茉緒,「蒼、動いて……あなたの好きなように……」,"""Sou, move... however you like...""",
+488,line,,俺は茉緒の求めに従い、腰を持ち上げていく。,"Following Mao's wish, I lifted my hips.",
+489,line,茉緒,「はっ、ん、んんっ……！」,"""Hah, mmh, mmmh...!""",
+490,line,,膣内は初めての逸物に驚いているのか、万力を回したように締めつけていた。,Her insides seemed surprised by their first cock and clenched as if clamping with all their might.,
+491,line,茉緒,「あ、んんっ……くぁっ……！んっ、お腹……引っ張られっ、て……！」,"""Ah, mmmh... kwaah...! Mmh, my stomach... it's being pulled...!""",
+492,line,,今度はその状態で引き抜こうとするものだから、ぴったりとくっついて離れない。,"This time she tried to pull away in that state, so my cock clung to her tightly and wouldn't come out.",
+493,line,茉緒,「ま、待って……！そのまま下ろしちゃダメっ……！」,"""W-Wait...! Don't lower your hips like that...!""",
+494,line,,その感覚に耐えられないためか、茉緒まで一緒に腰を下ろす。,"Perhaps unable to bear the sensation, Mao lowered her hips along with me.",
+495,line,蒼,「もしかして、結構痛かったりするか？」,"""Maybe it hurts quite a bit?""",
+496,line,茉緒,「よ、よく分からない……火傷したみたいにジンジンして、他の感覚が消えたみたい……」,"""I-I don't really know... It's all tingly like a burn, and it feels like all the other sensations are gone...""",
+497,line,,茉緒は俺の体に寄りかかる。,Mao leaned against my body.,
+498,line,,こちらにかけた体重だけ愛されてる気がして、思わずキスしてしまう。,"I felt loved just by her weight, and I kissed her without thinking.",
+499,line,茉緒,「んちゅっ、ちゅっ……はっ、ふわぁ……」,"""Nchuu, chuu... hah, fuwaa...""",
+500,line,蒼,「このままじっとしてるか？」,"""Do you want to stay still like this?""",
+501,line,茉緒,「ううん、平気……今幸せすぎてふわふわしてるから……」,"""No, I'm fine... Right now I'm so happy I'm all floaty...""",
+502,line,茉緒,「だから……ね？動いて……」,"""So... okay? Move...""",
+503,line,,耳元で囁かれては耐えられない。,I can't hold back when she whispers in my ear.,
+504,line,,俺はできるだけ優しくすると囁き返して、逸物を抽送させる。,I whispered back that I'd be as gentle as I could and began thrusting.,
+505,line,茉緒,「あっ、あ、あぁああああっ……」,"""Ah, a, aaaaaaaah...""",
+506,line,,俺は茉緒の体を抱きしめたまま、逸物に付いてこられないようにした。,I held Mao's body close and made sure my cock couldn't follow her movements.,
+507,line,蒼,「くっ、すごいなこれ……」,"""Ngh, this is amazing...""",
+508,line,茉緒,「うん、私も……熱すぎて溶けてるみたい……」,"""Yeah, me too... It's so hot it feels like it's melting...""",
+509,line,,まるで逸物を秘肉から引き剥がしてるみたいだ。,It felt like peeling my cock away from her flesh.,
+510,line,,思わず射精しそうになったところで止めて、自分のペースで動かしていく。,"Right when I was about to come without meaning to, I stopped, then started moving at my own pace.",
+511,line,茉緒,「あっ、はぁぁぁぁ……ぁっ……」,"""Ah, haaaaaa... aaah...""",
+512,line,,膣内に溜まった愛液を押し出すように入れたり。,I pushed in as if squeezing out the love juice gathered inside her.,
+513,line,茉緒,「ひあぁっ！　あっ、またっ……ん、くぅぅっ……」,"""Hyaaah! Ah, again... mmh, kuuu...""",
+514,line,,今度はわざと抱きしめる力を緩めて、ゆっくりと引き抜いてみたりと。,"This time I deliberately loosened my hold, and slowly slid back out.",
+515,line,,茉緒がまだ苦痛を感じるのか分からないため、自分一人で先走らないように動かす。,"I couldn't tell if Mao was still in pain, so I moved carefully so as not to get ahead of myself.",
+516,line,茉緒,「あぁんっ、あ、あ、くぅ……んっ……」,"""Aahn, ah, ah, kuu... mmh...""",
+517,line,蒼,「反応が違う……茉緒は奥で突かれる方がいいんだな」,"""Your reactions are different... Mao likes being struck deep inside, then.""",
+518,line,茉緒,「そう……なのかな……自分じゃよく分から……{1}あっ、あぁっ……！」,"""Is that... how it is...? I can't really tell by myself...{1}Ah, aah...!""",
+519,line,蒼,「だったら試してみればいい」,"""Then let's try it.""",
+520,line,,俺は一度抱擁から解放して、挿入したばかりのように密着する。,I released her from my embrace once and pressed close as if just now inserting.,
+521,line,茉緒,「すご……いっ……これ、形が分かっちゃう……」,"""Ama...zing... I can feel the shape...""",
+522,line,茉緒,「先っぽも、デコボコしてるところも……あなたの形を全部覚えちゃいそう……」,"""The tip, and the bumpy bits... I think I'm going to remember all of your shape...""",
+523,line,蒼,「またエロい発言を……その台詞はどこで覚えたんだ？」,"""Such a dirty thing to say... Where'd you learn that line?""",
+524,line,茉緒,「だって、本当のことだもの……今もびくびくしてるの伝わってるし……んっ、また……」,"""It's just the truth... And I can feel you twitching right now... mmh, again...""",
+525,line,,今まで茉緒の反応に集中していたせいか、膣内は煮えた鍋に突っ込んだみたいに熱かった。,"Perhaps because I had been concentrating on Mao's reactions until now, her insides were as hot as a boiling pot.",
+526,line,,まるで逸物との境目がなくなったようで、本当の意味で一つになっている。,"It was as if there was no boundary between my cock and her anymore, and we had truly become one.",
+527,line,茉緒,「蒼も我慢しなくたっていいよ……初めてだからって気を遣わないで……」,"""Sou doesn't have to hold back either... Don't be considerate just because it's my first time...""",
+528,line,茉緒,「一緒に気持ちよくなりたい……私は多分、そうなってるから……」,"""I want us to feel good together... I think I'm probably already...""",
+529,line,茉緒,「はぅっ……あっ、んんんぅっ……！」,"""Hauh... ah, mmmmh...!""",
+530,line,,密着したまま、俺は茉緒の体を上下に揺さぶる。,"Still pressed close, I rocked Mao's body up and down.",
+531,line,茉緒,「あぁんっ、んっ！　あ、い、いいっ……！」,"""Aahn, mmh! Ah, g-good...!""",
+532,line,蒼,「やっぱり反応が違うな。茉緒も気持ちよさそうだ」,"""Your reactions really are different. It looks like Mao is feeling good, too.""",
+533,line,茉緒,「そ、そうみたい……全然激しくされてないのに、これっ……」,"""Y-Yeah, it seems so... Even though you're not being rough at all, this...""",
+534,line,茉緒,「ひうっ！　んっ、んあぁっ……と、トントンって……奥をノックされるのが……！いいっ、いいっ……！」,"""Hiuuh! Mmh, nnah... Th-The tapping... it's like you're knocking deep inside me...! Good, it's good...!""",
+535,line,,この密着感が心地いい。,This sense of closeness feels good.,
+536,line,,ぐちゅぐちゅと淫猥な音が教室に響くと、茉緒からも嬌声が漏れる。,"A wet, squelching sound echoed in the classroom, and Mao let out a moan.",
+537,line,,目が合う度に恥ずかしそうに逸らすため、逃げられないようにキスをする。,"Whenever our eyes met, she looked away shyly, so I kissed her to keep her from escaping.",
+538,line,茉緒,「ん、んんっ！？　ぷはぁっ……ちゅっ、んぁっ……」,"""Mmh, mmmh!? Puhaa... chuu, nnah...""",
+539,line,,茉緒は一瞬面食らうものの、すぐに受け入れる。,"Mao was taken aback for a moment, but accepted it at once.",
+540,line,茉緒,「蒼っ……そう……んぁっ、はっ、このまま一緒にっ……！」,"""Sou... Sou... nnah, hah, let's stay together like this...!""",
+541,line,蒼,「ああ、ずっと一緒だ……これが終わってもずっと……」,"""Yeah, we'll always be together... Even after this is over...""",
+542,line,,そしてまた唇を重ねながら、抽送を繰り返す。,"And then, pressing our lips together again, we kept thrusting.",
+543,line,茉緒,「あぁんっ！　はっ、んちゅっ……はっ！」,"""Aahn! Hah, nchuu... hah!""",
+544,line,,膣内の収縮する間隔が短くなって、茉緒の声からも余裕が消えていた。,"The contractions deep inside her came faster and faster, and the composure faded from her voice.",
+545,line,,俺もまた射精を堪えるのが難しくなり、自然とお互いの間隔を合わせていく。,"Holding back my own climax became harder, and the rhythm of our hips naturally fell into sync.",
+546,line,茉緒,「わ、私、イキたいっ……！蒼と一緒に……熱いの出してほしいっ……！」,"""I-I want to come...! Together with Sou... Please give me the hot stuff...!""",
+547,line,蒼,「このままでいいのか？俺はそうしたいけど……」,"""Is it really okay like this? I want to, but...""",
+548,line,茉緒,「ん、いっぱいにしてほしい……奥まであなたのが溢れるぐらい……だ、だから早く、してぇ……！」,"""Yeah, I want you to fill me up... until your stuff overflows deep inside... S-So hurry, do it...!""",
+549,line,,俺は限界が来てもなお抑えていた熱を解放した。,"Even though I'd reached my limit, I released the heat I'd been holding back.",
+550,line,,陰嚢から送り込まれる精液が勢いを増し、堰を切ったように駆け上がる。,"Semen surged up from my testicles, gathering force, and rushed up as if a dam had broken.",
+551,line,茉緒,「はぁっ！　はっ、あぁっ……ん、ひあぁっ！」,"""Haah! Hah, aah... mmh, hiyaaah!""",
+552,line,茉緒,「そう、のっ、膨らんでおっきくっ……！あっ、奥にくっついて……！　あん、も、もうっ……！」,"""Sou... it's swelling up so big...! Ah, it's pressing deep inside...! Ahn, n-no more...!""",
+553,line,蒼,「わ、分かってる……！俺もこのまま一緒に……！」,"""I-I know...! I'll go with you just like this...!""",
+554,line,,茉緒は抱きしめる拍子にキスをねだり、俺も貪るように応える。,"As she hugged me, Mao demanded a kiss, and I answered greedily.",
+555,line,茉緒,「ちゅっ、んぁっ！　んっ、んんっ……ぷぁっ！」,"""Chuu, nnah! Mmh, mmmh... pwaah!""",
+556,line,茉緒,「蒼っ、私っ……私もうっ……！イクっ……いっ、あ、あぁあああっ……！」,"""Sou, I... I'm about to...! I'm coming... i, a, aaaaah...!""",
+557,line,茉緒,「いっ、くぅぅぅぅ――――っ！」,"""I... kuuuuu--!""",
+558,line,茉緒,「あ、あぁぁあああっ……！熱いのっ……出て、るっ……！」,"""A, aaaaaah...! The hot stuff... it's coming out...!""",
+559,line,茉緒,「どくんどくんって……私の一番奥に……あはっ、んっ……！すごい、全然止まらないっ……！」,"""It's going doki doki... deep, deep inside me... Ah, mmh...! Amazing, it won't stop at all...!""",
+560,line,蒼,「茉緒に搾り取られてるんだよ……締め付けがキツすぎて……」,"""You're milking it out of me, Mao... Your grip is too tight...""",
+561,line,茉緒,「じゃあ、全部出してもいいよ……空っぽになるまで受け止めるから……」,"""Then you can let it all out... I'll take it until you're empty...""",
+562,line,,茉緒は俺を両手で包み込むように抱きしめて、延々と続く射精を受け入れた。,Mao hugged me as if wrapping me in both arms and accepted the seemingly endless ejaculation.,
+563,line,,気持ちが通じただけではなく、遺伝子を刻む行為で幸福感が満たされる。,"Not only feelings, but the act of carving genes filled me with happiness.",
+564,line,蒼,「ずっと一緒にいような……」,"""Let's always be together...""",
+565,line,茉緒,「うん、ずっと一緒……もう離してあげないんだから……」,"""Yeah, always together... I'm never letting you go now...""",
+566,line,蒼,「そりゃ俺の台詞だ……」,"""That's my line...""",
+567,line,,射精が止まってもなお、俺たちはキスをする。,"Even after I stopped coming, we kept kissing.",
+568,line,,しばしの別れを惜しむようにして、夜が明けるまで体を重ね続けた。,"As if mourning a brief parting, we kept our bodies joined until dawn broke.",
 571,line,,その晩、俺は{幼馴染|あいつ}の夢を見た。,"That night, I had a dream about my childhood friend.",
 573,line,みさき,「蒼……」,"""Sou...""",
 574,line,,{幼馴染|あいつ}の微笑みは、どこか寂しそうだった。,Her smile looked somehow lonely.,

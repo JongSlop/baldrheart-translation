@@ -26,15 +26,15 @@
 31,line,フレイア,「絢夜歌は呆れるほど堅物だった。恋愛話とか縁が無くて、甘い話を聞くと照れて怒り出すような奴だった」,"""Ayaka was so uptight that it was ridiculous. Love had nothing to do with her, and when she heard any sweet talk, she got embarrassed and blew up.""",
 32,line,月詠,「そ、それは！幼い頃から、男子と身を置くように躾けられ、学園でも男子とは別の校舎で出会いが無くて……」,"""Th-That is because! I was brought up from an early age not to be close to boys, and at the academy, the boys were in a separate building, so I never met any...""",
 33,line,フレイア,「その反動に{霄|しょう}を弟みたいに溺愛して……。あたしにゃその方が凄く不健全に見えてたよ」,"""And as a reaction to that, you doted on Shou like a little brother... If you ask me, that looked a hell of a lot more unhealthy.""",
-34,line,月詠,「紅音こそ人の事が言えるのですか？男嫌いで有名で、後輩の少女といかがわしい噂を何度も聞いた覚えがありますが？」,,"FLAG: left in Japanese, review by hand"
+34,line,月詠,「紅音こそ人の事が言えるのですか？男嫌いで有名で、後輩の少女といかがわしい噂を何度も聞いた覚えがありますが？」,"Can Akane really talk about others? She's famous for hating men, and I remember hearing scandalous rumors about her and a junior girl many times.",
 35,line,フレイア,「糞親父のせいで男が苦手だっただけだ。同性愛差別とかお前は中世暗黒時代の人間かよ？」,"""I just couldn't stand men because of my shitty old man. Discriminating against homosexuals... Are you from the Dark Ages or something?""",
-36,line,フレイア,「でも、確かに……。もう一度、生まれる事ができたのなら伍長みたいな年下と戯れるのも悪くは無いな」,,"FLAG: left in Japanese, review by hand"
-37,line,蒼,「う……」,,"FLAG: left in Japanese, review by hand"
-38,line,,舌なめずりするような目つきで見られ、俺は思わず息を呑む。,,"FLAG: left in Japanese, review by hand"
+36,line,フレイア,「でも、確かに……。もう一度、生まれる事ができたのなら伍長みたいな年下と戯れるのも悪くは無いな」,"But it's true... If I could be born again, playing around with a younger guy like the corporal wouldn't be so bad.",
+37,line,蒼,「う……」,Ugh...,
+38,line,,舌なめずりするような目つきで見られ、俺は思わず息を呑む。,"She looks at me like she's licking her lips, and I catch my breath without thinking.",
 39,line,月詠,「紅音……」,"""Akane...""",
 40,line,凪,「蒼、あなた、姉御肌に弱いのかしら……？茉緒にもそんな顔をしていましたし……」,"""Sou, are you weak against the big-sister type...? You made a face like that with Mao, too...""",
 41,line,蒼,「俺にはそんな覚えは無い。多分、妙な主観で記憶が歪んでいるぞ」,"""I don't remember that. Your memory is probably distorted by some strange bias.""",
-42,line,フレイア,「心配しなくても伍長を食ったりしねえよ。ほら、次の障害がお待ちかねだ……」,,"FLAG: left in Japanese, review by hand"
+42,line,フレイア,「心配しなくても伍長を食ったりしねえよ。ほら、次の障害がお待ちかねだ……」,"Don't worry, I won't eat you up, corporal. Look, the next obstacle is waiting for us...",
 44,line,,通路が倒壊し、隙間を残骸と瓦礫が埋め尽くしていた。,"The passage has collapsed, and wreckage and rubble had filled up the gaps.",
 45,line,,月詠の記憶とは食い違っているのか、戸惑った表情を浮かべている。,Maybe it doesn't match Tsukuyomi's memories. She has a bewildered look on her face.,
 46,line,蒼,「ここで戦闘があったのか？結構、風化が進んでいるみたいだが……」,"""Was there fighting here? It looks like it's quite weathered, though...""",
@@ -205,7 +205,7 @@
 245,line,カトウ,「あー。あなた方はそこで大人しく見物していてください。歴史的な瞬間に立ち会う名誉を与えてあげますので」,"""Ahh. Please just watch quietly from over there. I will give you the honor of being present at a historic moment.""",
 246,line,カトウ,「特に伍長……あなたは大人しくしていた方がいいです。邪魔をしなければ、この先の人生を幸せに暮らせるとお約束します」,"""Especially you, corporal... You had better stay quiet. If you do not get in the way, I promise you that you will live happily for the rest of your life.""",
 247,line,凪,「くうっ……！,"""Ngh...!",
-248,continued,凪,"　いっ、","N-No,",
+248,continued,凪,　いっ、,"N-No,",
 249,continued,凪,嫌ああっ……！」,"nooo...!""",
 250,line,,カトウは凪を強引に装置まで連れて行き、装置に押し込もうとする。,Katou drags Nagi to the device by force and tries to push her into it.,
 251,line,,目の前でまた、女の子が犠牲にされようとしているのに、みさきの時と同じで、俺は何もしてやれないのか……。,"Right before my eyes, a girl is about to be sacrificed again, and just like with Misaki, there's nothing that I can do for her...?",

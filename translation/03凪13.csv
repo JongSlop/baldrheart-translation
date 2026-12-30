@@ -130,7 +130,7 @@
 152,line,,俺達はローカルネットへの{没入|ダイブ}に成功した。,We succeeded in diving into the local net.,
 153,line,,カンナとの接続が回復して、こちらに確認を求めてくる。,"The connection with Kanna comes back, and she asks us to confirm it.",
 154,line,カンナ,《接続良好。{支援|サポート}継続可能》,《Connection's good. I can keep supporting you.》,
-155,line,ユーリ,「カンナ、兄貴に妙な悪戯したら犯すよ？」,,"FLAG: left in Japanese, review by hand"
+155,line,ユーリ,「カンナ、兄貴に妙な悪戯したら犯すよ？」,"Kanna, if you play any weird tricks on aniki, I'll have my way with you, okay?",
 157,line,蒼,「しかし、たった十数年放棄されてただけの割には随分と荒廃しているな？」,"""But for a place that's only been abandoned for ten-odd years, it's in pretty bad shape.""",
 158,line,カンナ,《昔からこう。元は外部に繋がっていた形跡も有り》,"《It's always been like this. There are signs that it used to be connected to the outside, too.》",
 159,line,カンナ,《バイオアセンブラの所在を隠すため、昔の軍の連中が、無理矢理に切り離したと推測》,《My guess is that the army people back then cut it off by force to hide where the bio-assembler is.》,
@@ -146,9 +146,9 @@
 169,line,カンナ,《必要上やむなく、断腸之思にて》,"《It was necessary, so I had no choice. It broke my heart.》",
 170,line,ユーリ,「あたしはカンナをゴキブリ並みに嫌ってるけど、あの頃から、実力だけは認めていたんだ」,"""I hate Kanna about as much as a cockroach, but even back then, I admitted that she's got skills, if nothing else.""",
 171,line,ユーリ,「あの頃からカンナは部屋に引きこもるために、他のみんなの弱みをネットで掴んで、部屋に食事を運ばせたりしてたんだ」,"""Even back then, so that she could hole up in her room, Kanna dug up everyone's weak points on the net and made them bring her meals to her room and so on.""",
-172,line,カンナ,《一方、ユーリは色仕掛けで誘惑。姫様気取りでちやほやされてた》,,"FLAG: left in Japanese, review by hand"
-173,line,ユーリ,「誤解を招くような事を言うなよ！あたしは性教育を施してやっただけで、体に触れさせた事もねえんだよっ！」,,"FLAG: left in Japanese, review by hand"
-174,line,カンナ,《それ、やらずぼったくり。そういう所が嫌い》,,"FLAG: left in Japanese, review by hand"
+172,line,カンナ,《一方、ユーリは色仕掛けで誘惑。姫様気取りでちやほやされてた》,"Meanwhile, Yuri tempted them with sex appeal. She acted like a princess and lapped up the attention.",
+173,line,ユーリ,「誤解を招くような事を言うなよ！あたしは性教育を施してやっただけで、体に触れさせた事もねえんだよっ！」,"Don't say things that sound misleading! I only gave them sex education, and I never even let them touch my body!",
+174,line,カンナ,《それ、やらずぼったくり。そういう所が嫌い》,That's getting paid and not delivering. That's the part of you I hate.,
 175,line,ユーリ,「出歯亀でゆすり屋のあんたに言われたくないね！あたしだって、あんたの事が……！」,"""I don't wanna hear that from a peeping blackmailer! I'm just as fed up with you...!""",
 176,line,,なんとなく、互いを嫌っている理由が見えた気がした。,I felt like I'd somehow seen the reason why they hate each other.,
 177,line,蒼,「はいはい、喧嘩はそこまで……！,"""All right, all right, that's enough fighting...!",

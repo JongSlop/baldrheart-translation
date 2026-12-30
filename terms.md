@@ -5,8 +5,8 @@
 ## Closeness
 
 - Stay close to the Japanese wording. Translate, don't localize: no added jokes, no added explanations, no swapped references.
-- Keep crude and dirty jokes as they are, even in poor taste.
-- Exception: sexual jokes and scenes that involve the school-age cast (Sou, Mao, Nagi, Yuri and their schoolmates) are not rewritten. Leave the English empty so the line stays Japanese, and put `FLAG` in the Notes column. `build` lists all flagged lines in `output\flagged.csv`.
+- Keep crude and dirty jokes as they are, even in poor taste, including sexual jokes and scenes that involve the school-age cast (Sou, Mao, Nagi, Yuri and their schoolmates).
+- To leave a line for review, leave the English empty and put `FLAG` in the Notes column. `build` lists all flagged lines in `output\flagged.csv`.
 
 ## Names and honorifics
 

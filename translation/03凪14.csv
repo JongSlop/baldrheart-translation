@@ -146,14 +146,14 @@
 168,line,凪,「今はこんな事しかしてあげられないけれど……せめてもの感謝の印を受け取って」,"""This is all that I can do for you right now... but please accept it as a small token of my gratitude.""",
 169,line,,見れば、凪が目を伏せ、唇を寄せてきた。,I look and see that Nagi lowered her eyes and brought her lips closer.,
 170,line,,俺は避ける事も止める事もできないまま、その唇が口に触れる。,"Before I can avoid or stop it, her lips touch my mouth.",
-171,line,凪,「んっ……」,,"FLAG: left in Japanese, review by hand"
-172,line,,夜露で濡れたように艶やかで、なおかつ血色が良くて柔らかい。,,"FLAG: left in Japanese, review by hand"
-173,line,,唇の感触に恍惚とし、いつまでもこうしていたくなる。,,"FLAG: left in Japanese, review by hand"
+171,line,凪,「んっ……」,"""Nn...""",
+172,line,,夜露で濡れたように艶やかで、なおかつ血色が良くて柔らかい。,"They were glossy as if wet with night dew, and also rosy and soft.",
+173,line,,唇の感触に恍惚とし、いつまでもこうしていたくなる。,"I'm entranced by the feel of her lips, and I want to stay like this forever.",
 174,line,,しかし、すぐに凪が離れていき、思わず肩を押さえてしまう。,"But right away, Nagi draws away, and I hold her by the shoulders without thinking.",
 175,line,凪,「……っ……！？」,"""...!?""",
 176,line,,凪が驚き、目を見開く。硬直しているのか身動きしない。,"Nagi is surprised, and her eyes go wide. Maybe she's frozen stiff. She doesn't move.",
-177,line,,無我夢中でキスをしていると、凪がくぐもった声で抗議をしてきた。,,"FLAG: left in Japanese, review by hand"
-178,line,凪,「んんっ、うんっ……！そ、蒼っ……放しなさいっ……んんっ……！」,,"FLAG: left in Japanese, review by hand"
+177,line,,無我夢中でキスをしていると、凪がくぐもった声で抗議をしてきた。,"As I kiss her in a frenzy, Nagi protests in a muffled voice.",
+178,line,凪,「んんっ、うんっ……！そ、蒼っ……放しなさいっ……んんっ……！」,"""Mm, mn...! S-Sou... let go of me...! Mm...!""",
 179,line,,凪の声で、初めて自分が今何をしているのか気づいた。,"At Nagi's voice, I noticed for the first time what I'm doing.",
 181,line,,慌てて力を緩めると、それと同時にがばっと身を起こす。,"I hurriedly loosen my grip, and at the same moment, she jumps up.",
 182,line,蒼,「す、すまん！　ついっ……！」,"""S-Sorry! I just...!""",
@@ -169,7 +169,7 @@
 192,line,,そのおかげか、俺は逆に落ち着きを取り戻す。,"Maybe thanks to that, I, on the other hand, regain my composure.",
 193,line,蒼,「ああ、ありがとう。さっきのが最高の気付け薬になったみたいだ」,"""Yeah, thank you. It looks like that just now was the best pick-me-up.""",
 194,line,,気だるさは残っているが、かなり体調が回復している。,"I still feel sluggish, but I've recovered quite a bit.",
-195,line,凪,"「それは何より……{1}{2}ではなくて！　","""I am glad to hear that...{1}{2} No, that is not it!",
+195,line,凪,「それは何より……{1}{2}ではなくて！　,"""I am glad to hear that...{1}{2} No, that is not it!",
 196,continued,凪,さっきの事は忘れなさい！次期頭首としての命令ですっ！」,"Forget what just happened! That is an order from the next head!""",
 197,line,蒼,「はいはい、姫様。忘れられないとは思うけど、誰にも口外しないから安心してくれ」,"""Yes, yes, princess. I don't think that I can forget it, but I won't tell anyone, so don't worry.""",
 198,line,凪,「今ぐらいは姫は止めて。私もさっきのキスを生涯、忘れないから……」,"""Do not call me princess, at least for now. I, too, will not forget that kiss for the rest of my life...""",
@@ -270,14 +270,14 @@
 296,line,蒼,「凪はどうしているんだ？」,"""What's Nagi doing?""",
 297,line,ユーリ,「夕食が終わってから、部屋に閉じこもって、ずっとあちこちと連絡を取りあっていたよ」,"""After dinner, she shut herself up in her room and was in contact with all kinds of people the whole time.""",
 298,line,蒼,「お姫様もいろいろ大変だな……」,"""It's hard to be a princess...""",
-299,line,ユーリ,「仕事が一段落したら、街に連れ出して労ってあげたら？なんなら、ついでにお泊まりでも……」,,"FLAG: left in Japanese, review by hand"
+299,line,ユーリ,「仕事が一段落したら、街に連れ出して労ってあげたら？なんなら、ついでにお泊まりでも……」,"""Once her work slows down, why don't you take her out on the town and spoil her? If you like, you could even stay over for the night...""",
 300,line,蒼,「……いや、止めておこう。蛮族が夜の街に顔を出せば、一悶着が起きそうだ」,"""...No, let's not do that. If a barbarian showed his face in the city at night, there'd probably be some trouble.""",
 301,line,,ふと、神免会長の事を思う。,"Suddenly, I think of Chairman Shinmen.",
 302,line,,会長の生きた時代、彼も{被造子|ＤＣ}として、こんな嫌な思いを味わったのだろうか？,"In the chairman's days, did he, too, go through this unpleasant feeling as a Designer's Child?",
 303,line,,その脱走兵が一代にして、この巨大都市を築いた事を思い、感慨に浸る。,I'm moved when I think that this deserter had built this gigantic city in one generation.,
 304,line,ユーリ,「どうしたの、兄貴？また、気分でも悪くなったとか……？」,"""What's wrong, aniki? Are you feeling sick again...?""",
 305,line,蒼,「いや、お前のおかげで体調は良好だ」,"""No, thanks to you, I'm feeling fine.""",
-306,line,ユーリ,「そりゃよかった。兄貴の体内に、あたしの体液が流れていると思うと、ちょっとゾクゾクして興奮するよ」,,"FLAG: left in Japanese, review by hand"
+306,line,ユーリ,「そりゃよかった。兄貴の体内に、あたしの体液が流れていると思うと、ちょっとゾクゾクして興奮するよ」,"""That's good. Thinking that my bodily fluids are flowing inside you, aniki, gives me a little thrill.""",
 307,line,蒼,「お前がいつも通りでいてくれてホッとするよ」,"""I'm relieved that you're the same as ever.""",
 309,line,,俺はベッドに身を投げ出す。,I throw myself on the bed.,
 310,line,,ユーリが気を利かせて、部屋から出て行こうとして、ふと声をかけてきた。,Yuri takes the hint and is about to leave the room when she suddenly spoke to me.,
@@ -347,18 +347,18 @@
 385,line,凪,「え……？」,"""Huh...?""",
 386,line,,凪が目を見開き、俺は顔を寄せていく。,"Nagi's eyes go wide, and I bring my face closer.",
 387,line,,凪が拒絶しないのを良いことに、そのまま唇を重ねる。,"Since Nagi doesn't refuse, I put my lips on hers.",
-388,line,凪,「んっ、んんっ……」,,"FLAG: left in Japanese, review by hand"
-389,line,,再び甘い感触を味わう。今度は凪も感触に酔うようにもぞもぞと唇を蠢かせる。,,"FLAG: left in Japanese, review by hand"
-390,line,,感触に誘われ、ついつい、舌を差し入れてしまう。,,"FLAG: left in Japanese, review by hand"
-391,line,凪,「……んあっ……！？」,,"FLAG: left in Japanese, review by hand"
-392,line,,流石に凪が驚き、目を開くが、すぐにゆっくりと瞼が閉じていく。,,"FLAG: left in Japanese, review by hand"
-393,line,,そして、俺の舌を受け止めようと、頑張って舌を突き出してくる。,,"FLAG: left in Japanese, review by hand"
-394,line,凪,「んううっ……んっ、んああっ……」,,"FLAG: left in Japanese, review by hand"
-395,line,,手を出してはいけないお嬢様にディープキスをしている事に罪悪感を感じつつも、喜びを感じる。,,"FLAG: left in Japanese, review by hand"
-396,line,,姫も同じ思いを抱いているのか、おずおずとキスが激しくなっていく。,,"FLAG: left in Japanese, review by hand"
-397,line,,かくして、息もつけないキスが続く。,,"FLAG: left in Japanese, review by hand"
-398,line,凪,「んあっ、{1}はっ……ん、んはぁっ……！」,,"FLAG: left in Japanese, review by hand"
-400,line,,息が切れてしまって、凪がやっと唇を引き離した。,,"FLAG: left in Japanese, review by hand"
+388,line,凪,「んっ、んんっ……」,"""Nn, nnn...""",
+389,line,,再び甘い感触を味わう。今度は凪も感触に酔うようにもぞもぞと唇を蠢かせる。,"I taste the sweet sensation again. This time, Nagi, as if intoxicated by the feel, moves her lips restlessly.",
+390,line,,感触に誘われ、ついつい、舌を差し入れてしまう。,"Tempted by the sensation, I end up slipping my tongue in.",
+391,line,凪,「……んあっ……！？」,"""...Nnah...!?""",
+392,line,,流石に凪が驚き、目を開くが、すぐにゆっくりと瞼が閉じていく。,"As expected, Nagi is startled and opens her eyes, but soon her eyelids slowly close.",
+393,line,,そして、俺の舌を受け止めようと、頑張って舌を突き出してくる。,And she desperately pushes out her tongue to receive mine.,
+394,line,凪,「んううっ……んっ、んああっ……」,"""Nnuu... nn, nnaah...""",
+395,line,,手を出してはいけないお嬢様にディープキスをしている事に罪悪感を感じつつも、喜びを感じる。,"While feeling guilty about French-kissing the young lady I shouldn't lay a hand on, I feel joy.",
+396,line,,姫も同じ思いを抱いているのか、おずおずとキスが激しくなっていく。,"Maybe the princess shares the same feeling, because the kiss hesitantly grows more intense.",
+397,line,,かくして、息もつけないキスが続く。,"Thus, the breathless kiss goes on.",
+398,line,凪,「んあっ、{1}はっ……ん、んはぁっ……！」,"""Nnah, {1}hah... nn, nnhaah...!""",
+400,line,,息が切れてしまって、凪がやっと唇を引き離した。,"Out of breath, Nagi finally pulls her lips away.",
 401,line,,俺は鼻と鼻を接して囁きかける。,"With our noses touching, I whisper to her.",
 402,line,蒼,「俺は凪から解任されない限り、これからも凪専属の護衛だ」,"""As long as you don't dismiss me, I'll go on being your personal bodyguard, Nagi.""",
 403,line,凪,「はあっ……はあっ……蒼……」,"""Haah... haah... Sou...""",
@@ -367,101 +367,101 @@
 406,line,,凪が飛びつくように抱きついてきた。,Nagi threw her arms around me.,
 407,line,凪,「ありがとう……。今はその言葉だけで十分です……」,"""Thank you... Right now, those words alone are enough...""",
 408,line,,凪の言葉が震えていて、愛しさで胸がいっぱいになる。,"Nagi's voice is trembling, and my heart fills with love for her.",
-409,line,,同時に、凪の肉体の感触に体が反応してしまう。,,"FLAG: left in Japanese, review by hand"
-410,line,凪,「……い、いいですよ、蒼」,,"FLAG: left in Japanese, review by hand"
-411,line,,凪も肉体の変化を感じ取ったのか、抱きついたままで囁いてくる。,,"FLAG: left in Japanese, review by hand"
-412,line,凪,「ずっと私の側に居て、私を守ってくれると誓うのなら……。あ、あなたの望むままにしてください……」,,"FLAG: left in Japanese, review by hand"
-413,line,,耳元で囁かれ、もう、俺は我慢ができなかった。,,"FLAG: left in Japanese, review by hand"
-414,line,,凪も望んでいるのが伝わってくる。,,"FLAG: left in Japanese, review by hand"
-415,line,,俺は凪の背中に手を伸ばし、服をはだけさせた。,,"FLAG: left in Japanese, review by hand"
-416,line,,凪は上着をはだけさせて、そのまま促されるようにベッドに仰向けで寝ていた。,,"FLAG: left in Japanese, review by hand"
-417,line,,俺を受け入れてはいるものの、先ほどの言葉とは反対に体はがちがちに硬くなっている。,,"FLAG: left in Japanese, review by hand"
-418,line,蒼,「綺麗だ……」,,"FLAG: left in Japanese, review by hand"
-419,line,凪,「そんな風に言わないでちょうだい……」,,"FLAG: left in Japanese, review by hand"
-420,line,蒼,「事実を言ったまでだ。好きな女が肌を晒してるんだからな」,,"FLAG: left in Japanese, review by hand"
-421,line,凪,「もう……バカ……」,,"FLAG: left in Japanese, review by hand"
-422,line,,経験のなさはお互い様だが、男としてリードしたい。,,"FLAG: left in Japanese, review by hand"
-423,line,,凪の隣に横たわりながら、胸に手を伸ばす。,,"FLAG: left in Japanese, review by hand"
-424,line,凪,「あっ……ふ、んんっ……」,,"FLAG: left in Japanese, review by hand"
-425,line,,手のひらから凪の熱が伝わる。,,"FLAG: left in Japanese, review by hand"
-426,line,,高級感のある下着は絹みたいに滑らかで、布越しでもその下にある膨らみの柔らかさを十分に感じ取れる。,,"FLAG: left in Japanese, review by hand"
-427,line,,胸は口の中で蕩ける洋菓子のようで、力を入れたら入れるほど形が変わっていた。,,"FLAG: left in Japanese, review by hand"
-428,line,凪,「ダメ、やっ、んん……！」,,"FLAG: left in Japanese, review by hand"
-429,line,蒼,「悪い、痛かったか？力加減がわからなくて、つい」,,"FLAG: left in Japanese, review by hand"
-430,line,凪,「ううん、違うの……初めての感覚だから戸惑っていて……」,,"FLAG: left in Japanese, review by hand"
-431,line,凪,「これが気持ちいいってことなのね……慣れるまでは時間がかかり……{1}あんっ……」,,"FLAG: left in Japanese, review by hand"
-432,line,,凪は甘い吐息を漏らしながら、俺の愛撫を受け入れる。,,"FLAG: left in Japanese, review by hand"
-433,line,,ベッドの上で身じろぐ度に髪が乱れて、スカートにも皺が寄っていく。,,"FLAG: left in Japanese, review by hand"
-434,line,凪,「あ、つっ……んん……はぁっ……」,,"FLAG: left in Japanese, review by hand"
-435,line,,力加減はわからないが、時折何かに耐えるように眉を寄せている。,,"FLAG: left in Japanese, review by hand"
-436,line,,気を遣うなと言いたいが、凪はこんな時にも気丈に振る舞うだろう。,,"FLAG: left in Japanese, review by hand"
-437,line,蒼,「まったく、意地っ張りなお姫様だ……」,,"FLAG: left in Japanese, review by hand"
-438,line,凪,「も、もう……こんな時にまで姫様って呼ばないで……」,,"FLAG: left in Japanese, review by hand"
-439,line,蒼,「だったら、もっと素直になってくれないと。俺も未経験なんだからな」,,"FLAG: left in Japanese, review by hand"
-440,line,,そんな風に大人ぶりながらも、俺は先走らないように耐えるだけで精一杯だった。,,"FLAG: left in Japanese, review by hand"
-441,line,,布一枚隔てた状態でお預けの気分になりながら、その障害を取り除いていく。,,"FLAG: left in Japanese, review by hand"
-442,line,凪,「あ、あぁ……」,,"FLAG: left in Japanese, review by hand"
-443,line,,下着を取り、凪の胸があらわになった。,,"FLAG: left in Japanese, review by hand"
-444,line,,傷一つない柔肌が双丘のように盛り上がって、その頂上には桃色の突起がある。,,"FLAG: left in Japanese, review by hand"
-445,line,,まさしく純粋培養で育てられたような体に、俺は食い入るように見つめてしまう。,,"FLAG: left in Japanese, review by hand"
-446,line,凪,「さらし者に、しないでください……私も恥ずかしいんですから……」,,"FLAG: left in Japanese, review by hand"
-447,line,蒼,「目に焼き付けておこうと思ってな」,,"FLAG: left in Japanese, review by hand"
-448,line,凪,「いつでも見られます……私たちがこうして一緒にいる限り、離れることはないんですから…………」,,"FLAG: left in Japanese, review by hand"
-449,line,凪,「だから温めてください……今こうしている間は、たった一人の女として……」,,"FLAG: left in Japanese, review by hand"
-450,line,,俺は返事をするように口付けし、乳房に直接触れる。,,"FLAG: left in Japanese, review by hand"
-451,line,凪,「あっ……はぁ……」,,"FLAG: left in Japanese, review by hand"
-452,line,,下着で支えられていた乳房の形が崩れて、胸が上下する度に揺れる。,,"FLAG: left in Japanese, review by hand"
-453,line,,その感触を堪能するように手のひらで包み込むと、凪はぴくりと揺れた。,,"FLAG: left in Japanese, review by hand"
-454,line,凪,「そ、蒼っ……熱い……あなたの手で火傷しちゃい……んあっ……」,,"FLAG: left in Japanese, review by hand"
-455,line,,最初はマッサージするように優しく、上下に揺らしていく。,,"FLAG: left in Japanese, review by hand"
-456,line,凪,「はぁっ……はっ、ん、そこっ……！」,,"FLAG: left in Japanese, review by hand"
-457,line,,凪が感じやすい動きを見つけると、それを重点的に……。,,"FLAG: left in Japanese, review by hand"
-458,line,,手のひらで自在に変化する乳房は揉みしだきたくなる衝動を目覚めさせる。,,"FLAG: left in Japanese, review by hand"
-459,line,凪,「あぁっ……はっ、ん、んんっ……くっ……」,,"FLAG: left in Japanese, review by hand"
-460,line,,眉を寄せる回数は徐々に減って、その体は熱を帯びていた。,,"FLAG: left in Japanese, review by hand"
-461,line,,小高い丘にある突起はぷっくりと膨らんで、指の腹で擦るだけでさらに熱くなる。,,"FLAG: left in Japanese, review by hand"
-462,line,凪,「んっ……{1}はぁっ！　あ、んん、んっ……！」,,"FLAG: left in Japanese, review by hand"
-463,line,,凪は唇をきゅっと閉じて、声が部屋の外に漏れないようにしていた。,,"FLAG: left in Japanese, review by hand"
-464,line,,加虐心がくすぐられてしまい、しばらく続けていると、凪は拗ねるような目で見つけてくる。,,"FLAG: left in Japanese, review by hand"
-465,line,凪,「あ、あなたって上手なのね……本当に未経験なの……？」,,"FLAG: left in Japanese, review by hand"
-466,line,蒼,「ただの受け売りだ。男は好きな女の前では格好つけたくなるんだよ」,,"FLAG: left in Japanese, review by hand"
-467,line,凪,「本当……？それにしては手慣れているけど……」,,"FLAG: left in Japanese, review by hand"
-468,line,,やけに突っかかる凪。,,"FLAG: left in Japanese, review by hand"
-469,line,蒼,「もしかして、焼きもちを焼いてるのか？」,,"FLAG: left in Japanese, review by hand"
-470,line,凪,「ち、違うわ……そういう意味じゃなくて、ただ興味本位で……」,,"FLAG: left in Japanese, review by hand"
-471,line,,そこまで言葉にして、凪は恥ずかしそうに視線をそらす。,,"FLAG: left in Japanese, review by hand"
-472,line,凪,「だって、私だけ戸惑っているみたいだもの……せめて同じ気持ちを共有したいわ……」,,"FLAG: left in Japanese, review by hand"
-473,line,蒼,「心配しなくていい……俺のすべては凪のものだ……」,,"FLAG: left in Japanese, review by hand"
-474,line,,俺は唇を重ねつつ、溢れんばかりの想いを凪に注ぐ。,,"FLAG: left in Japanese, review by hand"
-475,line,凪,「んんっ……んっ、ちゅっ……ん、はぁ……」,,"FLAG: left in Japanese, review by hand"
-476,line,凪,「まだ……ちゅっ、もっと……蒼の、欲しい……んぁっ、んっ……」,,"FLAG: left in Japanese, review by hand"
-477,line,蒼,「俺だって、凪が欲しい……誰にも奪われないように……」,,"FLAG: left in Japanese, review by hand"
-478,line,凪,「ええ、そうして……あなた以外が触れられないように……」,,"FLAG: left in Japanese, review by hand"
-479,line,,凪も俺に応えて、お互いの舌を蛇のように絡めていく。,,"FLAG: left in Japanese, review by hand"
-480,line,,二人で口内のすべてを共有しながら、息が続く限り延々と……想いの強さを主張するように繰り返す。,,"FLAG: left in Japanese, review by hand"
-481,line,凪,「ちゅっ、ちゅっ、んっ……んんっ、ぁっ……！」,,"FLAG: left in Japanese, review by hand"
-482,line,,その間も胸への愛撫を続けながら、俺は徐々に片手を下半身へと向けていた。,,"FLAG: left in Japanese, review by hand"
-483,line,,脇腹から下腹を伝い、太股の付け根まで……じんわりと汗ばんだ肌を指先で撫でていく。,,"FLAG: left in Japanese, review by hand"
-484,line,凪,「ちゅっ、んはっ……ぁっ……そこ……」,,"FLAG: left in Japanese, review by hand"
-485,line,,スカートの中に手を入れたところで凪が反応し、息づかいを感じる距離で見つめてくる。,,"FLAG: left in Japanese, review by hand"
-486,line,凪,「はぁっ、はっ……あ……んっ……」,,"FLAG: left in Japanese, review by hand"
-487,line,,しばらくの間、俺達は何もせずに見つめ合う。,,"FLAG: left in Japanese, review by hand"
-488,line,,鼓動は緩やかになるものの、まるで気持ちが加速するように感情の高ぶりが止まらない。,,"FLAG: left in Japanese, review by hand"
-489,line,凪,「蒼、好きよ……こんな気持ちは初めて……」,,"FLAG: left in Japanese, review by hand"
-490,line,蒼,「ああ、俺もだ……」,,"FLAG: left in Japanese, review by hand"
-491,line,,だからこそ、もっと先に進みたい。今自分が感じているすべてを注いでしまいたい。,,"FLAG: left in Japanese, review by hand"
-492,line,,俺は下着に指を引っかけて、凪に視線で問いかける。,,"FLAG: left in Japanese, review by hand"
+409,line,,同時に、凪の肉体の感触に体が反応してしまう。,"At the same time, my body reacts to the feel of Nagi's body.",
+410,line,凪,「……い、いいですよ、蒼」,"""...Y-You may, Sou.""",
+411,line,,凪も肉体の変化を感じ取ったのか、抱きついたままで囁いてくる。,"Maybe Nagi sensed the change in my body, because she whispers while still clinging to me.",
+412,line,凪,「ずっと私の側に居て、私を守ってくれると誓うのなら……。あ、あなたの望むままにしてください……」,"""If you swear to stay by my side always and protect me... then p-please, do as you wish...""",
+413,line,,耳元で囁かれ、もう、俺は我慢ができなかった。,"With that whisper in my ear, I can't hold back any longer.",
+414,line,,凪も望んでいるのが伝わってくる。,"I can tell that Nagi wants it, too.",
+415,line,,俺は凪の背中に手を伸ばし、服をはだけさせた。,I reach for Nagi's back and open her clothes.,
+416,line,,凪は上着をはだけさせて、そのまま促されるようにベッドに仰向けで寝ていた。,"Nagi has her jacket open, and as if guided, she lies on her back on the bed.",
+417,line,,俺を受け入れてはいるものの、先ほどの言葉とは反対に体はがちがちに硬くなっている。,"Although she accepts me, in contrast to her words just now, her body is stiff as a board.",
+418,line,蒼,「綺麗だ……」,"""You're beautiful...""",
+419,line,凪,「そんな風に言わないでちょうだい……」,"""Please don't say it like that...""",
+420,line,蒼,「事実を言ったまでだ。好きな女が肌を晒してるんだからな」,"""I only said the truth. The woman I love is baring her skin before me.""",
+421,line,凪,「もう……バカ……」,"""Honestly... you fool...""",
+422,line,,経験のなさはお互い様だが、男としてリードしたい。,"We're both equally inexperienced, but as a man, I want to take the lead.",
+423,line,,凪の隣に横たわりながら、胸に手を伸ばす。,"Lying beside Nagi, I reach for her breasts.",
+424,line,凪,「あっ……ふ、んんっ……」,"""Ah... fu, nn...""",
+425,line,,手のひらから凪の熱が伝わる。,Nagi's heat passes through my palm.,
+426,line,,高級感のある下着は絹みたいに滑らかで、布越しでもその下にある膨らみの柔らかさを十分に感じ取れる。,"Her luxurious underwear is smooth as silk, and even through the cloth, I can fully feel the softness of the swell beneath.",
+427,line,,胸は口の中で蕩ける洋菓子のようで、力を入れたら入れるほど形が変わっていた。,"Her breasts are like pastries that melt in the mouth; the more I squeeze, the more they change shape.",
+428,line,凪,「ダメ、やっ、んん……！」,"""No, don't, nn...!""",
+429,line,蒼,「悪い、痛かったか？力加減がわからなくて、つい」,"""Sorry, did it hurt? I don't know how much strength to use, so I...""",
+430,line,凪,「ううん、違うの……初めての感覚だから戸惑っていて……」,"""No, it's not that... It's a new sensation, so I'm confused...""",
+431,line,凪,「これが気持ちいいってことなのね……慣れるまでは時間がかかり……{1}あんっ……」,"""So this is what it means to feel good... It will take time to get used to... {1}ahn...""",
+432,line,,凪は甘い吐息を漏らしながら、俺の愛撫を受け入れる。,Nagi lets out sweet sighs and accepts my caresses.,
+433,line,,ベッドの上で身じろぐ度に髪が乱れて、スカートにも皺が寄っていく。,"Every time she stirs on the bed, her hair gets disheveled, and wrinkles form in her skirt.",
+434,line,凪,「あ、つっ……んん……はぁっ……」,"""Ah, tsu... nn... haah...""",
+435,line,,力加減はわからないが、時折何かに耐えるように眉を寄せている。,"I don't know the right amount of force, but sometimes she furrows her brow as if enduring something.",
+436,line,,気を遣うなと言いたいが、凪はこんな時にも気丈に振る舞うだろう。,"I want to tell her not to hold back, but Nagi would act brave even at a time like this.",
+437,line,蒼,「まったく、意地っ張りなお姫様だ……」,"""Really, what a stubborn princess...""",
+438,line,凪,「も、もう……こんな時にまで姫様って呼ばないで……」,"""G-Geez... Don't call me princess even at a time like this...""",
+439,line,蒼,「だったら、もっと素直になってくれないと。俺も未経験なんだからな」,"""Then be a little more honest with me. I'm inexperienced, too.""",
+440,line,,そんな風に大人ぶりながらも、俺は先走らないように耐えるだけで精一杯だった。,"Though I act mature like that, I'm doing my best just to hold back from rushing.",
+441,line,,布一枚隔てた状態でお預けの気分になりながら、その障害を取り除いていく。,"With one layer of cloth still between us, feeling as if I'm being kept waiting, I remove the obstacle.",
+442,line,凪,「あ、あぁ……」,"""Ah, aah...""",
+443,line,,下着を取り、凪の胸があらわになった。,"I take off her underwear, and Nagi's breasts are laid bare.",
+444,line,,傷一つない柔肌が双丘のように盛り上がって、その頂上には桃色の突起がある。,"Her flawless soft skin rises in two mounds, with pink buds at their peaks.",
+445,line,,まさしく純粋培養で育てられたような体に、俺は食い入るように見つめてしまう。,"I find myself staring intently at her body, as if it had been raised in a pure culture.",
+446,line,凪,「さらし者に、しないでください……私も恥ずかしいんですから……」,"""Please don't put me on display... I'm embarrassed, too...""",
+447,line,蒼,「目に焼き付けておこうと思ってな」,"""I thought I'd burn the sight into my memory.""",
+448,line,凪,「いつでも見られます……私たちがこうして一緒にいる限り、離れることはないんですから…………」,"""You can look anytime... As long as we stay together like this, we'll never be apart...""",
+449,line,凪,「だから温めてください……今こうしている間は、たった一人の女として……」,"""So please warm me... For now, while we're like this, as just one woman...""",
+450,line,,俺は返事をするように口付けし、乳房に直接触れる。,"I kiss her as if in answer, and touch her breasts directly.",
+451,line,凪,「あっ……はぁ……」,"""Ah... haah...""",
+452,line,,下着で支えられていた乳房の形が崩れて、胸が上下する度に揺れる。,"The shape of her breasts, held up by her underwear, collapses, and they sway with each rise and fall of her chest.",
+453,line,,その感触を堪能するように手のひらで包み込むと、凪はぴくりと揺れた。,"When I cup them in my palms as if to savor the feel, Nagi twitches.",
+454,line,凪,「そ、蒼っ……熱い……あなたの手で火傷しちゃい……んあっ……」,"""S-Sou... It's hot... I'm going to get burned by your hands... nnah...""",
+455,line,,最初はマッサージするように優しく、上下に揺らしていく。,"At first, I move them up and down gently, as if massaging.",
+456,line,凪,「はぁっ……はっ、ん、そこっ……！」,"""Haah... hah, nn, there...!""",
+457,line,,凪が感じやすい動きを見つけると、それを重点的に……。,"When I find a movement that Nagi is sensitive to, I focus on it...",
+458,line,,手のひらで自在に変化する乳房は揉みしだきたくなる衝動を目覚めさせる。,"Her breasts, changing freely in my palms, awaken the urge to knead them.",
+459,line,凪,「あぁっ……はっ、ん、んんっ……くっ……」,"""Aah... hah, nn, nnn... ku...""",
+460,line,,眉を寄せる回数は徐々に減って、その体は熱を帯びていた。,"She furrows her brow less and less often, and her body grows hot.",
+461,line,,小高い丘にある突起はぷっくりと膨らんで、指の腹で擦るだけでさらに熱くなる。,"The buds on the small hills swell up plumply, and just rubbing them with the pads of my fingers makes them even hotter.",
+462,line,凪,「んっ……{1}はぁっ！　あ、んん、んっ……！」,"""Nn... {1}haah! Ah, nn, nn...!""",
+463,line,,凪は唇をきゅっと閉じて、声が部屋の外に漏れないようにしていた。,"Nagi tightly closes her lips, keeping her voice from leaking out of the room.",
+464,line,,加虐心がくすぐられてしまい、しばらく続けていると、凪は拗ねるような目で見つけてくる。,"My desire to tease her is stirred, and when I keep at it for a while, Nagi fixes me with a sulky look.",
+465,line,凪,「あ、あなたって上手なのね……本当に未経験なの……？」,"""Y-You're quite skilled... Are you really inexperienced...?""",
+466,line,蒼,「ただの受け売りだ。男は好きな女の前では格好つけたくなるんだよ」,"""It's just something I picked up. Men want to look good in front of the woman they love.""",
+467,line,凪,「本当……？それにしては手慣れているけど……」,"""Really...? For all that, you seem quite practiced...""",
+468,line,,やけに突っかかる凪。,Nagi is oddly piqued.,
+469,line,蒼,「もしかして、焼きもちを焼いてるのか？」,"""Could it be that you're jealous?""",
+470,line,凪,「ち、違うわ……そういう意味じゃなくて、ただ興味本位で……」,"""N-No... That's not what I meant, I was just curious...""",
+471,line,,そこまで言葉にして、凪は恥ずかしそうに視線をそらす。,"Having said that much, Nagi looks away in embarrassment.",
+472,line,凪,「だって、私だけ戸惑っているみたいだもの……せめて同じ気持ちを共有したいわ……」,"""Because it seems like I'm the only one flustered... I at least want to share the same feelings...""",
+473,line,蒼,「心配しなくていい……俺のすべては凪のものだ……」,"""Don't worry... Everything I am belongs to you, Nagi...""",
+474,line,,俺は唇を重ねつつ、溢れんばかりの想いを凪に注ぐ。,"Pressing my lips to hers, I pour out my overflowing feelings onto Nagi.",
+475,line,凪,「んんっ……んっ、ちゅっ……ん、はぁ……」,"""Nnn... nn, chu... nn, haah...""",
+476,line,凪,「まだ……ちゅっ、もっと……蒼の、欲しい……んぁっ、んっ……」,"""More... chu, I want more... of Sou... nnh, nn...""",
+477,line,蒼,「俺だって、凪が欲しい……誰にも奪われないように……」,"""I want you too, Nagi... So that no one can ever take you from me...""",
+478,line,凪,「ええ、そうして……あなた以外が触れられないように……」,"""Yes, make me yours... So that no one but you can touch me...""",
+479,line,,凪も俺に応えて、お互いの舌を蛇のように絡めていく。,"Nagi responds too, and our tongues intertwine like snakes.",
+480,line,,二人で口内のすべてを共有しながら、息が続く限り延々と……想いの強さを主張するように繰り返す。,"Sharing everything inside our mouths, we go on and on as long as our breath lasts... repeating as if to assert the strength of our feelings.",
+481,line,凪,「ちゅっ、ちゅっ、んっ……んんっ、ぁっ……！」,"""Chu, chu, nn... nnn, ah...!""",
+482,line,,その間も胸への愛撫を続けながら、俺は徐々に片手を下半身へと向けていた。,"All the while continuing to caress her breasts, I gradually move one hand toward her lower body.",
+483,line,,脇腹から下腹を伝い、太股の付け根まで……じんわりと汗ばんだ肌を指先で撫でていく。,"From her side to her lower belly, down to the base of her thighs... I trace my fingertips over her faintly sweaty skin.",
+484,line,凪,「ちゅっ、んはっ……ぁっ……そこ……」,"""Chu, nnh... ah... there...""",
+485,line,,スカートの中に手を入れたところで凪が反応し、息づかいを感じる距離で見つめてくる。,"When I slip my hand under her skirt, Nagi reacts and stares at me from so close that I can feel her breath.",
+486,line,凪,「はぁっ、はっ……あ……んっ……」,"""Haah, hah... ah... nn...""",
+487,line,,しばらくの間、俺達は何もせずに見つめ合う。,"For a while, we just gaze at each other without doing anything.",
+488,line,,鼓動は緩やかになるものの、まるで気持ちが加速するように感情の高ぶりが止まらない。,"Our heartbeats slow, but as if our feelings were speeding up, the swell of emotion won't stop.",
+489,line,凪,「蒼、好きよ……こんな気持ちは初めて……」,"""Sou, I love you... I've never felt this way before...""",
+490,line,蒼,「ああ、俺もだ……」,"""Yeah, me too...""",
+491,line,,だからこそ、もっと先に進みたい。今自分が感じているすべてを注いでしまいたい。,That's exactly why I want to go further. I want to pour out everything I'm feeling right now.,
+492,line,,俺は下着に指を引っかけて、凪に視線で問いかける。,I hook a finger on her underwear and ask Nagi with my eyes.,
 493,line,凪,「…………」,"""......""",
-494,line,,顔を赤らめたまま、小さく頷く凪。,,"FLAG: left in Japanese, review by hand"
-495,line,凪,「優しくして、くださいね……」,,"FLAG: left in Japanese, review by hand"
-496,line,蒼,「凪もそんなことを言うんだな」,,"FLAG: left in Japanese, review by hand"
-497,line,凪,「当たり前です……私だって、女の子なんですから……」,,"FLAG: left in Japanese, review by hand"
-498,line,,もしも今抱きしめたら、破裂しそうなほどの鼓動が聞こえるだろう。,,"FLAG: left in Japanese, review by hand"
-499,line,,俺はまだ誰も立ち入った事がない場所に踏み込むため、下着を脱がせようとした。,,"FLAG: left in Japanese, review by hand"
-503,line,みさき,だめっ、そこから先は私のものっ……！,,"FLAG: left in Japanese, review by hand"
+494,line,,顔を赤らめたまま、小さく頷く凪。,"Still blushing, Nagi gives a small nod.",
+495,line,凪,「優しくして、くださいね……」,"""Please be gentle, all right...""",
+496,line,蒼,「凪もそんなことを言うんだな」,"""So you say things like that too, Nagi.""",
+497,line,凪,「当たり前です……私だって、女の子なんですから……」,"""Of course I do... I'm a girl, too...""",
+498,line,,もしも今抱きしめたら、破裂しそうなほどの鼓動が聞こえるだろう。,"If I held her now, I'd hear her heartbeat as if it were about to burst.",
+499,line,,俺はまだ誰も立ち入った事がない場所に踏み込むため、下着を脱がせようとした。,"To step into a place no one has ever entered before, I try to pull off her underwear.",
+503,line,みさき,だめっ、そこから先は私のものっ……！,No! Everything beyond here is mine...!,
 504,line,蒼,「……っ……！？」,"""......!?""",
-505,line,,とっさに身を引き離す。,,"FLAG: left in Japanese, review by hand"
-506,line,,見れば、凪も頭を押さえ、驚きと怯えに表情を歪ませていた。,,"FLAG: left in Japanese, review by hand"
+505,line,,とっさに身を引き離す。,I hurriedly pull away.,
+506,line,,見れば、凪も頭を押さえ、驚きと怯えに表情を歪ませていた。,"When I look, Nagi is also holding her head, her face twisted with surprise and fear.",
 507,line,凪,「今のは、いったい……？」,"""What on earth was that just now...?""",
 508,line,蒼,「もしかして、お前もみさきの声を聞いたのか？」,"""Did you maybe hear Misaki's voice, too?""",
 509,line,凪,「え、ええ……」,"""Y-Yes...""",

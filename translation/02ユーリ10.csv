@@ -60,8 +60,8 @@
 72,line,ユーリ,「何さ……挨拶してるんだから返事ぐらいしなよ」,"""What's with you...? I'm greeting you, so at least answer.""",
 73,line,カンナ,「近づかないで」,"""Don't come near me.""",
 74,line,ユーリ,「なっ！」,"""What!?""",
-75,line,カンナ,「あなたのことは知っている。同室の子は数日置きに寝不足になるとか……今すぐ部屋を変更してもらいたいレベル」,,"FLAG: left in Japanese, review by hand"
-76,line,ユーリ,「人がおとなしく聞いていれば、好き勝手に言ってくれるね。何を勘違いしてるのか分からないけど、あたしはあいつらに性教育してやっただけだよ」,,"FLAG: left in Japanese, review by hand"
+75,line,カンナ,「あなたのことは知っている。同室の子は数日置きに寝不足になるとか……今すぐ部屋を変更してもらいたいレベル」,"""I know about you. The girls sharing your room get sleep-deprived every few days, or so I hear... It's at the level where I'd want my room changed right now.""",
+76,line,ユーリ,「人がおとなしく聞いていれば、好き勝手に言ってくれるね。何を勘違いしてるのか分からないけど、あたしはあいつらに性教育してやっただけだよ」,"""You sure run your mouth when I'm sitting here quietly. I don't know what you're misunderstanding, but all I did was give those girls some sex education.""",
 77,line,ユーリ,「あと、その台詞はそっくりそのまま返すよ。あんたの噂だって聞いてるんだ」,"""And I'll give those words right back to you. I've heard rumors about you, too.""",
 78,line,カンナ,「……何のこと？」,"""...What do you mean?""",
 79,line,ユーリ,「誰も気づかないと思ってるのかよ。{仮想|ネット}で他人の弱みを握っては、周りの奴らに世話をさせてるんだろ？」,"""Did you think nobody would notice? You get hold of people's weaknesses on the net and make the ones around you take care of you, right?""",
@@ -111,8 +111,8 @@
 130,line,カンナ,《どうしたの？》,《What's wrong?》,
 131,line,ユーリ,「あいつら、発作を起こしたんだ！今まで一度も体調を崩した事なんてなかっ……おいっ！　何をしてるんだよ！」,"""They all had a fit! They've never been sick even once until... Hey! What're you doing!?""",
 132,line,ユーリ,「ああ……くそっ！,"""Ah... Damn it!",
-134,continued,ユーリ,"来るな！　",Stay away!,
-135,continued,ユーリ,"来るな！　",Stay away!,
+134,continued,ユーリ,来るな！　,Stay away!,
+135,continued,ユーリ,来るな！　,Stay away!,
 136,continued,ユーリ,来るな！　{1}来るなっ！」,"Stay away!{1} Stay away from me!""",
 137,line,カンナ,「ユーリ、何が……」,"""Yuri, what's...""",
 138,line,ユーリ,《何でもない……安全を確保しただけだよ……》,《It's nothing... I just made sure that it's safe...》,
@@ -354,91 +354,91 @@
 387,line,,長年染みついた習性は止められないが、このおかげで何度も助けられている。,"I can't stop a habit that has been ingrained in me for years, but it has saved me many times.",
 388,line,,今の状況でこうなる理由は一つしかないので、俺は違和感の正体を排除せず、そのまま目を開ける。,"There's only one reason for this in our situation, so I don't get rid of what felt off and just open my eyes.",
 389,line,蒼,「……何のつもりだ？」,"""...What are you up to?""",
-390,line,,目の前にはカンナがいた。,,"FLAG: left in Japanese, review by hand"
-391,line,,なぜか前のめりで俺の体にのしかかりながら、じっとこちらを見下ろしている。,,"FLAG: left in Japanese, review by hand"
-392,line,カンナ,「今日は月が綺麗。男女が語らうにはいい夜」,,"FLAG: left in Japanese, review by hand"
-393,line,,……カンナは今なんて言った？,,"FLAG: left in Japanese, review by hand"
-394,line,蒼,「すまん、まだ寝ぼけているらしい。もう一度言ってくれるか？」,,"FLAG: left in Japanese, review by hand"
-395,line,カンナ,「私たちの命は今、風前の灯火にある。誰かの助けがなければ、ここからの脱出は不可能」,,"FLAG: left in Japanese, review by hand"
-396,line,蒼,「……寝起きに回りくどい話は勘弁してくれ。結局、何が言いたいんだ？」,,"FLAG: left in Japanese, review by hand"
-397,line,カンナ,「蒼、あなたが欲しい。有り体に言うと、抱いてほしい」,,"FLAG: left in Japanese, review by hand"
-398,line,,一瞬、俺は白昼夢だと考えたが、普段見ているそれとは感覚が違っている。,,"FLAG: left in Japanese, review by hand"
-399,line,蒼,「食事に媚薬でも混ぜられたか？そうじゃなきゃ、まともな理由を話してくれ」,,"FLAG: left in Japanese, review by hand"
-400,line,カンナ,「蒼と……傭兵の理論と同じ」,,"FLAG: left in Japanese, review by hand"
-401,line,カンナ,「処女のままだと心残りがある。性交渉には生物学的な好奇心があったけど、その機会は得られなかった」,,"FLAG: left in Japanese, review by hand"
-402,line,蒼,「言いたいことは分かったが……質問を全部すっ飛ばしたとしても、相手は俺でいいのか？」,,"FLAG: left in Japanese, review by hand"
-403,line,,まだ頭が働いていないせいか、肯定とも取れる意味になってしまった。,,"FLAG: left in Japanese, review by hand"
-404,line,,訂正しようとも思ったが、カンナは先に口を開く。,,"FLAG: left in Japanese, review by hand"
-405,line,カンナ,「誰でもいいわけじゃない。性交渉は相手の遺伝子を残すかもしれない……蒼なら嫌じゃない、と思っている」,,"FLAG: left in Japanese, review by hand"
-406,line,蒼,「そう、か……」,,"FLAG: left in Japanese, review by hand"
-407,line,,カンナにとって、性交渉は恋愛感情を必要とすることではなく、本当に純粋な好奇心から来ているんだろう。,,"FLAG: left in Japanese, review by hand"
-408,line,,俺たちは今後の展開次第では死ぬかもしれない。……いや、何事も起こらなければそうなってしまう。,,"FLAG: left in Japanese, review by hand"
-409,line,,だからこそ、カンナは万が一を考えているんだろうが……。,,"FLAG: left in Japanese, review by hand"
-410,line,,俺はどう答えるべきか考える。,,"FLAG: left in Japanese, review by hand"
+390,line,,目の前にはカンナがいた。,Kanna was right in front of me.,
+391,line,,なぜか前のめりで俺の体にのしかかりながら、じっとこちらを見下ろしている。,"For some reason she was leaning forward, leaning over my body and looking down at me intently.",
+392,line,カンナ,「今日は月が綺麗。男女が語らうにはいい夜」,"""The moon is beautiful tonight. A good night for a man and a woman to talk.""",
+393,line,,……カンナは今なんて言った？,...What did Kanna just say?,
+394,line,蒼,「すまん、まだ寝ぼけているらしい。もう一度言ってくれるか？」,"""Sorry, I seem to still be half asleep. Could you say that again?""",
+395,line,カンナ,「私たちの命は今、風前の灯火にある。誰かの助けがなければ、ここからの脱出は不可能」,"""Our lives are now hanging by a thread. Without someone's help, escape from here is impossible.""",
+396,line,蒼,「……寝起きに回りくどい話は勘弁してくれ。結局、何が言いたいんだ？」,"""...Spare me the roundabout talk right after waking up. What are you trying to say, in the end?""",
+397,line,カンナ,「蒼、あなたが欲しい。有り体に言うと、抱いてほしい」,"""Sou, I want you. To put it plainly, I want you to hold me.""",
+398,line,,一瞬、俺は白昼夢だと考えたが、普段見ているそれとは感覚が違っている。,"For a moment I thought it was a daydream, but it felt different from the ones I usually have.",
+399,line,蒼,「食事に媚薬でも混ぜられたか？そうじゃなきゃ、まともな理由を話してくれ」,"""Did someone mix an aphrodisiac into the food? If not, give me a proper reason.""",
+400,line,カンナ,「蒼と……傭兵の理論と同じ」,"""Same as with Sou... and the mercenary theory.""",
+401,line,カンナ,「処女のままだと心残りがある。性交渉には生物学的な好奇心があったけど、その機会は得られなかった」,"""I'd regret it if I stayed a virgin. I had a biological curiosity about intercourse, but I never got the chance.""",
+402,line,蒼,「言いたいことは分かったが……質問を全部すっ飛ばしたとしても、相手は俺でいいのか？」,"""I get what you're saying, but... even skipping all the questions, is it really okay for the other party to be me?""",
+403,line,,まだ頭が働いていないせいか、肯定とも取れる意味になってしまった。,"Maybe because my head still wasn't working, it came out sounding like I agreed.",
+404,line,,訂正しようとも思ったが、カンナは先に口を開く。,"I thought about correcting myself, but Kanna opened her mouth first.",
+405,line,カンナ,「誰でもいいわけじゃない。性交渉は相手の遺伝子を残すかもしれない……蒼なら嫌じゃない、と思っている」,"""It's not like anyone would do. Intercourse might leave the other person's genes behind... I think I wouldn't mind if it's you, Sou.""",
+406,line,蒼,「そう、か……」,"""I see...""",
+407,line,,カンナにとって、性交渉は恋愛感情を必要とすることではなく、本当に純粋な好奇心から来ているんだろう。,"For Kanna, intercourse doesn't require romantic feelings; it really comes from pure curiosity.",
+408,line,,俺たちは今後の展開次第では死ぬかもしれない。……いや、何事も起こらなければそうなってしまう。,"Depending on how things go, we might die. ...No, if nothing happens, that's how it'll end up.",
+409,line,,だからこそ、カンナは万が一を考えているんだろうが……。,"That's exactly why Kanna is thinking about the worst case, probably...",
+410,line,,俺はどう答えるべきか考える。,I wonder how I should answer.,
 411,choice,,受け入れる,Accept,
 412,choice,,断る,Refuse,
-415,line,蒼,「……後悔しないな？」,,"FLAG: left in Japanese, review by hand"
-416,line,カンナ,「何を？死ぬ前に経験できるんだから十分」,,"FLAG: left in Japanese, review by hand"
-417,line,蒼,「それは……いやいい」,,"FLAG: left in Japanese, review by hand"
-418,line,,俺自身、何に対しての問いかけだったのか分からない。,,"FLAG: left in Japanese, review by hand"
-419,line,,もともと、カンナには巻き込んでしまった負い目がある。,,"FLAG: left in Japanese, review by hand"
-420,line,,この段階で生きることを諦める気は毛頭ないが、憂いを取り除けるのならいいだろう。,,"FLAG: left in Japanese, review by hand"
-421,line,蒼,「苦情は受け付けないぞ。……いいか？」,,"FLAG: left in Japanese, review by hand"
-422,line,カンナ,「私は処女。{技能|スキル}が{新兵|ルーキー}並でも気づかない」,,"FLAG: left in Japanese, review by hand"
-423,line,蒼,「言ってくれるな」,,"FLAG: left in Japanese, review by hand"
-424,line,,負い目からか償いからか、はたまた別の理由か……。,,"FLAG: left in Japanese, review by hand"
-425,line,,俺は、カンナとの距離を縮めていった。,,"FLAG: left in Japanese, review by hand"
-427,line,カンナ,「んっ、んん……ぷぁっ……」,,"FLAG: left in Japanese, review by hand"
-428,line,,暗闇の中、俺たちは数え切れないほどのキスをしていた。,,"FLAG: left in Japanese, review by hand"
-429,line,,俺はカンナへの愛撫を交えながら……カンナはまた、自分の体の変化を観察しながら……。,,"FLAG: left in Japanese, review by hand"
-430,line,,脳髄まで蕩けさせる甘い麻薬に耐えきれなくなってか、,,"FLAG: left in Japanese, review by hand"
-431,continued,,カンナはベッドに横たわる。,,"FLAG: left in Japanese, review by hand"
-432,line,カンナ,「は、ふぅ……はぁ……はぁ……」,,"FLAG: left in Japanese, review by hand"
-433,line,,麻薬に似た倦怠感が全身を包んでいた。,,"FLAG: left in Japanese, review by hand"
-434,line,,カンナも最初こそ冷静に観察しているようだったが、今では自分の身に起こる変化を待ちわびている。,,"FLAG: left in Japanese, review by hand"
-435,line,カンナ,「蒼、早く……」,,"FLAG: left in Japanese, review by hand"
-436,line,,待ちきれないのか、ねだるカンナ。,,"FLAG: left in Japanese, review by hand"
-437,line,,俺もまたそこに誘われるようにして、逸物を膣口にあてがい、柔らかくなった花弁を押し開く。,,"FLAG: left in Japanese, review by hand"
-438,line,カンナ,「あ、は、ぁ……{1}んっ、あぁぁぁぁっ……」,,"FLAG: left in Japanese, review by hand"
-439,line,,長く、肺から全ての酸素を吐き出すような吐息が漏れる。,,"FLAG: left in Japanese, review by hand"
-440,line,,おそらく痛みは全く感じなかったんだろう。,,"FLAG: left in Japanese, review by hand"
-441,line,,カンナの表情から伝わる戸惑いと疑問、何の抵抗もなく受け入れ、締め付ける秘所で伝わる。,,"FLAG: left in Japanese, review by hand"
-442,line,カンナ,「思っていたのと違う……痛くもなんともない……」,,"FLAG: left in Japanese, review by hand"
-443,line,蒼,「個人差があると聞く。難しく考えるな」,,"FLAG: left in Japanese, review by hand"
-444,line,カンナ,「一生に一度しかない経験なのに……不公平……」,,"FLAG: left in Japanese, review by hand"
-445,line,,カンナは甘い感覚に身を委ねながらも不満げだ。,,"FLAG: left in Japanese, review by hand"
-446,line,,普通なら逆のことを思うんだろうが、研究者肌の側面があるのかもしれない。,,"FLAG: left in Japanese, review by hand"
-447,line,カンナ,「でも……うん……この充足感は悪くない……」,,"FLAG: left in Japanese, review by hand"
-448,line,蒼,「俺にはそこまで考える余裕は……ないな」,,"FLAG: left in Japanese, review by hand"
-449,line,,逸物は人肌まで温められたジェル状の物体にある細く狭い穴を行き来しているようだった。,,"FLAG: left in Japanese, review by hand"
-450,line,,しかも、その度に細かな肉襞で擦られて、逸物の体温が急激に上昇していく。,,"FLAG: left in Japanese, review by hand"
-451,line,カンナ,「ふぅっ……ふぅ……はっ……」,,"FLAG: left in Japanese, review by hand"
-452,line,,抽送が繰り返され、部屋の中は自然と熱気で包まれていく。,,"FLAG: left in Japanese, review by hand"
-453,line,蒼,「何を、我慢しているんだ……？」,,"FLAG: left in Japanese, review by hand"
-454,line,カンナ,「最初だから、長く続けたい……{1}そ、それに……{2}はっ、{3}それ、に、いいっ……！？」,,"FLAG: left in Japanese, review by hand"
-455,line,,俺が勢いよく腰を突き入れて、カンナは背中を反らせる。,,"FLAG: left in Japanese, review by hand"
-456,line,カンナ,「あ、あなたの、かんっ……さつ……{1}はっ、楽しい……から……{2}冷静になり、たいっ……」,,"FLAG: left in Japanese, review by hand"
-457,line,蒼,「そこまで冷静には見えない、がな……」,,"FLAG: left in Japanese, review by hand"
-458,line,カンナ,「あなた、こそっ……{1}はっ、{2}童貞なのに強がっ、{3}あ、くっ……！{4}あ、また激し、くっ……！」,,"FLAG: left in Japanese, review by hand"
-459,line,,まるで逸物が高熱を帯びたように熱く、膣内の中で溶けて、一体化しているようだ。,,"FLAG: left in Japanese, review by hand"
-460,line,,普段は感情の変化が少ないカンナが乱れていると、我慢なんてどうでもよくなっていく。,,"FLAG: left in Japanese, review by hand"
-461,line,カンナ,「ん……はぁっ！　はっ！あ、{1}か、{2}考えっ……{3}考えられなくっ……！{4}これっ、{5}これがっ……あぁっ……！」,,"FLAG: left in Japanese, review by hand"
-462,line,蒼,「ああ、そうだ……くっ、これがっ……！」,,"FLAG: left in Japanese, review by hand"
-463,line,カンナ,「そ、そうっ……{1}これがっ……！{2}はっ、はじっ、めてのっ……{3}あ、,,"FLAG: left in Japanese, review by hand"
-464,continued,カンナ,あぁああっ！」,,"FLAG: left in Japanese, review by hand"
-465,line,カンナ,「い、{1}んっ、{2}くっ、{3}んぅぅ――――……っ！」,,"FLAG: left in Japanese, review by hand"
-466,line,,全身が硬直し、張り詰めた糸が切れたように弛緩した。,,"FLAG: left in Japanese, review by hand"
-467,line,,俺も同時に達して、膣内から逸物を抜く余裕もなく、遺伝子の塊をカンナの奥深くに流し込む。,,"FLAG: left in Japanese, review by hand"
-468,line,カンナ,「あ、んん、せい……えき、が……」,,"FLAG: left in Japanese, review by hand"
-469,line,,どくん、どくんと……。,,"FLAG: left in Japanese, review by hand"
-470,line,,永遠に続くとも思えた射精が終わり、俺はカンナの体にもたれかかる。,,"FLAG: left in Japanese, review by hand"
-471,line,カンナ,「よしよし……」,,"FLAG: left in Japanese, review by hand"
-472,line,蒼,「……それ、何の意味があるんだ？」,,"FLAG: left in Japanese, review by hand"
-473,line,カンナ,「分からない……ただなんとなくしたくなった……」,,"FLAG: left in Japanese, review by hand"
+415,line,蒼,「……後悔しないな？」,"""...You won't regret it?""",
+416,line,カンナ,「何を？死ぬ前に経験できるんだから十分」,"""Regret what? Being able to experience it before I die is enough.""",
+417,line,蒼,「それは……いやいい」,"""Well... no, never mind.""",
+418,line,,俺自身、何に対しての問いかけだったのか分からない。,I don't even know what I was asking about.,
+419,line,,もともと、カンナには巻き込んでしまった負い目がある。,"To begin with, I feel indebted to Kanna for getting her involved.",
+420,line,,この段階で生きることを諦める気は毛頭ないが、憂いを取り除けるのならいいだろう。,"I have no intention of giving up on life at this point, but if I can rid her of her worries, that should be fine.",
+421,line,蒼,「苦情は受け付けないぞ。……いいか？」,"""No complaints accepted. ...All right?""",
+422,line,カンナ,「私は処女。{技能|スキル}が{新兵|ルーキー}並でも気づかない」,"""I'm a virgin. Even with rookie-level skill, you won't notice.""",
+423,line,蒼,「言ってくれるな」,"""She sure talks.""",
+424,line,,負い目からか償いからか、はたまた別の理由か……。,"Whether from guilt or atonement, or for some other reason...",
+425,line,,俺は、カンナとの距離を縮めていった。,I closed the distance between me and Kanna.,
+427,line,カンナ,「んっ、んん……ぷぁっ……」,"""Nn, nn... puah...""",
+428,line,,暗闇の中、俺たちは数え切れないほどのキスをしていた。,"In the darkness, we shared countless kisses.",
+429,line,,俺はカンナへの愛撫を交えながら……カンナはまた、自分の体の変化を観察しながら……。,"I mixed in caresses for Kanna... while Kanna, in turn, observed the changes in her own body...",
+430,line,,脳髄まで蕩けさせる甘い麻薬に耐えきれなくなってか、,"Maybe unable to bear the sweet drug that melts all the way to the marrow,",
+431,continued,,カンナはベッドに横たわる。,Kanna lies down on the bed.,
+432,line,カンナ,「は、ふぅ……はぁ……はぁ……」,"""Ha, fuu... haa... haa...""",
+433,line,,麻薬に似た倦怠感が全身を包んでいた。,A languor like a drug enveloped her whole body.,
+434,line,,カンナも最初こそ冷静に観察しているようだったが、今では自分の身に起こる変化を待ちわびている。,"At first Kanna seemed to observe calmly, but now she can hardly wait for the changes to happen to her body.",
+435,line,カンナ,「蒼、早く……」,"""Sou, hurry...""",
+436,line,,待ちきれないのか、ねだるカンナ。,"Unable to wait, Kanna pleads.",
+437,line,,俺もまたそこに誘われるようにして、逸物を膣口にあてがい、柔らかくなった花弁を押し開く。,"As if invited there as well, I press my member against the entrance of her womanhood and push open her softened petals.",
+438,line,カンナ,「あ、は、ぁ……{1}んっ、あぁぁぁぁっ……」,"""A, ha, ah...{1} nn, aaaaaah...""",
+439,line,,長く、肺から全ての酸素を吐き出すような吐息が漏れる。,"A long breath escapes her, as if emptying all the oxygen from her lungs.",
+440,line,,おそらく痛みは全く感じなかったんだろう。,She probably felt no pain at all.,
+441,line,,カンナの表情から伝わる戸惑いと疑問、何の抵抗もなく受け入れ、締め付ける秘所で伝わる。,"The confusion and doubt in Kanna's expression reach me, and so does the way her secret place accepts me without resistance and clenches.",
+442,line,カンナ,「思っていたのと違う……痛くもなんともない……」,"""It's different from what I expected... It doesn't hurt at all...""",
+443,line,蒼,「個人差があると聞く。難しく考えるな」,"""I hear it varies from person to person. Don't overthink it.""",
+444,line,カンナ,「一生に一度しかない経験なのに……不公平……」,"""It only happens once in a lifetime, and yet... it's unfair...""",
+445,line,,カンナは甘い感覚に身を委ねながらも不満げだ。,"Kanna gives herself up to the sweet sensation, yet looks dissatisfied.",
+446,line,,普通なら逆のことを思うんだろうが、研究者肌の側面があるのかもしれない。,"Normally you'd think the opposite, but maybe she has a researcher's side to her.",
+447,line,カンナ,「でも……うん……この充足感は悪くない……」,"""But... yeah... this sense of fulfillment isn't bad...""",
+448,line,蒼,「俺にはそこまで考える余裕は……ないな」,"""I don't have the leeway to think that much... right now.""",
+449,line,,逸物は人肌まで温められたジェル状の物体にある細く狭い穴を行き来しているようだった。,"My member seemed to move in and out of a narrow, tight hole in a gel-like mass warmed to human body temperature.",
+450,line,,しかも、その度に細かな肉襞で擦られて、逸物の体温が急激に上昇していく。,"And each time, the fine folds rubbed against it, and its temperature rose sharply.",
+451,line,カンナ,「ふぅっ……ふぅ……はっ……」,"""Fuu... fuu... hah...""",
+452,line,,抽送が繰り返され、部屋の中は自然と熱気で包まれていく。,"As the thrusting repeats, the room naturally fills with heat.",
+453,line,蒼,「何を、我慢しているんだ……？」,"""What are you holding back...?""",
+454,line,カンナ,「最初だから、長く続けたい……{1}そ、それに……{2}はっ、{3}それ、に、いいっ……！？」,"""It's the first time, so I want it to last...{1} A-And...{2} hah,{3} that, that's good...!?""",
+455,line,,俺が勢いよく腰を突き入れて、カンナは背中を反らせる。,"I thrust my hips in forcefully, and Kanna arches her back.",
+456,line,カンナ,「あ、あなたの、かんっ……さつ……{1}はっ、楽しい……から……{2}冷静になり、たいっ……」,"""Y-Your, ob...servation...{1} hah, it's fun... so...{2} I want to stay calm...""",
+457,line,蒼,「そこまで冷静には見えない、がな……」,"""You don't look all that calm, though...""",
+458,line,カンナ,「あなた、こそっ……{1}はっ、{2}童貞なのに強がっ、{3}あ、くっ……！{4}あ、また激し、くっ……！」,"""You're one to talk...{1} hah,{2} acting tough even though you're a virgin,{3} ah, ku...!{4} ah, harder again, ku...!""",
+459,line,,まるで逸物が高熱を帯びたように熱く、膣内の中で溶けて、一体化しているようだ。,"It's hot as if my member has a high fever, melting inside her and becoming one with her.",
+460,line,,普段は感情の変化が少ないカンナが乱れていると、我慢なんてどうでもよくなっていく。,"Seeing Kanna, who usually shows so little emotion, so disheveled made holding back seem unimportant.",
+461,line,カンナ,「ん……はぁっ！　はっ！あ、{1}か、{2}考えっ……{3}考えられなくっ……！{4}これっ、{5}これがっ……あぁっ……！」,"""Nn... haa! Hah! A,{1} I,{2} can't...{3} can't think...!{4} This,{5} this is... aah...!""",
+462,line,蒼,「ああ、そうだ……くっ、これがっ……！」,"""Yeah, that's it... ku, this is...!""",
+463,line,カンナ,「そ、そうっ……{1}これがっ……！{2}はっ、はじっ、めてのっ……{3}あ、,"""Y-Yeah...{1} this is...!{2} hah, my fir-first...{3} a,",
+464,continued,カンナ,あぁああっ！」,"""aaaaah!""",
+465,line,カンナ,「い、{1}んっ、{2}くっ、{3}んぅぅ――――……っ！」,"""I,{1} nn,{2} ku,{3} nnnnnn--...!""",
+466,line,,全身が硬直し、張り詰めた糸が切れたように弛緩した。,"Her whole body stiffens, then goes limp as if a taut thread has snapped.",
+467,line,,俺も同時に達して、膣内から逸物を抜く余裕もなく、遺伝子の塊をカンナの奥深くに流し込む。,"I reach my peak at the same time, and with no time to pull out, I pour the mass of genes deep into Kanna.",
+468,line,カンナ,「あ、んん、せい……えき、が……」,"""Ah, nn, se...men...""",
+469,line,,どくん、どくんと……。,"Throb, throb...",
+470,line,,永遠に続くとも思えた射精が終わり、俺はカンナの体にもたれかかる。,"The ejaculation, which seemed it would last forever, ends, and I lean against Kanna's body.",
+471,line,カンナ,「よしよし……」,"""There, there...""",
+472,line,蒼,「……それ、何の意味があるんだ？」,"""...What's that supposed to mean?""",
+473,line,カンナ,「分からない……ただなんとなくしたくなった……」,"""I don't know... I just somehow felt like doing it...""",
 474,line,蒼,「そうか……」,"""I see...""",
-475,line,カンナ,「…………蒼……」,,"FLAG: left in Japanese, review by hand"
-476,line,蒼,「ん？」,,"FLAG: left in Japanese, review by hand"
-477,line,カンナ,「ありがとう……」,,"FLAG: left in Japanese, review by hand"
+475,line,カンナ,「…………蒼……」,"""...Sou...""",
+476,line,蒼,「ん？」,"""Hm?""",
+477,line,カンナ,「ありがとう……」,"""Thank you...""",
 478,line,,夜は更けていく。,The night wears on.,
 479,line,,俺はカンナの言葉を聞いた後、そのまま眠りについた。,"After hearing Kanna's words, I fell asleep just like that.",
 483,line,蒼,「断る」,"""I refuse.""",
@@ -446,7 +446,7 @@
 485,line,蒼,「俺はまだ死ぬつもりもないし、お前を死なせるつもりもない。ただそれだけだ」,"""I don't mean to die yet, and I don't mean to let you die, either. That's all.""",
 486,line,,俺は簡潔に答えて、カンナをベッドから退かせる。,I answer briefly and make Kanna get off the bed.,
 487,line,蒼,「カンナも早く寝ろ。{仮想|ネット}に関しては信頼を置いてるんだからな。寝不足で倒れられると困る」,"""You go to sleep, too, Kanna. When it comes to the net, I'm relying on you. I'd be in trouble if you collapsed from lack of sleep.""",
-488,line,カンナ,「……童貞を捨てるチャンスだったのに」,,"FLAG: left in Japanese, review by hand"
+488,line,カンナ,「……童貞を捨てるチャンスだったのに」,"""...And it was a chance to lose my virginity, too.""",
 489,line,,何か聞こえたが、俺は聞かなかった振りをして目を閉じる。,"I heard something, but I pretend that I didn't and close my eyes.",
 490,line,,まったく……こんな状況で何を言い出すんだか。,Good grief... What is she saying in a situation like this?,
 492,line,,朝が来て、俺たちは再び同じ部屋に連れてこられた。,"Morning came, and we were taken to the same room again.",
@@ -475,7 +475,7 @@
 517,line,直翔,「本来、貴様が息を吐く時間すら府嶽のものなのだ。これまでは見逃されていたが、言動に気をつけてもらおう」,"""By rights, even the time that you take to breathe belongs to Fugaku. It's been overlooked until now, but I'll have you watch what you say and do.""",
 519,line,カンナ,「何を、しているの？」,"""What are you doing?""",
 520,line,,騒動の気配を感じてか、船室にいたカンナが出てきた。,"Maybe she had sensed the disturbance. Kanna, who had been in the cabin, came out.",
-521,line,,直翔は俺から手を離すと、カンナを上から下へ舐め回すように見る。,,"FLAG: left in Japanese, review by hand"
+521,line,,直翔は俺から手を離すと、カンナを上から下へ舐め回すように見る。,"Naoto lets go of me and looks Kanna over from top to bottom, as if licking her with his eyes.",
 522,line,直翔,「貴様にも釘を刺した方がよさそうだな……」,"""It looks like I'd better give you a warning, too...""",
 523,line,,そう言って、直翔はカンナに近づこうとした。,"With those words, Naoto was about to approach Kanna.",
 524,line,直翔,「……何のつもりだ」,"""...What are you up to?""",
@@ -489,7 +489,7 @@
 532,line,蒼,「気にするな。府嶽にも最低限の約束は守ってほしいからな」,"""Don't worry about it. I want Fugaku to keep at least the bare minimum of its promises, too.""",
 533,line,,カンナはいつものように俺と寄り添ったまま、できるだけ壁と近づくように引っ張る。,"Still nestled up to me as always, Kanna pulls me so that she can get as close to the wall as possible.",
 534,line,,外では定番のポジションになりつつあるが、これで安全を確保しているのかは疑問だ。,"This is becoming the standard position outside, but I have my doubts if it keeps her safe.",
-535,line,兵士,「おーおー、今のを見たか？准尉殿が{被造子|ＤＣ}相手に欲情していたぜ」,,"FLAG: left in Japanese, review by hand"
+535,line,兵士,「おーおー、今のを見たか？准尉殿が{被造子|ＤＣ}相手に欲情していたぜ」,"""Oh-- oh--, did you see that? The warrant officer was getting turned on by a Designer's Child.""",
 536,line,兵士,「階級が上がろうが、{下層|ローワー}は{下層|ローワー}ってことだろ。頭の中は汚らしい事しか考えていないんだろうよ」,"""He can rise in the ranks, but a lower's a lower, right? There's probably nothing but dirty things in his head.""",
 537,line,兵士,「あんな奴が俺らの上官なんて世も末だ。とっとと任務を終えて、配置換えを申請したいぜ」,"""It's the end of the world when a guy like that is our superior. I wanna finish the mission and put in for a transfer already.""",
 538,line,,直翔はここでも府嶽の兵士に毛嫌いされているようだ。,"Fugaku's soldiers seem to detest Naoto here, too.",

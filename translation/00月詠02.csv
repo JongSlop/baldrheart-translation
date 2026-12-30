@@ -15,7 +15,7 @@
 22,line,ユーリ,「ねえ、あたしの話を聞いてるの！？」,"""Hey, are you even listening to me!?""",
 24,line,蒼,「ああ、すまんすまん。……で、なんだったっけ？」,"""Oh, sorry, sorry. ...So, what was it again?""",
 25,line,ユーリ,「はぁっ……、もういいよっ。{1}{2}……で、これからどうするの？」,"""Haah... Never mind.{1}{2} ...So, what are we doing now?""",
-26,line,ユーリ,「兄貴の家まで遠いようなら、ホテルか何かでしっぽりと休んでいきたいんだけどぉ……？」,,"FLAG: left in Japanese, review by hand"
+26,line,ユーリ,「兄貴の家まで遠いようなら、ホテルか何かでしっぽりと休んでいきたいんだけどぉ……？」,"""If your place is far, aniki, I'd like to rest nice and cozy at a hotel or somewhere...""",
 28,line,蒼,「あいにく、家まではそんなに遠くない。だから頑張って……」,"""Unfortunately, it's not that far to my house. So hang in there and...""",
 30,line,船員,「ちょっと待った！,"""Hold it right there!",
 31,continued,船員,姉ちゃん、まさかタダ乗りしようってわけじゃないよな！？」,"Lady, you're not trying to ride for free, are you!?""",

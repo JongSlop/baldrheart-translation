@@ -9,7 +9,7 @@
 13,line,蒼,「いや、明らかに怒ってるだろう……」,"""No, you're clearly angry...""",
 14,line,,そもそも、口ではどうもしないと言いながら、まったく不機嫌を隠す素振りがない。,"To begin with, she says that nothing's wrong, but she doesn't show any sign of hiding her bad mood at all.",
 15,line,,心の中で首を傾げていると、茉緒は焦れたように言った。,"As I was puzzling over it in my mind, Mao spoke up impatiently.",
-16,line,茉緒,「人の初めてを奪った日に、よくもまあ、別の女の子の夢なんか見られるわね？」,,"FLAG: left in Japanese, review by hand"
+16,line,茉緒,「人の初めてを奪った日に、よくもまあ、別の女の子の夢なんか見られるわね？」,"""On the very day you took a girl's first time, you have the nerve to dream about another girl?""",
 17,line,蒼,「ああ……なるほど」,"""Ah... I see.""",
 18,line,,その言葉で、ようやく悟る。寝言かなにかで、あいつの名前を口にしてしまったのだろう。,"At those words, I finally understand. I must have said her name in my sleep or something.",
 19,line,蒼,「そうだな……夢を、見ていたんだ。死んだ、幼馴染の」,"""That's right... I was having a dream. About my childhood friend, who died.""",
@@ -55,11 +55,11 @@
 61,line,茉緒,「け、結婚……！？」,"""M-Married...!?""",
 62,line,蒼,「ああ、責任は取るつもりだ」,"""Yeah, I mean to take responsibility.""",
 63,line,茉緒,「責任って……」,"""Responsibility...""",
-64,line,,茉緒の顔が、みるみる赤くなる。昨晩のことを思い出しているのかもしれない。,,"FLAG: left in Japanese, review by hand"
+64,line,,茉緒の顔が、みるみる赤くなる。昨晩のことを思い出しているのかもしれない。,Mao's face turns redder and redder. Maybe she's remembering last night.,
 65,line,茉緒,「で、でもその、まだ私たち学生なのに……」,"""B-But, um, we're still students...""",
-66,line,蒼,「学生だけど、ただの学友じゃ済まされない関係になったからな、昨日」,,"FLAG: left in Japanese, review by hand"
-67,line,茉緒,「昨日……ぁ、うぅ……」,,"FLAG: left in Japanese, review by hand"
-68,line,蒼,「少なくとも俺は、その覚悟も無しに手は出さない」,,"FLAG: left in Japanese, review by hand"
+66,line,蒼,「学生だけど、ただの学友じゃ済まされない関係になったからな、昨日」,"""We're students, but as of yesterday, we're not just schoolmates anymore.""",
+67,line,茉緒,「昨日……ぁ、うぅ……」,"""Yesterday... ah, uuh...""",
+68,line,蒼,「少なくとも俺は、その覚悟も無しに手は出さない」,"""At least I don't lay a hand on someone without that resolve.""",
 69,line,,はっきりと伝えると、茉緒はますます赤くなった。,"When I told her that plainly, Mao turned even redder.",
 70,line,,このまま倒れてしまうんじゃないかと思った時、突然、茉緒が叫んだ。,"Just when I was wondering if she was going to collapse, Mao suddenly shouted:",
 71,line,茉緒,「う～……,"""Uuh~...",
@@ -90,15 +90,15 @@
 98,line,凪,《今から司令塔に来て頂戴。二人と話し合いたい事がありますから》,《Please come to the control tower now. There is something that I want to discuss with the two of you.》,
 100,line,,早朝の作戦室に顔を出すと、凪と親父が俺たちを待っていた。,"When we showed up in the operations room early in the morning, Nagi and my old man were waiting for us.",
 101,line,,もしかして徹夜だったのだろうか。凪の目元には、寝不足のサインが浮かんでいた。,Had they stayed up all night? There were signs of lack of sleep around Nagi's eyes.,
-102,line,凪,「お楽しみの所、悪かったわね」,,"FLAG: left in Japanese, review by hand"
-103,line,蒼,「いや、別にお楽しみって訳じゃ……」,,"FLAG: left in Japanese, review by hand"
+102,line,凪,「お楽しみの所、悪かったわね」,"""Sorry for interrupting your fun.""",
+103,line,蒼,「いや、別にお楽しみって訳じゃ……」,"""No, it's not like we were having fun or anything...""",
 104,line,茉緒,「そ、それよりっ！早朝から呼び出しだなんていったい、何があったの？」,"""N-Never mind that! What on earth happened for you to call us here so early in the morning?""",
 105,line,凪,「雄大の取り調べが一段落したので、あなたたちにも、わかった事を伝えておこうと思って」,"""Yuudai's interrogation has reached a stopping point, so I thought that I would tell you what we have learned, too.""",
 107,line,ヴィルヘルム,「こんな時間にすまんな。姫様の空き時間が今ぐらいしかなくてな」,"""Sorry that it's at an hour like this. The princess is hardly free at any other time.""",
 108,line,,会議室の片隅では、月詠が席に突っ伏していた。,"In a corner of the conference room, Tsukuyomi was slumped over her desk.",
 109,line,凪,「彼女は寝ているわけではありません。万が一に備えて、{仮想|ネット}から警護してもらっています」,"""She is not asleep. I am having her guard us from the net, just in case.""",
 110,line,蒼,《そうだったか。月詠、お前にこっちを任せてしまって悪かったな》,"《So that's it. Tsukuyomi, sorry for leaving things here to you.》",
-112,line,月詠,《いいのですよ。その顔からすれば、蒼様も思いを遂げられたようで、骨を折った甲斐があったというものです》,,"FLAG: left in Japanese, review by hand"
+112,line,月詠,《いいのですよ。その顔からすれば、蒼様も思いを遂げられたようで、骨を折った甲斐があったというものです》,"《It's all right. Judging by your face, it seems Sou-sama got what he wanted, so my efforts were worth it》",
 113,line,,月詠が邪気無く微笑んで、俺は急いで表情を引き締めた。……そんなに緩んでいただろうか？,"Tsukuyomi smiles innocently, and I hurriedly straightened my face. ...Had I been grinning that much?",
 114,line,茉緒,「姫も大変ね……。目の下にクマができちゃっているわよ？」,"""You have it hard, too, princess... You've got dark circles under your eyes, you know?""",
 115,line,凪,「でも、おかげで光明が見えたわ。交渉は難航しているけど、おそらく、戦争はこれで終わらせられそうだわ」,"""But thanks to that, I can see a ray of hope. The negotiations are difficult, but we will probably be able to end the war with this.""",
@@ -187,7 +187,7 @@
 208,line,蒼,「両親に何を話したいんだ？」,"""What do you want to talk to your parents about?""",
 209,line,茉緒,「勿論、婚約者ができた報告よ。蒼にはきっちりと挨拶して貰うわよ」,"""I want to tell them that I have a fiancé, of course. I'll have you greet them properly, Sou.""",
 210,line,蒼,「げ」,"""Urk.""",
-211,line,茉緒,「『げ』って何よ？人の大切なものを奪っておいて、このまま逃げようとか思っていないでしょうね？」,,"FLAG: left in Japanese, review by hand"
+211,line,茉緒,「『げ』って何よ？人の大切なものを奪っておいて、このまま逃げようとか思っていないでしょうね？」,"""'Urk'? What do you mean by that? After taking something so precious from me, you're not thinking of running away now, are you?""",
 212,line,蒼,「まさか！ただ、ちょっと心の準備をさせてくれ、せめて三十分だけでいいから」,"""No way! Just let me prepare myself a little, even if it's only for thirty minutes.""",
 213,line,茉緒,「ごめん、冗談よ。不安でたまらなくて、ついつい……ね」,"""Sorry, I was joking. I'm so anxious that I can't stand it, so I just... you know.""",
 214,line,,よくみれば、茉緒の額に冷や汗が滲んでいた。,"When I looked closely, there was cold sweat on Mao's forehead.",
@@ -309,16 +309,16 @@
 340,line,蒼,〔ま、妖精が助けたのなら、少なくとも、邪悪な人間じゃないか……〕,"〔Well, if the Fairy saved her, then at least she isn't an evil person...〕",
 341,line,フレイア,「仲むつまじく{秘話|チャント}か？仲がいいのは結構だが、そろそろ、気を引き締めてくれ」,"""Sending each other chants like lovebirds? It's great that you get along, but it's about time you pulled yourselves together.""",
 342,line,茉緒,「別に緩めてなんかいませんっ」,"""We're not being careless!""",
-343,line,フレイア,「本人にそのつもりがなくても、女になったばかりならそうなるのさ」,,"FLAG: left in Japanese, review by hand"
-344,line,茉緒,「お、女……！？」,,"FLAG: left in Japanese, review by hand"
+343,line,フレイア,「本人にそのつもりがなくても、女になったばかりならそうなるのさ」,"""Even if she doesn't intend it, once she's just become a woman, that's what happens.""",
+344,line,茉緒,「お、女……！？」,"""A... woman...!?""",
 345,line,フレイア,「前から怪しかったが、距離感が微妙に変わっている上に親に挨拶までしている」,"""I'd thought you were suspicious for a while, but the distance between you has subtly changed, and on top of that, you even greeted the parents.""",
-346,line,フレイア,「その辺からの推測なんだが、違ったか？」,,"FLAG: left in Japanese, review by hand"
-347,line,茉緒,「あ、当たり前でしょう！いい加減なことを言わないでください！」,,"FLAG: left in Japanese, review by hand"
-348,line,,茉緒は照れながら、半ば反射的に否定する。しかし、視線がはっきりと揺らいでいた。,,"FLAG: left in Japanese, review by hand"
+346,line,フレイア,「その辺からの推測なんだが、違ったか？」,"""That's what I guessed from all that. Was I wrong?""",
+347,line,茉緒,「あ、当たり前でしょう！いい加減なことを言わないでください！」,"""O-Of course! Don't make such careless remarks!""",
+348,line,,茉緒は照れながら、半ば反射的に否定する。しかし、視線がはっきりと揺らいでいた。,Mao denies it half-reflexively while blushing. But her gaze was clearly wavering.,
 349,line,フレイア,「なんだ、勘違いか。だったら問題ないな」,"""Oh, so I was mistaken. Then there's no problem.""",
 350,line,茉緒,「え……」,"""Huh...""",
-351,line,フレイア,「伍長、後で少し休憩に付き合ってくれ。なに、二時間ほどで構わない」,,"FLAG: left in Japanese, review by hand"
-352,line,,休憩へのお誘い。その意味を考えて、茉緒の顔色が別の意味で赤くなっていく。,,"FLAG: left in Japanese, review by hand"
+351,line,フレイア,「伍長、後で少し休憩に付き合ってくれ。なに、二時間ほどで構わない」,"""Corporal, keep me company for a little break later. Don't worry, two hours or so will do.""",
+352,line,,休憩へのお誘い。その意味を考えて、茉緒の顔色が別の意味で赤くなっていく。,"An invitation to take a break. Thinking about what that meant, Mao's face turned red for another reason.",
 353,line,茉緒,「な、な、な……」,"""Wha... Wha... Wha...""",
 354,line,フレイア,「くくっ……」,"""Heheh...""",
 355,line,蒼,「茉緒……頼むから、落ち着いてくれ。そうやって反応するから、からかわれるんだ」,"""Mao... Please, calm down. She teases you because you react like that.""",

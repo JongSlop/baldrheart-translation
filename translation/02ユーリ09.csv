@@ -17,187 +17,187 @@
 22,line,,しかし、さすがにそこまで負担はかけられないし、ユーリの人生を縛るわけにはいかない……。,"But I really can't burden her that much, and I can't tie down Yuri's life...",
 23,line,ユーリ,「兄貴、ストップ。またふらついたよ。今度は石につまずいたわけじゃないでしょ」,"""Aniki, stop. You staggered again. You didn't trip over a stone this time, did you?""",
 24,line,蒼,「……素直に休んだ方がよさそうだな」,"""...I guess I'd better be obedient and rest.""",
-25,line,,自壊キーのせいなのか、疲労が溜まりやすくなっている気はする。,,"FLAG: left in Japanese, review by hand"
-26,line,ユーリ,「ねえ兄貴、血を分けるって言ったけど、実はもっと簡単な方法もあるんだよ？」,,"FLAG: left in Japanese, review by hand"
-27,line,蒼,「その話は初耳だな。じゃあ、なんで輸血なんて方法を使ったんだ？」,,"FLAG: left in Japanese, review by hand"
-28,line,ユーリ,「所詮、応急処置的な効果しかないからね。{1}{2}でも、毎日少しずつでも続ければ、それなりに進行を遅らせられるはずだよ」,,"FLAG: left in Japanese, review by hand"
-29,line,蒼,「今の状況では最適だな。何なんだ、その方法ってのは？」,,"FLAG: left in Japanese, review by hand"
-30,line,ユーリ,「んー……」,,"FLAG: left in Japanese, review by hand"
-31,line,,ユーリが口を尖らせて、顔を突き出してくる。,,"FLAG: left in Japanese, review by hand"
+25,line,,自壊キーのせいなのか、疲労が溜まりやすくなっている気はする。,"Maybe it's because of the self-destruction key, but I feel like I tire more easily now.",
+26,line,ユーリ,「ねえ兄貴、血を分けるって言ったけど、実はもっと簡単な方法もあるんだよ？」,"""Hey, aniki, I said I'd share my blood, but actually there's a much simpler way, you know?""",
+27,line,蒼,「その話は初耳だな。じゃあ、なんで輸血なんて方法を使ったんだ？」,"""This is the first I've heard of that. Then why did you use something like a transfusion?""",
+28,line,ユーリ,「所詮、応急処置的な効果しかないからね。{1}{2}でも、毎日少しずつでも続ければ、それなりに進行を遅らせられるはずだよ」,"""It's only an emergency measure, after all.{1}{2} But if we keep it up a little every day, it should slow the progression somewhat.""",
+29,line,蒼,「今の状況では最適だな。何なんだ、その方法ってのは？」,"""That's optimal for the current situation. What is it, that method?""",
+30,line,ユーリ,「んー……」,"""Hmm...""",
+31,line,,ユーリが口を尖らせて、顔を突き出してくる。,Yuri pouts and pushes her face toward me.,
 32,line,蒼,「ユーリ……」,"""Yuri...""",
-33,line,ユーリ,「何、呆れてるのさ。あたしは真面目だって。自壊キーを無効化する酵素は、あたしの体液に含まれているんだよ？」,,"FLAG: left in Japanese, review by hand"
-34,line,蒼,「それで……キスなのか？」,,"FLAG: left in Japanese, review by hand"
-35,line,ユーリ,「お手軽でしょ？{1}{2}あれ、まさかいやらしいこと考えてるんじゃないよね？これはあくまでも治療行為だよ」,,"FLAG: left in Japanese, review by hand"
-36,line,蒼,「それはそうかもしれないが……」,,"FLAG: left in Japanese, review by hand"
-37,line,,この胸のモヤモヤは何だろうか？俺はともかく、ユーリはそれでいいのか？,,"FLAG: left in Japanese, review by hand"
-38,line,ユーリ,「で、どっちからする？兄貴が緊張するって言うのなら、あたしがしてあげてもいいけど？」,,"FLAG: left in Japanese, review by hand"
-39,line,蒼,「その前に確認したい。本当に効果があるんだよな？」,,"FLAG: left in Japanese, review by hand"
-40,line,ユーリ,「まだそんな事を聞くんだ。空気が読めない男は嫌われちゃうよ」,,"FLAG: left in Japanese, review by hand"
-42,line,,ユーリはつま先を立て、唇がかする程度に口付けした。,,"FLAG: left in Japanese, review by hand"
-43,line,,まるで挨拶するような気楽さに不意を突かれてしまう。,,"FLAG: left in Japanese, review by hand"
-44,line,ユーリ,「小難しい事を考えるのはやめたら？あたしと兄貴の間には何もないんだからさ」,,"FLAG: left in Japanese, review by hand"
-45,line,,ユーリの言葉が胸の奥で引っかかる。,,"FLAG: left in Japanese, review by hand"
-46,line,,だが、今の俺には理由が分からなくて、ただ頷くしかなかった。,,"FLAG: left in Japanese, review by hand"
-47,line,ユーリ,「ちゅっ……んっ……」,,"FLAG: left in Japanese, review by hand"
-48,line,,ユーリは軽いノリでキスしてきた。,,"FLAG: left in Japanese, review by hand"
-49,line,ユーリ,「もしかして、キス程度で緊張してるの？」,,"FLAG: left in Japanese, review by hand"
-50,line,蒼,「そこまで子供じゃない。不意を突かれただけだ」,,"FLAG: left in Japanese, review by hand"
-51,line,ユーリ,「だったら楽しみなよ。女のリードの仕方が分からないのならあたしがレクチャーしてあげるから、さ」,,"FLAG: left in Japanese, review by hand"
-52,line,,ユーリはキスをせがむように、ツンと唇を尖らせて待つ。,,"FLAG: left in Japanese, review by hand"
-53,line,ユーリ,「ほらほら、童貞の兄貴にはいい練習になるんじゃない？」,,"FLAG: left in Japanese, review by hand"
-54,line,,胸の奥には割り切れない思いはあるが、ここまで挑発されては引き下がれない。,,"FLAG: left in Japanese, review by hand"
-55,line,,ただの治療行為だと頭を切り換えて、俺は唇を重ねた。,,"FLAG: left in Japanese, review by hand"
-57,line,ユーリ,「ん、兄貴……んんっ……」,,"FLAG: left in Japanese, review by hand"
-58,line,,唇から体液を得るには、その奥まで進まないといけない。,,"FLAG: left in Japanese, review by hand"
-59,line,,俺が口内に舌を差し入れようとすると、ユーリの歯がシャットアウトしてくる。,,"FLAG: left in Japanese, review by hand"
-60,line,ユーリ,「がっつきすぎだってば……そんなんじゃ好きな女も逃げちゃうよ……」,,"FLAG: left in Japanese, review by hand"
-61,line,蒼,「これは治療行為なんだろ？」,,"FLAG: left in Japanese, review by hand"
-62,line,ユーリ,「野暮な事は言わない……兄貴は据え膳すら食べないせいでいつまで経っても卒業できないんだから……」,,"FLAG: left in Japanese, review by hand"
-63,line,蒼,「ったく、余計なお世話だ……」,,"FLAG: left in Japanese, review by hand"
-64,line,,どうやらキスで合格点が取れないと、体液を摂取させてくれないらしい。,,"FLAG: left in Japanese, review by hand"
-65,line,,俺は訓練学校での勝負事を思い出しながら、その挑戦を受ける。,,"FLAG: left in Japanese, review by hand"
-66,line,ユーリ,「ちゅっ……んっ、んぁ……」,,"FLAG: left in Japanese, review by hand"
-67,line,,俺はユーリと密着し、隙間ができないように唇を重ねる。,,"FLAG: left in Japanese, review by hand"
-68,line,ユーリ,「んふっ……ん……んっ……」,,"FLAG: left in Japanese, review by hand"
-69,line,,口が塞がれては呼吸しづらくなって、固く閉じた扉も緩むはずだ。,,"FLAG: left in Japanese, review by hand"
-70,line,,俺の意図に気づいてか、ユーリは挑発的な笑みを浮かべた。,,"FLAG: left in Japanese, review by hand"
-71,line,ユーリ,「ぷあっ……はぁぁぁ……」,,"FLAG: left in Japanese, review by hand"
-72,line,,ほんの少しだけ歯に隙間が生まれる。,,"FLAG: left in Japanese, review by hand"
-73,line,,そこから舌を差し入れようとするが、ユーリの舌で逆に遮られてしまう。,,"FLAG: left in Japanese, review by hand"
-74,line,ユーリ,「兄貴ってわかりやすいよね……耐久レースより、こっちの方が楽しいよ……」,,"FLAG: left in Japanese, review by hand"
-75,line,,そう言って、舌先でツンとこちらを突っつく。,,"FLAG: left in Japanese, review by hand"
-76,line,ユーリ,「シュミクラム戦と同じ要領で、あたしの守りを破ってみなよ……」,,"FLAG: left in Japanese, review by hand"
-77,line,蒼,「俺の経験が浅いからって、余裕を見てたら痛い目を見るぞ」,,"FLAG: left in Japanese, review by hand"
-78,line,ユーリ,「そうそう。兄貴はそれぐらい強気な方がいいんだよ」,,"FLAG: left in Japanese, review by hand"
-79,line,,俺達はさっきと同じように唇を密着させて、口内での攻防を再開する。,,"FLAG: left in Japanese, review by hand"
-80,line,ユーリ,「ちゅっ……んぁっ、残念……力尽くじゃ、あたしは……んっ、んふっ……」,,"FLAG: left in Japanese, review by hand"
-81,line,,ユーリのガードは固く、隙間はきっちりと塞がれていた。,,"FLAG: left in Japanese, review by hand"
-82,line,,強引に突き入れようとすると、舌が蛇のように絡みついてそのまま押し戻されてしまう。,,"FLAG: left in Japanese, review by hand"
-83,line,ユーリ,「ぷぁっ、はっ……こうするんだよ、兄貴……」,,"FLAG: left in Japanese, review by hand"
-84,line,,かすかな隙間を掻き分けるようにして、ユーリの舌が俺の口内に入り込んだ。,,"FLAG: left in Japanese, review by hand"
-85,line,,遮る間もなく奥まで差し込まれて、粘膜が擦られる度、背筋がゾクゾクしてしまう。,,"FLAG: left in Japanese, review by hand"
-86,line,蒼,「ゆ、ユーリ……ちょっと待てって……」,,"FLAG: left in Japanese, review by hand"
-87,line,ユーリ,「やだ、待たないよ……今の顔、ん……可愛いし……」,,"FLAG: left in Japanese, review by hand"
-88,line,,俺の言葉も聞かず、ユーリは小悪魔のような表情で口内を蹂躙してくる。,,"FLAG: left in Japanese, review by hand"
-89,line,,舌を通して体液も伝わって、心なしか倦怠感もなくなってきた。,,"FLAG: left in Japanese, review by hand"
-90,line,ユーリ,「ちゅぅ……ん、んふっ……ぷは……ぁ……」,,"FLAG: left in Japanese, review by hand"
-91,line,,高ぶった感情を静めるためか、ユーリが顔を離した。,,"FLAG: left in Japanese, review by hand"
-92,line,,唇の間で唾液が長い糸を引き、湿り気を帯びた吐息に混じって、つぅーと地面に垂れていく。,,"FLAG: left in Japanese, review by hand"
-93,line,蒼,「はぁ……はっ……」,,"FLAG: left in Japanese, review by hand"
-94,line,,上気した顔が艶やかで、俺の瞳は吸い込まれていた。,,"FLAG: left in Japanese, review by hand"
-95,line,,今までそういう対象で見ていなかったのに目を離せず、より深く繋がりたいと思ってしまう。,,"FLAG: left in Japanese, review by hand"
-96,line,ユーリ,「男ならこれぐらいやらなくちゃね。{1}でも、兄貴には難しい注文……{2}ん、んんっ……！？」,,"FLAG: left in Japanese, review by hand"
-98,line,,悪ふざけをやめるつもりだったんだろうが、俺がその前にユーリの唇を塞いだ。,,"FLAG: left in Japanese, review by hand"
-99,line,,木の幹に押し付けるような体勢になって、今までよりも力強く貪る。,,"FLAG: left in Japanese, review by hand"
-100,line,ユーリ,「ぷぁっ、ちょっ……待っ……！ん、んんっ……んっ……！」,,"FLAG: left in Japanese, review by hand"
-101,line,,予想外の行動に動揺しているのか、ユーリは防戦一方になっていた。,,"FLAG: left in Japanese, review by hand"
-102,line,,最初こそ引き離そうとしていたが、徐々にその力が抜けていく。,,"FLAG: left in Japanese, review by hand"
-103,line,ユーリ,「んっ、ぷぁ……はっ……んふっ……！」,,"FLAG: left in Japanese, review by hand"
-104,line,,最初は遊びの延長のような軽いノリだったが、目的と手段が入れ替わっている。,,"FLAG: left in Japanese, review by hand"
-105,line,,俺もユーリもそのことには気づいていたけど、もはや止まらない。,,"FLAG: left in Japanese, review by hand"
-107,line,,俺はユーリを木にもたれかからせたまま、上着の裾をめくりあげて胸を露出させた。,,"FLAG: left in Japanese, review by hand"
-109,line,ユーリ,「こ、ここまでしてくるなんて……兄貴の事を侮ってたかも……」,,"FLAG: left in Japanese, review by hand"
-110,line,,ユーリが何かを呟くが、俺の耳には届かない。,,"FLAG: left in Japanese, review by hand"
-111,line,蒼,「今にもこぼれ落ちそうだな……」,,"FLAG: left in Japanese, review by hand"
-112,line,ユーリ,「……何言ってんのさ……今まで何度も見てるくせに……」,,"FLAG: left in Japanese, review by hand"
-113,line,,何か言いたげな表情をよそに、俺は手のひらで包み込むように触れる。,,"FLAG: left in Japanese, review by hand"
-114,line,ユーリ,「ふあぁっ……！」,,"FLAG: left in Japanese, review by hand"
-115,line,,びくりと、ユーリの体が震える。,,"FLAG: left in Japanese, review by hand"
-116,line,,発情はしていないが、この行為に対して体が反応しているのかもしれない。,,"FLAG: left in Japanese, review by hand"
-117,line,ユーリ,「そ、そんなに触らない方がいいよ……今汗でべとべとしてるからさ……」,,"FLAG: left in Japanese, review by hand"
-118,line,蒼,「へえ、ユーリでもそんなことを気にするのか」,,"FLAG: left in Japanese, review by hand"
-119,line,ユーリ,「デリカシーがないよ……あたしだって、こんな時ぐらいっ……{1}あっ……」,,"FLAG: left in Japanese, review by hand"
-120,line,,ユーリの乳房はつきたての餅のように柔らかく、なおかつ熱を帯びていた。,,"FLAG: left in Japanese, review by hand"
-121,line,,両手で包むように揉めば揉むほど弾力が生まれて、溶けそうなほどに熱くなる。,,"FLAG: left in Japanese, review by hand"
-122,line,ユーリ,「あはっ……あ、んふっ……っ……！」,,"FLAG: left in Japanese, review by hand"
-123,line,,最初は目立たなかった乳首が押し出されるように勃って、綺麗な桜色を見せてくれた。,,"FLAG: left in Japanese, review by hand"
-124,line,,俺が指の腹で擦るように動かすと、より大きく固くなる。,,"FLAG: left in Japanese, review by hand"
-125,line,ユーリ,「はぁ……はっ、ん、いっ……！あ、ま、待って……んっ、あぁっ……！」,,"FLAG: left in Japanese, review by hand"
-126,line,,ユーリは喘ぎ声を堪えるように下唇を噛み、俺を制止する。,,"FLAG: left in Japanese, review by hand"
-127,line,ユーリ,「せっかち過ぎ、だってば……そんな風にがっついたら、女の子に嫌われるよ……」,,"FLAG: left in Japanese, review by hand"
-128,line,蒼,「未経験の俺に無茶を言うなって……ユーリも同じ気持ちなのか？」,,"FLAG: left in Japanese, review by hand"
-129,line,ユーリ,「あたしの事なんてどうでもいいって……この体は何されても滾っちゃうしさ……」,,"FLAG: left in Japanese, review by hand"
-130,line,ユーリ,「でも、筋はいいと思うよ……最初はただの治療だったのに、こうやって男を見せてくれたんだから……」,,"FLAG: left in Japanese, review by hand"
-131,line,,及び腰になりながらも、俺の行為を受け入れている。,,"FLAG: left in Japanese, review by hand"
-132,line,,どういう意図があるのか考えていると、体の一部分が汗以外で湿っている事に気づいた。,,"FLAG: left in Japanese, review by hand"
-133,line,ユーリ,「はぁ……ぁ……ん、ふぅ……」,,"FLAG: left in Japanese, review by hand"
-134,line,,ユーリは全身を上気させて、とろんとした目で虚空を見つめていた。,,"FLAG: left in Japanese, review by hand"
-135,line,,俺はその状態から解放しようと手を添えて、別の体勢に導いていく。,,"FLAG: left in Japanese, review by hand"
-136,line,ユーリ,「な、何をするつもり……？」,,"FLAG: left in Japanese, review by hand"
-137,line,,ユーリは足に力が入りにくくなっていたのか、両手で木に抱き付いていた。,,"FLAG: left in Japanese, review by hand"
-138,line,,染み付きの下着が露わになっているせいか、普段は見せない恥じらいが見え隠れする。,,"FLAG: left in Japanese, review by hand"
-139,line,ユーリ,「んっ！　は、あぁあああっ……ぁ……」,,"FLAG: left in Japanese, review by hand"
-140,line,,俺が染みの中心を指先で押してみると、たいした抵抗もなく沈み込んだ。,,"FLAG: left in Japanese, review by hand"
-141,line,,関節まで押し込んだところで何か柔らかいものが包み込み、それ以上先まで進ませまいとする。,,"FLAG: left in Japanese, review by hand"
-142,line,蒼,「こんなに濡れてちゃ、穿いているのもつらそうだ」,,"FLAG: left in Japanese, review by hand"
-143,line,ユーリ,「あ、兄貴がいけないんだよ……最初は応急処置するだけだったのに……」,,"FLAG: left in Japanese, review by hand"
-144,line,蒼,「おかしいな。俺には誰かさんが挑発した記憶があるぞ」,,"FLAG: left in Japanese, review by hand"
-145,line,ユーリ,「そ、そりゃそうだけどさ……予想以上に踏み込んでくる、{1}かっ……{2}あぁっ……！」,,"FLAG: left in Japanese, review by hand"
-146,line,,本当はキスしている内に我慢できなくなったのだが、そこまで言葉にできない。,,"FLAG: left in Japanese, review by hand"
-147,line,,俺は下着越しに分かる双丘の間に指を当てて、上下に動かしていく。,,"FLAG: left in Japanese, review by hand"
-148,line,ユーリ,「せめて、言い終わるまで待ってってば……{1}せっかちなのは、{2}きらっ、{3}んっ、,,"FLAG: left in Japanese, review by hand"
-149,continued,ユーリ,あぁっ……！」,,"FLAG: left in Japanese, review by hand"
-150,line,蒼,「嫌われるんだろ？でも、今は止められそうにない」,,"FLAG: left in Japanese, review by hand"
-151,line,,誰よりも頼りになる戦友が女の部分をさらけ出し、今こうして艶めかしい姿を見せている。,,"FLAG: left in Japanese, review by hand"
-152,line,,俺もまた、普段なら受け流している言葉を真に受けて、布越しに秘所を愛撫していた。,,"FLAG: left in Japanese, review by hand"
-153,line,ユーリ,「ひゃっ、くぅっ……！そこっ、ひ、引っ掻いちゃダメだって……一番敏感なんだからっ、ん、んんっ……！」,,"FLAG: left in Japanese, review by hand"
-154,line,蒼,「じゃあ、こんな感じでいいか？」,,"FLAG: left in Japanese, review by hand"
-155,line,,この手の行為に慣れていないせいか、勝手が分からない。,,"FLAG: left in Japanese, review by hand"
-156,line,,俺はユーリの反応で力加減を調整しながら、秘所がどんな形をしているか確かめるようになぞる。,,"FLAG: left in Japanese, review by hand"
-157,line,ユーリ,「ん、んんっ……そんな感じっ……あっ、さっきよりも上手くなってる……！」,,"FLAG: left in Japanese, review by hand"
-158,line,,ぐちゅっ……ぐちゅっ……！,,"FLAG: left in Japanese, review by hand"
-159,line,ユーリ,「あぁっ！　はぁっ、はっ……ひぅんっ……！」,,"FLAG: left in Japanese, review by hand"
-160,line,,愛撫を続ける内、ユーリは快感を高めていた。,,"FLAG: left in Japanese, review by hand"
-161,line,,水気を含んだ音が大きくなる度、喘ぎ声には余裕が消えて、より甲高くなる。,,"FLAG: left in Japanese, review by hand"
-162,line,ユーリ,「あ、兄貴っ……んっ、兄貴ぃ……！そ、それっ！　それ以上されたらっ……！」,,"FLAG: left in Japanese, review by hand"
-163,line,,下着では吸いきれなくなった愛液は太股を伝い、ぽたぽたと足下の草花を濡らしていた。,,"FLAG: left in Japanese, review by hand"
-164,line,,手のひらで愛液を吸収しているおかげか、俺の体はより調子が良くなっていく。,,"FLAG: left in Japanese, review by hand"
-165,line,蒼,「心配しなくても、ここから体液を吸収してる。ユーリはそのまま感じてればいい」,,"FLAG: left in Japanese, review by hand"
-166,line,ユーリ,「で、でもっ……あたし、でもっ……！」,,"FLAG: left in Japanese, review by hand"
-167,line,,ユーリは迫り来る波に戸惑いながら、逆らう術もなく、為すがままに流されていた。,,"FLAG: left in Japanese, review by hand"
-168,line,ユーリ,「あ、あたしっ！　兄貴っ、兄貴にっ……！こんなことしちゃっ……あっ、んんんっ……！」,,"FLAG: left in Japanese, review by hand"
-169,line,,全身が反り返るように張っていき、最後に俺の爪先が秘丘に隠された突起物に当たる。,,"FLAG: left in Japanese, review by hand"
-170,line,ユーリ,「んんっ！,,"FLAG: left in Japanese, review by hand"
-171,continued,ユーリ,"　くっ、{1}んんぅぅ――――っ！！」",,"FLAG: left in Japanese, review by hand"
-172,line,,絶頂の声が森に響き渡る。,,"FLAG: left in Japanese, review by hand"
-173,line,,ユーリは小刻みに震えながら両手で自分を支え、地面に崩れ落ちないようにした。,,"FLAG: left in Japanese, review by hand"
-174,line,ユーリ,「ん、はぁっ……！　はっ、はっ……あに……きので……あ、あたっ……し……」,,"FLAG: left in Japanese, review by hand"
-175,line,,いつもの余裕はどこかに消えて、ただ自分を取り戻す事に精一杯のようだ。,,"FLAG: left in Japanese, review by hand"
-176,line,,俺は愛液で透けた下着を食い入るように見た後、ゆっくりとずり下ろしていく。,,"FLAG: left in Japanese, review by hand"
-177,line,,隠すものがなくなって、ユーリの秘丘は露わになる。,,"FLAG: left in Japanese, review by hand"
-178,line,ユーリ,「あっ……」,,"FLAG: left in Japanese, review by hand"
-179,line,,愛液は白く濁り、とろりと粘り気が生まれていた。,,"FLAG: left in Japanese, review by hand"
-180,line,,秘丘の間にある小さな穴が、いやらしくひくつく度に漏れていく。,,"FLAG: left in Japanese, review by hand"
-181,line,,その穴が何のために存在しているのか想像し、俺は興奮が収まらなくなる。,,"FLAG: left in Japanese, review by hand"
-182,line,ユーリ,「兄貴が、したいのならいいよ……」,,"FLAG: left in Japanese, review by hand"
-183,line,,ユーリはこれからする行為を正当化し、促す。,,"FLAG: left in Japanese, review by hand"
-184,line,,俺は誘われるように逸物を取り出すが、その途中である事に気づく。,,"FLAG: left in Japanese, review by hand"
-185,line,ユーリ,「………」,,"FLAG: left in Japanese, review by hand"
-186,line,,ユーリの体が小刻みに震え、固くなっている。,,"FLAG: left in Japanese, review by hand"
-187,line,,まるで怯えているような状態に疑問を抱き、今までの出来事からある事を察する。,,"FLAG: left in Japanese, review by hand"
-188,line,蒼,「まさか……初めてなのか？」,,"FLAG: left in Japanese, review by hand"
-189,line,ユーリ,「………」,,"FLAG: left in Japanese, review by hand"
-190,line,,沈黙は何よりも雄弁な肯定になる。,,"FLAG: left in Japanese, review by hand"
-191,line,,俺は自分がしようとしていた事に気づいて、高ぶっていた感情が一気に静まっていく。,,"FLAG: left in Japanese, review by hand"
-193,line,,しかし、普段の言動からして、経験がないとは思っていなかった。,,"FLAG: left in Japanese, review by hand"
-194,line,,確かに訓練校時代も傭兵になってからを思い返しても、ユーリに迫ってくる男たちはことごとく返り打ちにあっていたが……。,,"FLAG: left in Japanese, review by hand"
-196,line,ユーリ,「いいって言ってるのに……」,,"FLAG: left in Japanese, review by hand"
-197,line,,そう言いつつも、ユーリはバツが悪そうに下着を直す。,,"FLAG: left in Japanese, review by hand"
-198,line,蒼,「すまん……その……」,,"FLAG: left in Japanese, review by hand"
-199,line,ユーリ,「なんて顔してるのさ。あたしこそ、らしくなくてゴメンね」,,"FLAG: left in Japanese, review by hand"
-200,line,ユーリ,「あーあ、兄貴のこと、童貞だって馬鹿にできなくなっちゃったなあ」,,"FLAG: left in Japanese, review by hand"
-201,line,,ユーリはあえて茶化すように振る舞う。,,"FLAG: left in Japanese, review by hand"
-202,line,,しかし、情交を結ぼうとした直後では気まずい。,,"FLAG: left in Japanese, review by hand"
+33,line,ユーリ,「何、呆れてるのさ。あたしは真面目だって。自壊キーを無効化する酵素は、あたしの体液に含まれているんだよ？」,"""What, are you stunned? I'm serious. The enzyme that neutralizes the self-destruction key is in my body fluids, you know?""",
+34,line,蒼,「それで……キスなのか？」,"""So... kissing?""",
+35,line,ユーリ,「お手軽でしょ？{1}{2}あれ、まさかいやらしいこと考えてるんじゃないよね？これはあくまでも治療行為だよ」,"""Easy, right?{1}{2} Huh, don't tell me you're thinking something dirty? This is strictly a medical treatment.""",
+36,line,蒼,「それはそうかもしれないが……」,"""That may be so, but...""",
+37,line,,この胸のモヤモヤは何だろうか？俺はともかく、ユーリはそれでいいのか？,"What is this hazy feeling in my chest? Never mind me, but is Yuri really okay with this?",
+38,line,ユーリ,「で、どっちからする？兄貴が緊張するって言うのなら、あたしがしてあげてもいいけど？」,"""So, which of us starts? If you say you're nervous, aniki, I could do it for you?""",
+39,line,蒼,「その前に確認したい。本当に効果があるんだよな？」,"""Before that, I want to make sure. It really works, right?""",
+40,line,ユーリ,「まだそんな事を聞くんだ。空気が読めない男は嫌われちゃうよ」,"""Still asking stuff like that. Guys who can't read the mood get hated, you know.""",
+42,line,,ユーリはつま先を立て、唇がかする程度に口付けした。,Yuri rises on her toes and kisses me so lightly that our lips barely brush.,
+43,line,,まるで挨拶するような気楽さに不意を突かれてしまう。,"The ease of it, as if she were only greeting me, catches me off guard.",
+44,line,ユーリ,「小難しい事を考えるのはやめたら？あたしと兄貴の間には何もないんだからさ」,"""Why don't you stop thinking about complicated stuff? There's nothing between you and me, aniki.""",
+45,line,,ユーリの言葉が胸の奥で引っかかる。,Yuri's words catch somewhere deep in my chest.,
+46,line,,だが、今の俺には理由が分からなくて、ただ頷くしかなかった。,"But I didn't understand why right now, and I could only nod.",
+47,line,ユーリ,「ちゅっ……んっ……」,"""Chu... nn...""",
+48,line,,ユーリは軽いノリでキスしてきた。,Yuri kissed me with a casual air.,
+49,line,ユーリ,「もしかして、キス程度で緊張してるの？」,"""Could it be that you're nervous over just a kiss?""",
+50,line,蒼,「そこまで子供じゃない。不意を突かれただけだ」,"""I'm not that much of a child. I was just caught off guard.""",
+51,line,ユーリ,「だったら楽しみなよ。女のリードの仕方が分からないのならあたしがレクチャーしてあげるから、さ」,"""Then enjoy it. If you don't know how a woman leads, I'll give you a lesson.""",
+52,line,,ユーリはキスをせがむように、ツンと唇を尖らせて待つ。,"Yuri pouts her lips and waits, as if demanding a kiss.",
+53,line,ユーリ,「ほらほら、童貞の兄貴にはいい練習になるんじゃない？」,"""Come on, come on. Wouldn't this be good practice for a virgin like you, aniki?""",
+54,line,,胸の奥には割り切れない思いはあるが、ここまで挑発されては引き下がれない。,"There's a feeling in my chest that I can't quite accept, but I can't back down after being provoked this much.",
+55,line,,ただの治療行為だと頭を切り換えて、俺は唇を重ねた。,"Telling myself it's just a medical treatment, I pressed my lips to hers.",
+57,line,ユーリ,「ん、兄貴……んんっ……」,"""Nn, aniki... nnn...""",
+58,line,,唇から体液を得るには、その奥まで進まないといけない。,"To get body fluids through her lips, I have to go deeper.",
+59,line,,俺が口内に舌を差し入れようとすると、ユーリの歯がシャットアウトしてくる。,"When I try to put my tongue into her mouth, Yuri's teeth shut me out.",
+60,line,ユーリ,「がっつきすぎだってば……そんなんじゃ好きな女も逃げちゃうよ……」,"""You're too greedy... If you're like that, even the girl you like will run away...""",
+61,line,蒼,「これは治療行為なんだろ？」,"""This is a medical treatment, right?""",
+62,line,ユーリ,「野暮な事は言わない……兄貴は据え膳すら食べないせいでいつまで経っても卒業できないんだから……」,"""Don't say such boorish things... You won't eat a meal set right in front of you, aniki, so you'll never graduate...""",
+63,line,蒼,「ったく、余計なお世話だ……」,"""Geez, none of your business...""",
+64,line,,どうやらキスで合格点が取れないと、体液を摂取させてくれないらしい。,"It seems that unless my kissing passes her standards, she won't let me take her body fluids.",
+65,line,,俺は訓練学校での勝負事を思い出しながら、その挑戦を受ける。,"Remembering the contests at the training school, I take up her challenge.",
+66,line,ユーリ,「ちゅっ……んっ、んぁ……」,"""Chu... nn, nna...""",
+67,line,,俺はユーリと密着し、隙間ができないように唇を重ねる。,I press close to Yuri and seal my lips to hers so that there's no gap.,
+68,line,ユーリ,「んふっ……ん……んっ……」,"""Nnfu... nn... nn...""",
+69,line,,口が塞がれては呼吸しづらくなって、固く閉じた扉も緩むはずだ。,"With her mouth sealed, it should be harder to breathe, and even a tightly shut door should loosen.",
+70,line,,俺の意図に気づいてか、ユーリは挑発的な笑みを浮かべた。,"Perhaps noticing my intent, Yuri gives a provocative smile.",
+71,line,ユーリ,「ぷあっ……はぁぁぁ……」,"""Pwa... haaa...""",
+72,line,,ほんの少しだけ歯に隙間が生まれる。,A tiny gap opens between her teeth.,
+73,line,,そこから舌を差し入れようとするが、ユーリの舌で逆に遮られてしまう。,"I try to slip my tongue in through it, but Yuri's tongue blocks me instead.",
+74,line,ユーリ,「兄貴ってわかりやすいよね……耐久レースより、こっちの方が楽しいよ……」,"""You're so easy to read, aniki... This is more fun than an endurance race...""",
+75,line,,そう言って、舌先でツンとこちらを突っつく。,"Saying that, she pokes me with the tip of her tongue.",
+76,line,ユーリ,「シュミクラム戦と同じ要領で、あたしの守りを破ってみなよ……」,"""Try breaking through my guard the same way you do in a simulacrum fight...""",
+77,line,蒼,「俺の経験が浅いからって、余裕を見てたら痛い目を見るぞ」,"""Don't get cocky just because I'm inexperienced. You'll regret it.""",
+78,line,ユーリ,「そうそう。兄貴はそれぐらい強気な方がいいんだよ」,"""That's right. You're better off being that confident, aniki.""",
+79,line,,俺達はさっきと同じように唇を密着させて、口内での攻防を再開する。,We press our lips together as before and resume the battle inside our mouths.,
+80,line,ユーリ,「ちゅっ……んぁっ、残念……力尽くじゃ、あたしは……んっ、んふっ……」,"""Chu... nna, too bad... With brute force, I won't... nn, nnfu...""",
+81,line,,ユーリのガードは固く、隙間はきっちりと塞がれていた。,"Yuri's guard is tight, and every gap is firmly sealed.",
+82,line,,強引に突き入れようとすると、舌が蛇のように絡みついてそのまま押し戻されてしまう。,"When I try to force my way in, her tongue coils around mine like a snake and pushes me right back out.",
+83,line,ユーリ,「ぷぁっ、はっ……こうするんだよ、兄貴……」,"""Pwa, hah... You do it like this, aniki...""",
+84,line,,かすかな隙間を掻き分けるようにして、ユーリの舌が俺の口内に入り込んだ。,"Parting the faint gap, Yuri's tongue slips into my mouth.",
+85,line,,遮る間もなく奥まで差し込まれて、粘膜が擦られる度、背筋がゾクゾクしてしまう。,"She pushes it deep in before I can block her, and each time it rubs my mucous membrane, a chill runs up my spine.",
+86,line,蒼,「ゆ、ユーリ……ちょっと待てって……」,"""Yu-Yuri... wait a sec...""",
+87,line,ユーリ,「やだ、待たないよ……今の顔、ん……可愛いし……」,"""No, I won't wait... The face you just made, nn... was cute...""",
+88,line,,俺の言葉も聞かず、ユーリは小悪魔のような表情で口内を蹂躙してくる。,"Ignoring my words, Yuri ravages my mouth with a little devil's expression.",
+89,line,,舌を通して体液も伝わって、心なしか倦怠感もなくなってきた。,"Her body fluids pass through her tongue, too, and my fatigue seems to fade.",
+90,line,ユーリ,「ちゅぅ……ん、んふっ……ぷは……ぁ……」,"""Chuu... nn, nnfu... puha... ah...""",
+91,line,,高ぶった感情を静めるためか、ユーリが顔を離した。,"Perhaps to calm her heightened feelings, Yuri pulls her face away.",
+92,line,,唇の間で唾液が長い糸を引き、湿り気を帯びた吐息に混じって、つぅーと地面に垂れていく。,"Saliva stretches in a long thread between our lips and, mixed with her moist breath, drips down to the ground.",
+93,line,蒼,「はぁ……はっ……」,"""Haa... hah...""",
+94,line,,上気した顔が艶やかで、俺の瞳は吸い込まれていた。,"Her flushed face is glossy, and my eyes are drawn into it.",
+95,line,,今までそういう対象で見ていなかったのに目を離せず、より深く繋がりたいと思ってしまう。,"I'd never looked at her that way before, but I can't take my eyes off her, and I find myself wanting to connect more deeply.",
+96,line,ユーリ,「男ならこれぐらいやらなくちゃね。{1}でも、兄貴には難しい注文……{2}ん、んんっ……！？」,"""A man has to do at least this much. {1}But it might be a tall order for you, aniki...{2} Nn, nnn...!?""",
+98,line,,悪ふざけをやめるつもりだったんだろうが、俺がその前にユーリの唇を塞いだ。,"She probably meant to stop teasing, but before she could, I sealed Yuri's lips.",
+99,line,,木の幹に押し付けるような体勢になって、今までよりも力強く貪る。,"We end up pressed against a tree trunk, and I devour her more forcefully than before.",
+100,line,ユーリ,「ぷぁっ、ちょっ……待っ……！ん、んんっ……んっ……！」,"""Pwa, wa-- wait...! Nn, nnn... nn...!""",
+101,line,,予想外の行動に動揺しているのか、ユーリは防戦一方になっていた。,"Perhaps flustered by my unexpected move, Yuri is left only defending.",
+102,line,,最初こそ引き離そうとしていたが、徐々にその力が抜けていく。,"At first she tried to push me away, but her strength gradually drains.",
+103,line,ユーリ,「んっ、ぷぁ……はっ……んふっ……！」,"""Nn, pwa... hah... nnfu...!""",
+104,line,,最初は遊びの延長のような軽いノリだったが、目的と手段が入れ替わっている。,"At first it was a lighthearted extension of play, but now the goal and the means have swapped.",
+105,line,,俺もユーリもそのことには気づいていたけど、もはや止まらない。,"Both Yuri and I had noticed that, but we can't stop anymore.",
+107,line,,俺はユーリを木にもたれかからせたまま、上着の裾をめくりあげて胸を露出させた。,"Leaving Yuri leaning against the tree, I pull up the hem of her top and bare her breasts.",
+109,line,ユーリ,「こ、ここまでしてくるなんて……兄貴の事を侮ってたかも……」,"""T-To go this far... Maybe I underestimated you, aniki...""",
+110,line,,ユーリが何かを呟くが、俺の耳には届かない。,"Yuri murmurs something, but it doesn't reach my ears.",
+111,line,蒼,「今にもこぼれ落ちそうだな……」,"""They look like they're about to spill out...""",
+112,line,ユーリ,「……何言ってんのさ……今まで何度も見てるくせに……」,"""...What are you saying... You've seen them plenty of times before...""",
+113,line,,何か言いたげな表情をよそに、俺は手のひらで包み込むように触れる。,"Ignoring her look as if she wants to say something, I touch them, cupping them in my palms.",
+114,line,ユーリ,「ふあぁっ……！」,"""Fuaah...!""",
+115,line,,びくりと、ユーリの体が震える。,Yuri's body twitches.,
+116,line,,発情はしていないが、この行為に対して体が反応しているのかもしれない。,"She's not in heat, but maybe her body is reacting to this act.",
+117,line,ユーリ,「そ、そんなに触らない方がいいよ……今汗でべとべとしてるからさ……」,"""Y-You'd better not touch them so much... They're sticky with sweat right now...""",
+118,line,蒼,「へえ、ユーリでもそんなことを気にするのか」,"""Oh, even you worry about things like that, Yuri.""",
+119,line,ユーリ,「デリカシーがないよ……あたしだって、こんな時ぐらいっ……{1}あっ……」,"""You have no delicacy... Even I, at a time like this...{1} Ah...""",
+120,line,,ユーリの乳房はつきたての餅のように柔らかく、なおかつ熱を帯びていた。,"Yuri's breasts are soft like freshly pounded mochi, and warm with heat.",
+121,line,,両手で包むように揉めば揉むほど弾力が生まれて、溶けそうなほどに熱くなる。,"The more I knead them in both hands, the springier they become, growing so hot they seem to melt.",
+122,line,ユーリ,「あはっ……あ、んふっ……っ……！」,"""Aha... ah, nnfu...!""",
+123,line,,最初は目立たなかった乳首が押し出されるように勃って、綺麗な桜色を見せてくれた。,"Her nipples, inconspicuous at first, push out and stiffen, showing a pretty cherry blossom pink.",
+124,line,,俺が指の腹で擦るように動かすと、より大きく固くなる。,"When I rub them with the pads of my fingers, they swell and harden further.",
+125,line,ユーリ,「はぁ……はっ、ん、いっ……！あ、ま、待って……んっ、あぁっ……！」,"""Haa... hah, nn, ih...! Ah, w-wait... nn, aah...!""",
+126,line,,ユーリは喘ぎ声を堪えるように下唇を噛み、俺を制止する。,Yuri bites her lower lip as if holding back a moan and stops me.,
+127,line,ユーリ,「せっかち過ぎ、だってば……そんな風にがっついたら、女の子に嫌われるよ……」,"""You're way too impatient... If you're that greedy, girls will hate you...""",
+128,line,蒼,「未経験の俺に無茶を言うなって……ユーリも同じ気持ちなのか？」,"""Don't ask too much of an inexperienced guy like me... Do you feel the same way, Yuri?""",
+129,line,ユーリ,「あたしの事なんてどうでもいいって……この体は何されても滾っちゃうしさ……」,"""Never mind about me... This body gets worked up no matter what's done to it...""",
+130,line,ユーリ,「でも、筋はいいと思うよ……最初はただの治療だったのに、こうやって男を見せてくれたんだから……」,"""Still, I think you've got potential... It was only treatment at first, but you've shown me your manhood like this...""",
+131,line,,及び腰になりながらも、俺の行為を受け入れている。,"Though she's hesitant, she's accepting what I do.",
+132,line,,どういう意図があるのか考えていると、体の一部分が汗以外で湿っている事に気づいた。,"As I wonder what she intends, I notice that part of her body is wet with something other than sweat.",
+133,line,ユーリ,「はぁ……ぁ……ん、ふぅ……」,"""Haa... ah... nn, fuu...""",
+134,line,,ユーリは全身を上気させて、とろんとした目で虚空を見つめていた。,"Yuri's whole body is flushed, and she gazes into empty space with dreamy eyes.",
+135,line,,俺はその状態から解放しようと手を添えて、別の体勢に導いていく。,I put my hands on her to free her from that state and guide her into another position.,
+136,line,ユーリ,「な、何をするつもり……？」,"""W-What do you mean to do...?""",
+137,line,,ユーリは足に力が入りにくくなっていたのか、両手で木に抱き付いていた。,"Perhaps her legs had grown weak, because Yuri was clinging to the tree with both hands.",
+138,line,,染み付きの下着が露わになっているせいか、普段は見せない恥じらいが見え隠れする。,"Perhaps because her stained underwear is exposed, a shyness she normally never shows flickers in and out.",
+139,line,ユーリ,「んっ！　は、あぁあああっ……ぁ……」,"""Nn! Ha, aaaaah... ah...""",
+140,line,,俺が染みの中心を指先で押してみると、たいした抵抗もなく沈み込んだ。,"When I press the center of the stain with my fingertip, it sinks in with hardly any resistance.",
+141,line,,関節まで押し込んだところで何か柔らかいものが包み込み、それ以上先まで進ませまいとする。,"When I push in up to the knuckle, something soft wraps around my finger and tries to keep me from going farther.",
+142,line,蒼,「こんなに濡れてちゃ、穿いているのもつらそうだ」,"""If you're this wet, it looks uncomfortable to keep those on.""",
+143,line,ユーリ,「あ、兄貴がいけないんだよ……最初は応急処置するだけだったのに……」,"""Ah, it's your fault, aniki... At first it was only supposed to be an emergency measure...""",
+144,line,蒼,「おかしいな。俺には誰かさんが挑発した記憶があるぞ」,"""Strange. I remember someone provoking me.""",
+145,line,ユーリ,「そ、そりゃそうだけどさ……予想以上に踏み込んでくる、{1}かっ……{2}あぁっ……！」,"""Th-That's true, but... You push in more than I expected,{1} ah...{2} aah...!""",
+146,line,,本当はキスしている内に我慢できなくなったのだが、そこまで言葉にできない。,"Truth is, I couldn't hold back while we were kissing, but I can't bring myself to say that much.",
+147,line,,俺は下着越しに分かる双丘の間に指を当てて、上下に動かしていく。,I place my fingers on the cleft I can feel through her underwear and move them up and down.,
+148,line,ユーリ,「せめて、言い終わるまで待ってってば……{1}せっかちなのは、{2}きらっ、{3}んっ、,"""At least wait till I finish...{1} Being impatient...{2} is...{3} nn,",
+149,continued,ユーリ,あぁっ……！」,"Aah...!""",
+150,line,蒼,「嫌われるんだろ？でも、今は止められそうにない」,"""I'll be hated, right? But I don't think I can stop now.""",
+151,line,,誰よりも頼りになる戦友が女の部分をさらけ出し、今こうして艶めかしい姿を見せている。,"My comrade in arms, more reliable than anyone, has laid bare her womanly part and is showing me this seductive sight.",
+152,line,,俺もまた、普段なら受け流している言葉を真に受けて、布越しに秘所を愛撫していた。,"I, too, took seriously words I'd normally shrug off and was caressing her secret place through the cloth.",
+153,line,ユーリ,「ひゃっ、くぅっ……！そこっ、ひ、引っ掻いちゃダメだって……一番敏感なんだからっ、ん、んんっ……！」,"""Hya, kuu...! There, d-don't scratch it... It's the most sensitive part, nn, nnn...!""",
+154,line,蒼,「じゃあ、こんな感じでいいか？」,"""Then, is this how you like it?""",
+155,line,,この手の行為に慣れていないせいか、勝手が分からない。,"Perhaps because I'm not used to this kind of act, I don't know what I'm doing.",
+156,line,,俺はユーリの反応で力加減を調整しながら、秘所がどんな形をしているか確かめるようになぞる。,"Adjusting my force by Yuri's reactions, I trace her secret place as if to check its shape.",
+157,line,ユーリ,「ん、んんっ……そんな感じっ……あっ、さっきよりも上手くなってる……！」,"""Nn, nnn... like that... Ah, you're better at it than before...!""",
+158,line,,ぐちゅっ……ぐちゅっ……！,Guchu... guchu...!,
+159,line,ユーリ,「あぁっ！　はぁっ、はっ……ひぅんっ……！」,"""Aah! Haa, hah... hiin...!""",
+160,line,,愛撫を続ける内、ユーリは快感を高めていた。,"As my caresses continue, Yuri's pleasure builds.",
+161,line,,水気を含んだ音が大きくなる度、喘ぎ声には余裕が消えて、より甲高くなる。,"Each time the wet sound grows louder, the composure leaves her moans and they turn higher-pitched.",
+162,line,ユーリ,「あ、兄貴っ……んっ、兄貴ぃ……！そ、それっ！　それ以上されたらっ……！」,"""Ah, aniki... nn, aniki...! Th-That! If you do any more...!""",
+163,line,,下着では吸いきれなくなった愛液は太股を伝い、ぽたぽたと足下の草花を濡らしていた。,"Her love juices, too much for her underwear to absorb, run down her thighs and drip onto the grass and flowers at her feet.",
+164,line,,手のひらで愛液を吸収しているおかげか、俺の体はより調子が良くなっていく。,"Perhaps because I'm absorbing her love juices through my palm, my body feels better and better.",
+165,line,蒼,「心配しなくても、ここから体液を吸収してる。ユーリはそのまま感じてればいい」,"""Don't worry, I'm absorbing your body fluids from here. You can just keep feeling it, Yuri.""",
+166,line,ユーリ,「で、でもっ……あたし、でもっ……！」,"""B-But... I, but...!""",
+167,line,,ユーリは迫り来る波に戸惑いながら、逆らう術もなく、為すがままに流されていた。,"Bewildered by the approaching wave, with no way to resist, Yuri is swept along as it wills.",
+168,line,ユーリ,「あ、あたしっ！　兄貴っ、兄貴にっ……！こんなことしちゃっ……あっ、んんんっ……！」,"""Ah, I...! With you, aniki...! Doing this...! Ah, nnnn...!""",
+169,line,,全身が反り返るように張っていき、最後に俺の爪先が秘丘に隠された突起物に当たる。,"Her whole body arches taut, and at last my fingertip hits the bump hidden in her mound.",
+170,line,ユーリ,「んんっ！,"""Nnn!",
+171,continued,ユーリ,　くっ、{1}んんぅぅ――――っ！！」," Kuh, {1}nnnn--!!""",
+172,line,,絶頂の声が森に響き渡る。,Her voice of climax echoes through the forest.,
+173,line,,ユーリは小刻みに震えながら両手で自分を支え、地面に崩れ落ちないようにした。,"Trembling in small shudders, Yuri braces herself with both hands to keep from collapsing to the ground.",
+174,line,ユーリ,「ん、はぁっ……！　はっ、はっ……あに……きので……あ、あたっ……し……」,"""Nn, hah...! Hah, hah... ani...ki's... a, m-me...""",
+175,line,,いつもの余裕はどこかに消えて、ただ自分を取り戻す事に精一杯のようだ。,"Her usual composure has vanished somewhere, and she seems to be doing all she can just to collect herself.",
+176,line,,俺は愛液で透けた下着を食い入るように見た後、ゆっくりとずり下ろしていく。,"After staring intently at her underwear made translucent by her juices, I slowly slide it down.",
+177,line,,隠すものがなくなって、ユーリの秘丘は露わになる。,"With nothing left to hide it, Yuri's mound is exposed.",
+178,line,ユーリ,「あっ……」,"""Ah...""",
+179,line,,愛液は白く濁り、とろりと粘り気が生まれていた。,Her love juices are cloudy white and thick with a syrupy stickiness.,
+180,line,,秘丘の間にある小さな穴が、いやらしくひくつく度に漏れていく。,The small hole between her mound leaks each time it twitches obscenely.,
+181,line,,その穴が何のために存在しているのか想像し、俺は興奮が収まらなくなる。,"I imagine what that hole exists for, and my excitement won't settle down.",
+182,line,ユーリ,「兄貴が、したいのならいいよ……」,"""If you want to, aniki, it's okay...""",
+183,line,,ユーリはこれからする行為を正当化し、促す。,Yuri justifies the act we're about to do and urges me on.,
+184,line,,俺は誘われるように逸物を取り出すが、その途中である事に気づく。,"As if invited, I take out my manhood, but partway through I notice something.",
+185,line,ユーリ,「………」,"""......""",
+186,line,,ユーリの体が小刻みに震え、固くなっている。,Yuri's body trembles in small shudders and has gone stiff.,
+187,line,,まるで怯えているような状態に疑問を抱き、今までの出来事からある事を察する。,"Wondering at how she seems frightened, I guess at something from what's happened so far.",
+188,line,蒼,「まさか……初めてなのか？」,"""Don't tell me... this is your first time?""",
+189,line,ユーリ,「………」,"""......""",
+190,line,,沈黙は何よりも雄弁な肯定になる。,Her silence is the most eloquent affirmation.,
+191,line,,俺は自分がしようとしていた事に気づいて、高ぶっていた感情が一気に静まっていく。,"Realizing what I was about to do, my heightened feelings calm all at once.",
+193,line,,しかし、普段の言動からして、経験がないとは思っていなかった。,"But judging from how she usually acts, I hadn't thought she was inexperienced.",
+194,line,,確かに訓練校時代も傭兵になってからを思い返しても、ユーリに迫ってくる男たちはことごとく返り打ちにあっていたが……。,"True, looking back at both our training school days and after we became mercenaries, the men who came on to Yuri were all sent packing, but...",
+196,line,ユーリ,「いいって言ってるのに……」,"""I told you it's fine, though...""",
+197,line,,そう言いつつも、ユーリはバツが悪そうに下着を直す。,"Even as she says that, Yuri awkwardly fixes her underwear.",
+198,line,蒼,「すまん……その……」,"""Sorry... Um...""",
+199,line,ユーリ,「なんて顔してるのさ。あたしこそ、らしくなくてゴメンね」,"""What kind of face is that? I'm the one who's sorry for not being myself.""",
+200,line,ユーリ,「あーあ、兄貴のこと、童貞だって馬鹿にできなくなっちゃったなあ」,"""Ahh, now I can't make fun of you for being a virgin anymore, aniki.""",
+201,line,,ユーリはあえて茶化すように振る舞う。,Yuri deliberately acts as if she's teasing me.,
+202,line,,しかし、情交を結ぼうとした直後では気まずい。,"But right after we nearly coupled, it's awkward.",
 205,line,カンナ,「やっと追いついた……。私ひとり置いていくの……ひどい」,"""I finally caught up... Leaving me behind all alone... Cruel.""",
 206,line,,そこにひょっこり現れるカンナ。,"Just then, Kanna pops up.",
 207,line,ユーリ,「あぁっと、カンナか……！」,"""Oh, uh, it's you, Kanna...!""",
 208,line,,足が遅い上に何度も休むカンナを置いて、俺たちが先の道を確認するために離れていたことを思い出す。,"I remember that we had left Kanna, who is slow on her feet and rests again and again, behind and gone ahead to check the path.",
-209,line,,事に至っていたら気まずかったが、今の状況では渡りに船だ。,,"FLAG: left in Japanese, review by hand"
+209,line,,事に至っていたら気まずかったが、今の状況では渡りに船だ。,"If things had gone all the way, it would've been awkward, but in this situation she's a godsend.",
 210,line,ユーリ,「ごめんごめん。だからここで待ってたんだって」,"""Sorry, sorry. That's why we were waiting for you here.""",
 211,line,カンナ,「ふーん？」,"""Hmm?""",
 212,line,,カンナは訝しげな顔をする。,Kanna makes a dubious face.,
 213,line,カンナ,「ユーリが素直に謝るなんて……。何かあった？」,"""For Yuri to apologize so readily... Did something happen?""",
-214,line,,今この場には情事の証拠である匂いが漂っている。,,"FLAG: left in Japanese, review by hand"
+214,line,,今この場には情事の証拠である匂いが漂っている。,The smell that's proof of our lovemaking is hanging in the air right here.,
 215,line,,俺はその点に気づかないように願いつつ、ユーリと一緒に首をかしげるカンナを誤魔化した。,"Praying that she won't notice, I fobbed off Kanna, who was tilting her head, together with Yuri.",
 216,line,蒼,「よし、じゃあ、揃ったことだし、あらためて俺の故郷に向けて出発だ！」,"""All right, now that we're all here, let's set out for my hometown again!""",
 217,line,カンナ,「怪しい……」,"""Suspicious...""",
@@ -371,7 +371,7 @@
 411,line,,子供たちが、ふらふらとユーリの方に歩きだす。,The children begin to totter toward Yuri.,
 412,line,ユーリ,「う……,"""Uh...",
 413,continued,ユーリ,うわぁああああ！,Uwaaaaah!,
-414,continued,ユーリ,"　来るな、{1}来るなよっ！」","Stay away,{1} stay away from me!""",
+414,continued,ユーリ,　来るな、{1}来るなよっ！」,"Stay away,{1} stay away from me!""",
 415,line,,ユーリの叫びとともに、子供たちの姿がふっと消滅した。,"Together with Yuri's scream, the children suddenly vanished.",
 417,line,,それと入れ違うように、どこからともなくシュミクラムが現れる。,"As if to take their place, simulacrums appear from out of nowhere.",
 418,line,蒼,「くっ！　ユーリ、{移行|シフト}しろ！」,"""Ngh! Yuri, shift!""",

@@ -110,15 +110,15 @@
 129,line,,俺はユーリに連絡し、今どこにいるのか聞く事にする。,I decide to call Yuri and ask where she is.,
 130,line,蒼,《おいユーリ、どこにいるんだ？話は聞いていただろう？》,"《Hey, Yuri, where are you? You heard us talking, didn't you?》",
 131,line,茉緒,《ユーリ、今日こそ付き合ってよね！》,"《Yuri, today you're going to come along with us!》",
-132,line,ユーリ,《はあっ、はっ……。悪いけど、あたしはパスするよ。今、取り込み中なんだ……はぁっ、はぁっ》,,"FLAG: left in Japanese, review by hand"
-133,line,蒼,《ユーリ、おまえまた発作が……？》,,"FLAG: left in Japanese, review by hand"
+132,line,ユーリ,《はあっ、はっ……。悪いけど、あたしはパスするよ。今、取り込み中なんだ……はぁっ、はぁっ》,"Haa, hah... Sorry, but I'll pass. I'm kind of busy right now... haa, haa.",
+133,line,蒼,《ユーリ、おまえまた発作が……？》,"Yuri, is it that fit again...?",
 134,line,ユーリ,《違うって。この前、アジトに侵入されたお返しとか言って、カンナがあたしの部屋に侵入してきやがったんだ》,"《No, that's not it. Kanna said that she was getting back at me for breaking into her hideout the other day, and then she broke into my room.》",
-135,line,ユーリ,《だから、とっ捕まえて、お返し中。最低でも、今日一日は腰が抜けて動けないと思うよ？》,,"FLAG: left in Japanese, review by hand"
-137,line,？？？,《うう……酷い。大事なものを奪われた……》,,"FLAG: left in Japanese, review by hand"
+135,line,ユーリ,《だから、とっ捕まえて、お返し中。最低でも、今日一日は腰が抜けて動けないと思うよ？》,"So I caught her and I'm giving her a taste of her own medicine. She won't be able to move her legs for at least a day, I think.",
+137,line,？？？,《うう……酷い。大事なものを奪われた……》,Uuh... Terrible. She took my precious thing...,
 138,line,,かすかにトリックスターことカンナの声が聞こえてくるが、茉緒はきょとんとしたままだった。,"I can faintly hear the voice of Trickster, or rather Kanna, but Mao was just looking blank.",
-139,line,凪,《あ、そ、それは大変でしたね……》,,"FLAG: left in Japanese, review by hand"
-140,line,ユーリ,《あたしはこいつともう少し戯れとくから、お構いなくっ。ほらカンナ！　続きだよっ！》,,"FLAG: left in Japanese, review by hand"
-141,line,？？？,《うう、名前で呼ぶの禁止っ！{1}　いやあんっ！》,,"FLAG: left in Japanese, review by hand"
+139,line,凪,《あ、そ、それは大変でしたね……》,"O-Oh, that must have been terrible...",
+140,line,ユーリ,《あたしはこいつともう少し戯れとくから、お構いなくっ。ほらカンナ！　続きだよっ！》,"I'll play with this one a little longer, so don't mind us. Come on, Kanna! Let's continue!",
+141,line,？？？,《うう、名前で呼ぶの禁止っ！{1}　いやあんっ！》,"Uuh, no calling me by name!{1} Waaah!",
 142,line,蒼,「お、おう……」,"""O-Okay...""",
 143,line,茉緒,「ねえ、カンナって誰？いったい、ユーリの所で何が起きているの？」,"""Hey, who's Kanna? What on earth is happening at Yuri's place?""",
 144,line,蒼,「あー。それはなんて言えばいいのかだな……。とにかく、今日もこのメンバーで行くか」,"""Aah... How should I put it...? Anyway, shall we go with these members again today?""",

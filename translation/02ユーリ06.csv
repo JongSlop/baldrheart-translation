@@ -133,8 +133,8 @@
 159,line,,今のところ、調査の方は雲を掴むような状況だが、カンナとユーリが組めばどうにかなりそうだ。,"For now, the investigation is like grasping at clouds, but if Kanna and Yuri team up, they might somehow manage it.",
 160,line,カンナ,「……おかわりは？」,"""...Seconds?""",
 161,line,ユーリ,「引きこもりのくせに食い過ぎ」,"""You eat too much for a shut-in.""",
-162,line,カンナ,「私の倍以上は食べてるくせに。だから、胸だけ大きく,,"FLAG: left in Japanese, review by hand"
-164,continued,カンナ,なりゅ――――……」,,"FLAG: left in Japanese, review by hand"
+162,line,カンナ,「私の倍以上は食べてるくせに。だから、胸だけ大きく,"""Even though you eat more than twice as much as me. That's why only your chest grows",
+164,continued,カンナ,なりゅ――――……」,"so huge--...""",
 165,line,,ユーリがカンナの頬を両手で引っ張る。,Yuri pulls at Kanna's cheeks with both hands.,
 166,line,,……二人の相性は最悪だから心配だが、{仕事|ビズ}の時は割り切ってくれるだろうと思いたい。,"...I'm worried because the two of them get along so terribly, but I'd like to think that they'll put it aside when it comes to biz.",
 168,line,ユーリ,「ふわぁ……ぁ……」,"""Fuwaah... aah...""",
@@ -243,7 +243,7 @@
 273,line,,ユーリは、ちらっとカンナを一瞥する。,Yuri casts a glance at Kanna.,
 274,line,ユーリ,「あんなやつの手を借りなくても大丈夫だよ。{仕掛け|ハッキング}が得意でも、赤ちゃんレベルの運動神経じゃお話にならないし」,"""I'll be all right without help from somebody like her. She may be good at hacking, but with the reflexes of a baby, she's out of the question.""",
 275,line,,その発言を聞いて、カンナの眉がぴくりと上がる。,"When she hears that, Kanna's eyebrow twitches.",
-276,line,カンナ,「困った時は股を開くしかない{発情猫|ウェアキャット}に言われたくない」,,"FLAG: left in Japanese, review by hand"
+276,line,カンナ,「困った時は股を開くしかない{発情猫|ウェアキャット}に言われたくない」,"""I don't want to hear that from a werecat who has no choice but to spread her legs when she's in trouble.""",
 277,line,カンナ,「そもそも単独で行動した方が楽。ユーリよりも早く見つける自信もある」,"""To begin with, it's easier to act alone. I'm confident that I'll find it before you, too.""",
 278,line,ユーリ,「へえ、言ってくれるじゃない。どっちが先に直翔の居場所と、テロと府嶽関与の証拠を掴めるか、勝負してみる？」,"""Oh, you've got some nerve. Wanna compete to see who's first to get where Naoto is and evidence that Fugaku's involved in the terrorism?""",
 279,line,カンナ,「上等」,"""Bring it on.""",
@@ -252,7 +252,7 @@
 282,line,,和解するどころか、ますますおかしな方向へ向かっている。,"Far from making up, they're heading in a stranger and stranger direction.",
 283,line,,今ここで諫めたところで、二人は止めそうにないが……。,"Even if I told them off here and now, the two of them don't look like they'd stop...",
 284,line,カンナ,「私の勝利は確定的。勝負を終えた暁には辱めを受けてもらう」,"""My victory is certain. When the contest is over, I'll have you suffer humiliation.""",
-285,line,ユーリ,「ふーん、何か賭けるつもり？全裸になって校内一周ぐらいじゃ済まないよ」,,"FLAG: left in Japanese, review by hand"
+285,line,ユーリ,「ふーん、何か賭けるつもり？全裸になって校内一周ぐらいじゃ済まないよ」,"""Hmm, are you planning to bet something? Stripping naked and running a lap around the school wouldn't be enough.""",
 286,line,カンナ,「……そんなのお互い、嬉しくない。それより、勝った方が一日、伍長を独占とか」,"""...Neither of us would enjoy that. Instead, how about the winner gets the corporal to herself for a day or something?""",
 287,line,蒼,「ちょっと待てっ！　どうして、そこでそうなるんだ！？」,"""Wait a second! How did it come to that!?""",
 288,line,ユーリ,「あたしの相棒を寝取って悔しがらせようって魂胆かよ」,"""So you're scheming to steal my partner and make me eat my heart out?""",
@@ -443,7 +443,7 @@
 496,line,蒼,「……元{社友|コムレード}に対して、すいぶん雑な対応ですね」,"""...That's a pretty rough way to treat a former comrade, sir.""",
 497,line,,全身の血液が沸騰する感覚になりながらも、俺は平静を装う。,"I feel as if all the blood in my body were boiling, but I pretend to be calm.",
 498,line,直翔,「じゃじゃ馬の調教は難しい。僕たちの歓迎を拒絶した結果だよ」,"""It's hard to break in an unruly horse. It's the result of her rejecting our welcome, you see.""",
-499,line,ユーリ,「よく言うよ。お粗末な物をおっ立てて、あたしに潰された癖にさ。おかげで足を消毒しないといけなくなったよ」,,"FLAG: left in Japanese, review by hand"
+499,line,ユーリ,「よく言うよ。お粗末な物をおっ立てて、あたしに潰された癖にさ。おかげで足を消毒しないといけなくなったよ」,"""That's rich. You stood that pathetic thing up, even though I crushed it. Thanks to you, I had to disinfect my foot.""",
 500,line,直翔,「……黙れ」,"""...Silence.""",
 501,line,,直翔もまた銃を具現化して、俺に突きつける。,"Naoto, too, materialized a gun and points it at me.",
 502,line,直翔,「記憶チップを渡したまえ。そうすれば、彼女を解放してあげようじゃないか」,"""Hand over the memory chip. If you do, I'll set her free.""",

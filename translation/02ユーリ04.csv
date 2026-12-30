@@ -36,7 +36,7 @@
 43,line,ユーリ,「あたしのどこが胡散臭いって？」,"""What's shady about me?""",
 44,line,トリックスター,《言っていいのか？……俺の見立てでは、あんた、被造子だろ？それもだいぶんと特殊なヤツだ》,"《You sure I can say it? ...As far as I can tell, you're a Designer's Child, right? And a pretty special kind at that.》",
 45,line,トリックスター,《お前さん、齢の割に幼いだけじゃなく妙に愛らしい顔つきをしてるよな》,"《You don't just look young for your age, you've got a strangely lovely face, too.》",
-46,line,トリックスター,《まるでロリ野郎の願望そのまんまだ……》,,"FLAG: left in Japanese, review by hand"
+46,line,トリックスター,《まるでロリ野郎の願望そのまんまだ……》,《She's just the very picture of a lolicon's desire...》,
 47,line,,ユーリの表情が強張る。,Yuri's face stiffens.,
 48,line,,学園生たちがひそひそと言葉を交わし始めた。,The students began to whisper to each other.,
 49,line,,何人か、トリックスターの言葉から連想してしまうものに気づいたのだろう。,Some of them must have realized what Trickster's words were hinting at.,
@@ -90,13 +90,13 @@
 102,line,,ユーリはいつも、毅然とそれに立ち向かっていた。,Yuri always stood up to it resolutely.,
 103,line,,こいつの強さはそんな日常の産物なのだ。,Her strength is the product of days like that.,
 104,line,蒼,「だったら、俺も島からの去り際って奴なのかもしれないな」,"""Then maybe it's about time for me to leave the island, too.""",
-105,line,ユーリ,「兄貴はこの島に残りなよ。つがいで盛りまくって、生めよ増やせよが兄貴の目標なんだろ？」,,"FLAG: left in Japanese, review by hand"
+105,line,ユーリ,「兄貴はこの島に残りなよ。つがいで盛りまくって、生めよ増やせよが兄貴の目標なんだろ？」,"""You should stay on this island, aniki. Pairing off, mating like crazy, and multiplying-- that's your goal, right?""",
 106,line,蒼,「この島に居ても職は無いからな。折角、シュミクラムが使えるようになったんだ。どこかに入隊するにしても、コンビの方が何かと都合がいいさ」,"""There aren't any jobs for me even if I stay on this island. And now that I can finally use my simulacrum again, it's better to be a team, wherever we enlist.""",
 107,line,ユーリ,「まったく、お人好しだね、兄貴はさ」,"""Good grief, you really are softhearted, aniki.""",
 108,line,,ユーリが苦笑する。夕日に照らされた頬が赤らんでいるように見えた。,"Yuri gives a wry smile. In the light of the evening sun, her cheeks looked as if they were blushing.",
 109,line,ユーリ,「さてとっ……！だったら、島を去る前にやり残した事を済ませておかないとねっ！」,"""Now then...! In that case, we've gotta take care of the unfinished business before we leave the island!""",
 110,line,蒼,「トリックスターに借りを返すつもりなんだな？」,"""You mean to pay Trickster back, right?""",
-111,line,ユーリ,「もちろんっ！{1}{2}それと、あとは兄貴の筆おろしを」,,"FLAG: left in Japanese, review by hand"
+111,line,ユーリ,「もちろんっ！{1}{2}それと、あとは兄貴の筆おろしを」,"""Of course!{1}{2} And then there's aniki's cherry-popping, too.""",
 112,line,蒼,「後者は却下だ。,"""The latter is rejected.",
 113,continued,蒼,……が、トリックスターはこのまま放置しておけないな」,"...But we can't leave Trickster alone like this.""",
 114,line,,あの手の輩が、はした金で学園生に雇われているのには理由があるはずだ。,There has to be a reason why someone like him would let students hire him for small change.,
@@ -105,7 +105,7 @@
 117,line,ユーリ,「それじゃ早速、家に帰って攻略の準備に取りかかろうっ！」,"""Then let's go home right away and get ready to conquer him!""",
 120,line,月詠,「お帰りなさい。{1}{2}申し訳ありません、夕食の支度が遅れていまして……」,"""Welcome home.{1}{2} I am terribly sorry, I am late with preparing dinner...""",
 121,line,蒼,「ただいま。別に急ぐ必要は無いから謝らなくていい」,"""I'm home. There's no need to hurry, so you don't have to apologize.""",
-122,line,ユーリ,「むしろ、これから兄貴とベッドインするから、しばらく台所に引きこもってて」,,"FLAG: left in Japanese, review by hand"
+122,line,ユーリ,「むしろ、これから兄貴とベッドインするから、しばらく台所に引きこもってて」,"""Rather, I'm about to get into bed with aniki, so stay cooped up in the kitchen for a while.""",
 123,line,月詠,「もうお休みになられるのですか？それならば、急いでシーツを取り替えないと……」,"""Are you going to rest already? Then I must hurry and change the sheets...""",
 124,line,蒼,「寝ないからシーツの事は忘れてくれ。それより、夕食の支度を頼む」,"""We're not going to sleep, so forget about the sheets. More importantly, please get dinner ready.""",
 125,line,月詠,「はあ……」,"""Haah...""",
@@ -140,14 +140,14 @@
 160,continued,蒼,ええと……多分、あいつの正体はハッカーなんだ。{大魔道師|アークウィザード}とかその類の……」,"Um... I think she's probably a hacker. An archwizard or something of the sort...""",
 161,line,ユーリ,「よくわからないけど……。{1}{2}やっぱ、兄貴を一人でこの島に行かせなくて正解だったよ」,"""I don't really get it, but...{1}{2} It really was the right thing not to let you go to this island alone, aniki.""",
 162,line,蒼,「信じてくれないのは悲しいが、お前が一緒に来てくれたのは感謝してる」,"""I'm sad that you don't believe me, but I'm grateful that you came with me.""",
-163,line,ユーリ,「そりゃついていくよ。訓練所の頃から、兄貴の童貞膜を狙ってて一緒の部隊にまで追いかけたんだから」,,"FLAG: left in Japanese, review by hand"
-164,line,蒼,「童貞膜など存在しない。,,"FLAG: left in Japanese, review by hand"
+163,line,ユーリ,「そりゃついていくよ。訓練所の頃から、兄貴の童貞膜を狙ってて一緒の部隊にまで追いかけたんだから」,"""Of course I'm coming along. I've been after aniki's virginity membrane since the training center, and I even chased you all the way into the same unit.""",
+164,line,蒼,「童貞膜など存在しない。,"""There's no such thing as a virginity membrane.",
 165,continued,蒼,って、お前、俺と一緒の隊になったのって偶然じゃなかったのかよ！？」,"Wait, it wasn't a coincidence that you ended up in the same unit as me!?""",
 166,line,ユーリ,「偶然ってのは準備の上に成り立つものだよ？大昔のできちゃった婚でさえ、避妊具に針を突き刺す下準備が必要だったんだから」,"""Coincidences are built on preparation, you know? Even for the shotgun weddings of the old days, you had to prepare by sticking a needle through the contraceptive.""",
 167,line,蒼,「よくわからん例え話だが、お前が怖い事はよくわかった」,"""I don't really get your example, but I get very well that you're scary.""",
 168,line,ユーリ,「気づくのが遅いよ。{食虫植物|ウツボカズラ}の異名は伊達じゃない」,"""You're slow to notice. They don't call me 'the pitcher plant' for nothing.""",
 169,line,,ユーリが、素敵な笑顔を浮かべるが、今はその顔がちょっとだけ恐ろしい。,"Yuri gives me a lovely smile, but right now, that face is just a little scary.",
-170,line,蒼,「……とりあえず、ユーリの作戦を信じてみるか。今度は裸に剥かれたり、逆さ吊りにされるんじゃないぞ？」,,"FLAG: left in Japanese, review by hand"
+170,line,蒼,「……とりあえず、ユーリの作戦を信じてみるか。今度は裸に剥かれたり、逆さ吊りにされるんじゃないぞ？」,"""...For now, let's try trusting Yuri's plan. Don't go getting stripped naked or hung upside down this time, got it?""",
 171,line,ユーリ,「兄貴も気をつけてよね。{仮想|ネット}の方も偏執狂的に守られているはずだから」,"""You be careful, too, aniki. The net side should be guarded like a paranoiac's den, too.""",
 174,line,？？？,「あ、あのぉ……」,"""U-Um...""",
 175,line,,声に振り向けば、月詠が気まずそうな顔で立っていた。,"I turned toward the voice, and Tsukuyomi was standing there with an awkward look on her face.",
@@ -233,7 +233,7 @@
 271,line,,いや、まだだ……。最終兵器は文字通り、最後まで取っておかないとな。,"No, not yet... The ultimate weapon has to be kept for the very end.",
 272,line,トリックスター,《伍長もそろそろ限界か？{1}ちなみにかわいい相棒ちゃんはすでにゲームオーヴァーしているぜ》,"《You're about at your limit, too, huh, corporal?{1} By the way, it's already game over for your cute little partner.》",
 273,line,,言葉と共にスクリーンが展開し、ユーリの哀れな姿が映し出された。,"With those words, a screen opened, showing Yuri in a pitiful state.",
-274,line,,衣服はボロボロ。全身から七色の粘液を滴らせ、四肢を機械の触手に絡め取られてしまっていた。,,"FLAG: left in Japanese, review by hand"
+274,line,,衣服はボロボロ。全身から七色の粘液を滴らせ、四肢を機械の触手に絡め取られてしまっていた。,"Her clothes are in tatters. Seven-colored slime drips from her whole body, and her limbs are entangled in mechanical tentacles.",
 275,line,ユーリ,《はあっ……はっ……。ごめん、兄貴……。アジトの前までは接近できたんだけど……》,"《Haah... hah... Sorry, aniki... I managed to get right up to his hideout, but...》",
 276,line,トリックスター,《どうするよ？二人並んで土下座して、俺の邪魔をしねえと誓うのなら勘弁してやるが？》,"《So, what'll you do? If you both get down on your knees and swear that you won't get in my way, I'll let you off, okay?》",
 277,line,蒼,「……わかった。{1}{2}残念だが、ここまでみたいだな……」,"""...All right.{1}{2} It's a shame, but it looks like this is as far as we go...""",

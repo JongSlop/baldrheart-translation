@@ -1,6 +1,6 @@
 ﻿ID,Type,Speaker,Japanese,English,Notes
 4,line,蒼,「瀧沢蒼伍長です。府嶽の傭兵を除隊して、この学園に編入しました。……よろしくお願いします」,"""I'm Corporal Takizawa Sou. I left Fugaku's mercenaries and transferred to this academy. ...Nice to meet you.""",
-7,line,ユーリ,「ユーリはユーリ・瀧沢だよ！{1}{2}お兄ちゃんの義妹、兼、せいどれ……,,"FLAG: left in Japanese, review by hand"
+7,line,ユーリ,「ユーリはユーリ・瀧沢だよ！{1}{2}お兄ちゃんの義妹、兼、せいどれ……,"""Yuri is Yuri Takizawa!{1}{2} Onii-chan's stepsister, and sex slave...",
 9,continued,ユーリ,いてぇっ！{1}{2}…あ、あははっ、よろしくですぅ！」,"Ouch!{1}{2} ...Ah, ahaha, nice to meet you all!」",
 10,line,,翌日、俺たちは無事学園に通える事になった。,"The next day, we were safely admitted to the academy.",
 11,line,,昨日の騒動の後、凪の鶴の一声により俺達の入学が認められたのだ。茉緒は相当不満があったようだが。,"After yesterday's commotion, a single word from Nagi was enough to get our enrollment approved. Mao seemed quite unhappy about it, though.",
@@ -179,18 +179,18 @@
 206,line,蒼,「ふああっ……二度寝するか……」,"""Fwaah... I guess I'll go back to sleep...""",
 208,line,,俺は再び目を閉じて、寝起き様の緩慢な思考に身を委ねた。,I close my eyes again and give myself over to the slow thoughts of someone who has just woken up.,
 211,line,？？？,「んんっ……」,"""Mmh...""",
-213,line,,寝返りをうとうとすると、手が温かくて柔らかな肉に触れ、すぐ間近から女の呻く声が聞こえてきた。,,"FLAG: left in Japanese, review by hand"
-214,line,,気付けば毛布の中が甘酸っぱい少女の香りで満ちている。いつの間にかユーリが潜り込んできたらしい。,,"FLAG: left in Japanese, review by hand"
+213,line,,寝返りをうとうとすると、手が温かくて柔らかな肉に触れ、すぐ間近から女の呻く声が聞こえてきた。,"When I try to roll over, my hand touches warm, soft flesh, and from right up close I hear a woman's moan.",
+214,line,,気付けば毛布の中が甘酸っぱい少女の香りで満ちている。いつの間にかユーリが潜り込んできたらしい。,"Before I know it, the inside of the blanket is filled with a sweet-and-sour girl's scent. It seems Yuri crawled in while I wasn't paying attention.",
 215,line,蒼,「おい、添い寝は勘弁と言っただろ……」,"""Hey, I told you I don't want you sleeping next to me...""",
 216,line,ユーリ,「すうっ……すうっ……」,"""Zzz... zzz...""",
 217,line,,軽く身を押してみるが、ユーリの奴は、心地良さげに吐息を漏らすだけだった。,"I try pushing her lightly, but Yuri only lets out a comfortable sigh.",
-219,line,,吹きかかる甘い吐息が悩ましい。なんて、思っていると、俺を抱き寄せるように背中に腕が回される。,,"FLAG: left in Japanese, review by hand"
-220,line,,……{ユーリ|こいつ}。俺が絶対に手を出さないと思って油断しているんじゃないだろうな？,,"FLAG: left in Japanese, review by hand"
-221,line,,俺だって健康な雄なのだ。四六時中、挑発されれば、いつか、間違いをしでかしそうだ。,,"FLAG: left in Japanese, review by hand"
-222,line,,そうなる前に警告と教訓を与えてやるのが{戦友|とも}としての務めだろう。,,"FLAG: left in Japanese, review by hand"
-223,line,,目覚めたばかりで混濁した意識の中、俺は動物的な衝動に身を任せて身を動かした。,,"FLAG: left in Japanese, review by hand"
+219,line,,吹きかかる甘い吐息が悩ましい。なんて、思っていると、俺を抱き寄せるように背中に腕が回される。,"The sweet breath blowing against me is alluring. As I think that, an arm is wrapped around my back as if to draw me into an embrace.",
+220,line,,……{ユーリ|こいつ}。俺が絶対に手を出さないと思って油断しているんじゃないだろうな？,"...Yuri. She isn't letting her guard down because she thinks I'd never lay a hand on her, is she?",
+221,line,,俺だって健康な雄なのだ。四六時中、挑発されれば、いつか、間違いをしでかしそうだ。,"I'm a healthy male, too. If she keeps provoking me around the clock, sooner or later I'm going to do something I can't take back.",
+222,line,,そうなる前に警告と教訓を与えてやるのが{戦友|とも}としての務めだろう。,"Giving her a warning and a lesson before that happens is my duty as her comrade, isn't it?",
+223,line,,目覚めたばかりで混濁した意識の中、俺は動物的な衝動に身を任せて身を動かした。,"With my mind still clouded from just waking up, I gave myself over to an animal impulse and moved my body.",
 224,line,ユーリ,「んっ……」,"""Nn...""",
-225,line,,柔らかな体を強めに抱き返すと、いつもとは違った声でユーリが呻いた。,,"FLAG: left in Japanese, review by hand"
+225,line,,柔らかな体を強めに抱き返すと、いつもとは違った声でユーリが呻いた。,"When I hugged her soft body back more firmly, Yuri groaned in a voice different from usual.",
 226,line,,いや、これはユーリの声じゃない……？それに抱きしめた体が、あきらかに大きくて……。,"No, that isn't Yuri's voice...? And the person I'm holding is clearly bigger...",
 227,line,,恐る恐る目を開けば、見知らぬ美少女の顔がドアップで網膜に映り込んだ。,"I open my eyes timidly, and the face of a beautiful girl I don't know is projected onto my retinas in extreme close-up.",
 228,line,,黒くて長い艶やかな髪。この距離からでも肌には染みの一つも見あたらない。,"Long, glossy black hair. Even from this distance, I can't see a single blemish on her skin.",
@@ -208,7 +208,7 @@
 240,line,ユーリ,「目が覚めたら、目の前で衝撃的な光景がくり広げられている！？{1}これは現実！？{2}　それともまだ夢の中なの！」,"""I wake up, and a shocking scene is unfolding before my eyes!?{1} Is this reality!?{2} Or am I still dreaming!""",
 241,line,,取り乱すユーリ。こいつに騒がれたら、面倒なことになる。,"Yuri is beside herself. If she makes a fuss, it'll be trouble.",
 242,line,蒼,「落ち着け。そして、俺の話をちゃんと聞くんだ」,"""Calm down. And listen to what I'm saying.""",
-243,line,ユーリ,「酷いよ、兄貴っ！せめて、あたしも仲間に入れてよっ！」,,"FLAG: left in Japanese, review by hand"
+243,line,ユーリ,「酷いよ、兄貴っ！せめて、あたしも仲間に入れてよっ！」,"""That's awful, aniki! At least let me join in, too!""",
 244,line,,あーもー、うるさい。あんまり、ギャーギャー騒ぎ立てると……。,"Oh, man, she's so noisy. If she makes too much of a racket...",
 245,line,黒髪の少女,「きゃっ……{1}{2}{3}きゃあああああっ！！！」,"""Kya...{1}{2}{3} Kyaaaaaaah!!!""",
 246,line,蒼,「がはっ！？」,"""Gahah!?""",
@@ -286,7 +286,7 @@
 324,line,蒼,「そうか？」,"""You think so?""",
 325,line,ユーリ,「絶対甘いよ！{1}兄貴と一緒にいる時間は、あたしの方が長いのに！,"""You definitely are!{1} And I'm the one who's been with you longer, aniki!",
 326,continued,ユーリ,酷いよ！,That's mean!,
-327,continued,ユーリ,"　差別だ！」","It's discrimination!""",
+327,continued,ユーリ,　差別だ！」,"It's discrimination!""",
 328,line,,ったく、うるさいな。,"Man, she's noisy.",
 329,line,ユーリ,「……あたしだって、同情はしてるんだよ」,"""...I feel sorry for her too, you know.""",
 330,line,,ふと、ユーリは醒めた口調で呟いた。,Yuri suddenly murmurs in a sober tone.,
@@ -443,7 +443,7 @@
 514,line,,ユーリが皿の魚に飛びついた。その様を見て、俺の理性が弾け飛んでいた。,"Yuri pounces on the fish on the plate. At the sight of it, my reason snaps.",
 515,line,,気付けば魚の焼死体にかぶりついていた。噛み締めると屍の脂がじわっと口内に広がっていく。,"Before I know it, I'm biting into the burnt body of a fish. As I chew, the fat of the corpse spreads through my mouth.",
 516,line,,俺たちはもう食べるのを止められず、骨ごとバリバリと咀嚼し続けた。,"We can't stop eating anymore. We go on crunching the fish, bones and all.",
-517,line,ユーリ,「ううっ、はうっ、お肉が熱いよぉ……！{1}くふっ……お汁が口から溢れちゃふっ……{2}ふあっ……！{3}あふっ……もう、止められないよぉ……」,,"FLAG: left in Japanese, review by hand"
+517,line,ユーリ,「ううっ、はうっ、お肉が熱いよぉ……！{1}くふっ……お汁が口から溢れちゃふっ……{2}ふあっ……！{3}あふっ……もう、止められないよぉ……」,"""Uuh, hauh, the meat's so hot...!{1} Kufu... the juices are overflowing from my mouth, fwh...{2} Fuah...!{3} Afuh... I just can't stop anymore...""",
 518,line,蒼,「ユーリ、もっと静かに食えっ！ううっ……これは確かに官能的な味覚だ……」,"""Yuri, eat more quietly! Uuh... This really is a sensual flavor...""",
 519,line,ユーリ,「はうっ、兄貴だって呻いてるくせにっ！しかし、なんなの？　この生物としての本能をそそる味は……！」,"""Hauh, you're groaning too, aniki! But what is this? This taste that stirs my instincts as a living creature...!""",
 520,line,,俺たちはあっという間に一匹ずつを平らげて、恍惚としそうな虚脱感を味わいながら横たわった。,"In no time, we've each finished off a whole fish, and we lie there savoring a blissful lethargy.",

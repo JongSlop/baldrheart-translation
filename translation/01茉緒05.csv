@@ -117,7 +117,7 @@
 146,line,蒼,「わかった、わかった……！で、用件はいったい何なんだ？」,"""All right, all right...! So, what on earth do you want?""",
 147,line,茉緒,「……ちょっと聞くけど、今度の土曜だけれど、何か予定は入っていないかしら？」,"""...I just wanted to ask, but do you have any plans for this Saturday?""",
 148,line,蒼,「土曜日……？ああ、そういえば週末は休みなんだっけ……」,"""Saturday...? Ah, right, we have the weekend off...""",
-149,line,ユーリ,「お兄ちゃんは一日中暇なはずだよぉ？デートのお誘いならオッケーだから、煮るなり焼くなり抱くなり好きにしちゃってよ」,,"FLAG: left in Japanese, review by hand"
+149,line,ユーリ,「お兄ちゃんは一日中暇なはずだよぉ？デートのお誘いならオッケーだから、煮るなり焼くなり抱くなり好きにしちゃってよ」,"""Onii-chan should be free all day, you know? If you're inviting him on a date, it's OK, so boil him, grill him, or bed him, do whatever you like.""",
 150,line,蒼,「なっ！？　なんでお前が勝手に返事をする！？」,"""What!? Why are you answering for me!?""",
 151,line,茉緒,「ち、違うわよっ！　誤解しないでっ！誰がこんな傭兵崩れとデートなんかっ！」,"""I-It's not like that! Don't get the wrong idea! Who'd go on a date with a washed-up mercenary like him!?""",
 152,line,蒼,「バカっ、声が大きいっ！」,"""Idiot, you're too loud!""",
@@ -139,7 +139,7 @@
 174,line,,まるで{映画|ホロ}で見る乙女の告白シーンみたいじゃないか。,"It's just like a scene in a holo where a maiden confesses her love, isn't it?",
 175,line,蒼,「お前……、やっぱり……そ、そういう事なのか……？」,"""So you really... I-Is that what this is about after all...?""",
 176,line,茉緒,「え？,"""Huh?",
-177,continued,茉緒,"　あっ、違っ……！特訓に付き合ってほしいの！」","Ah, no...! I want you to go with me for special training!""",
+177,continued,茉緒,　あっ、違っ……！特訓に付き合ってほしいの！」,"Ah, no...! I want you to go with me for special training!""",
 178,line,茉緒,「私たちの仲間になって、私たちを鍛えて欲しいのよ」,"""I want you to become one of us and train us.""",
 179,line,蒼,「なんだ……。だったら、あんな思わせぶりな態度を取らなくてもよかったのに……」,"""Oh, that's all... Then you didn't have to act so suggestively...""",
 180,line,茉緒,「照れ臭いのは仕方がないじゃない。しかも、あんたもみんなも妙な勘違いをしてるからなんかもの凄く恥ずかしくなっちゃって……」,"""I can't help being embarrassed. And because you and everyone else got the wrong idea, it all became so incredibly embarrassing...""",
@@ -515,11 +515,11 @@
 584,line,茉緒,「きゃっ……！？{1}んうううっ……！？」,"""Kyaah...!?{1} Mmmph...!?""",
 585,line,,慌てて悲鳴を上げかけた口をとっさに塞ぐ。,I quickly cover her mouth as she's about to scream in surprise.,
 586,line,,そして、茉緒の手をつかんで、路地裏の物陰に引き込んだ。,Then I grabbed Mao's hand and pulled her into the shadows of a back alley.,
-587,line,茉緒,《ちょっと、いきなり何をっ！？胸があたって……！》,,"FLAG: left in Japanese, review by hand"
+587,line,茉緒,《ちょっと、いきなり何をっ！？胸があたって……！》,"《Hey, what are you doing all of a sudden!? My chest is touching you...!》",
 588,line,蒼,《ちょっとだけ我慢しろっ。直翔がこっちに来ている。顔を合わすとめんどうだ》,《Just bear with it for a moment! Naoto is coming this way. It'll be a bother if we run into him.》,
 589,line,,茉緒は、事情を察して口を閉じた。,Mao understood the situation and shut her mouth.,
 591,line,,窮屈な路地裏。俺たちは、体を密着させたまま息を潜めていた。,"A cramped back alley. We held our breath, pressed close against each other.",
-592,line,,今更気付いたが顔が近い。柔らかな胸が、俺の胸板にあたっている。,,"FLAG: left in Japanese, review by hand"
+592,line,,今更気付いたが顔が近い。柔らかな胸が、俺の胸板にあたっている。,"I only noticed now, but her face is close. Her soft breasts are pressed against my chest.",
 593,line,茉緒,「……」,"""...""",
 594,line,,俺と目が合った。茉緒は、とっさに視線を逸らす。,Our eyes met. Mao quickly looks away.,
 595,line,,変なことは考えるな。,Don't think about anything strange.,
@@ -590,11 +590,11 @@
 664,line,,茉緒は、いぶかしげに髪をかき上げる。,Mao dubiously lifts up her hair.,
 665,line,,白いうなじに、茉緒の{神経挿入子|ニューロジャック}が見えた。,I could see Mao's neurojack on the white nape of her neck.,
 667,line,,俺は実体化したケーブルを、茉緒のジャックに挿入した。,I plugged a materialized cable into Mao's jack.,
-668,line,茉緒,《ば、バカあっ！{1}ジャックぐらい自分で……,,"FLAG: left in Japanese, review by hand"
-669,continued,茉緒,はうんっ！？,,"FLAG: left in Japanese, review by hand"
-670,continued,茉緒,い、{1}いやああっ……》,,"FLAG: left in Japanese, review by hand"
+668,line,茉緒,《ば、バカあっ！{1}ジャックぐらい自分で……,《B-Baka! {1}I could at least plug in the jack myse—,
+669,continued,茉緒,はうんっ！？,Hauun!?,
+670,continued,茉緒,い、{1}いやああっ……》,"N-No, {1}nooo...》",
 671,line,蒼,《我慢しろ。今は時間をかけていられないんだ》,《Bear with it. We don't have the time to go slowly.》,
-672,line,,茉緒が、奇妙に悶えている中、網膜投影された{進捗グラフ|プログレスバー}が伸びていく。,,"FLAG: left in Japanese, review by hand"
+672,line,,茉緒が、奇妙に悶えている中、網膜投影された{進捗グラフ|プログレスバー}が伸びていく。,"While Mao writhes oddly, the progress bar projected onto my retina keeps extending.",
 674,line,蒼,〔インストール完了、っと……。茉緒、聞こえるか？〕,"〔Installation complete... Mao, can you hear me?〕",
 675,line,茉緒,〔聞こえるわよぉ……。ううっ、さっきの事といい、絶対に責任を取って貰うんだから……〕,"〔I can hear you... Uuh, for this and for what happened just now, I'm definitely going to make you take responsibility...〕",
 676,line,,こりゃ、嫌われたかもしれないな。,Maybe she hates me now.,
@@ -679,16 +679,16 @@
 765,line,府嶽兵士,「准尉は汚らしい変態だからな。汚らしく性器を結合させ、雑菌だらけの母胎で培養された出生時のトラウマ持ちだ……」,"""That's because the warrant officer's a filthy pervert. He's traumatized by his birth, cultured in a germ-ridden womb after some filthy joining of genitals...""",
 766,line,,兵士達の会話に怨嗟がこもり、会話がおかしな方向に流れている。,"There's resentment in the soldiers' conversation, and it's drifting in a strange direction.",
 767,line,,これはまずいかもしれない……。と思った矢先に、兵士が茉緒に声をかけた。,This could be bad... No sooner had I thought that than one of the soldiers spoke to Mao.,
-768,line,府嶽兵士,「なあ、お前ら海神の連中は未だに交尾して、直に精子を着床させているんだろ？」,,"FLAG: left in Japanese, review by hand"
-769,line,茉緒,「交尾するって……！？なっ、何を言ってるのよっ……！？」,,"FLAG: left in Japanese, review by hand"
-770,line,府嶽兵士,「隠さなくていい。なあ、最後の思い出にそこの伍長と、交尾してもいいんだぜ？」,,"FLAG: left in Japanese, review by hand"
-771,line,茉緒,「ふ、,,"FLAG: left in Japanese, review by hand"
-772,continued,茉緒,ふざけないでっ！私がどうして蒼と……！ましてや、あんたらの前でなんてっ！」,,"FLAG: left in Japanese, review by hand"
-773,line,府嶽兵士,「でも、准尉が戻って来たらあんた、多分、犯されるぜ？」,,"FLAG: left in Japanese, review by hand"
+768,line,府嶽兵士,「なあ、お前ら海神の連中は未だに交尾して、直に精子を着床させているんだろ？」,"""Hey, you Watatsumi people still mate and implant the sperm directly, don't you?""",
+769,line,茉緒,「交尾するって……！？なっ、何を言ってるのよっ……！？」,"""'Mating'...!? W-What are you talking about...!?""",
+770,line,府嶽兵士,「隠さなくていい。なあ、最後の思い出にそこの伍長と、交尾してもいいんだぜ？」,"""No need to hide it. Hey, as a last memory, you can mate with that corporal over there, you know?""",
+771,line,茉緒,「ふ、,"""F-",
+772,continued,茉緒,ふざけないでっ！私がどうして蒼と……！ましてや、あんたらの前でなんてっ！」,"Don't be ridiculous! Why would I do it with Sou...! Especially in front of you all!""",
+773,line,府嶽兵士,「でも、准尉が戻って来たらあんた、多分、犯されるぜ？」,"""But when the warrant officer comes back, you'll probably be raped, you know?""",
 774,line,茉緒,「……っ……！」,"""......!""",
-775,line,府嶽兵士,「俺たちもあの准尉がいい思いをするのは我慢できねえ。ちょっとした意趣返しに、温情を与えてやろうってわけだ」,,"FLAG: left in Japanese, review by hand"
-776,line,府嶽兵士,「俺たちも原始的な性行為ってのが見てみたいんだ。なあ、あんたらは日常的にセックスをしてるんだろ？」,,"FLAG: left in Japanese, review by hand"
-777,line,茉緒,「していないわよ！{1}{2}私……そんな事なんて……」,,"FLAG: left in Japanese, review by hand"
+775,line,府嶽兵士,「俺たちもあの准尉がいい思いをするのは我慢できねえ。ちょっとした意趣返しに、温情を与えてやろうってわけだ」,"""We can't stand that warrant officer having a good time either. As a little payback, we're going to show you some kindness.""",
+776,line,府嶽兵士,「俺たちも原始的な性行為ってのが見てみたいんだ。なあ、あんたらは日常的にセックスをしてるんだろ？」,"""We want to see primitive sex for ourselves, too. Hey, you two have sex regularly, don't you?""",
+777,line,茉緒,「していないわよ！{1}{2}私……そんな事なんて……」,"""We don't! {1}{2}I... I've never done anything like that...""",
 778,line,,男達の目を輝かせているのは、性欲よりも好奇心だ。まるでガキがカブトムシの交尾を見たがるのと変わらない。,What makes the men's eyes shine is curiosity more than lust. They're no different from kids who want to watch beetles mate.,
 779,line,,今や先進諸州では胎外受精と{人工子宮|サロゲート}での出産が主流だと聞いている。,"I've heard that in the advanced states, in vitro fertilization and births from artificial wombs are now the mainstream.",
 780,line,,それどころか、原始的な性行為や自然出産を危険で野蛮な方法と見なす風潮すら存在する。,"What's more, there's even a trend to regard primitive sexual acts and natural childbirth as dangerous and barbaric methods.",
@@ -696,12 +696,12 @@
 782,line,,追い詰められた表情で、救いを求めるように俺を見る。,"With a cornered expression, she looks at me as if begging for help.",
 783,line,,俺が首を左右に振ると、それに気付いた兵士がナイフを抜いて近づいてきた。,"When I shake my head, a soldier noticed it, drew a knife and walked up to me.",
 784,line,府嶽兵士,「決心できないなら手伝いをしてやろう。この男は殺さない限りは、適当に痛めつけてもかまわないって言われているしな……」,"""If you can't make up your mind, I'll help you. They told us that we can rough this man up as we like as long as we don't kill him...""",
-785,line,茉緒,「まっ、待って！するっ……やればいいんでしょ……！」,,"FLAG: left in Japanese, review by hand"
+785,line,茉緒,「まっ、待って！するっ……やればいいんでしょ……！」,"""W-Wait! I'll do it... I just have to do it, right...!""",
 786,line,,茉緒が悲鳴を上げ、俺を庇って進み出る。,Mao lets out a scream and steps forward to shield me.,
 787,line,,兵士がナイフを納めると、茉緒はごくっと生唾を飲み、間近から俺を見つめてきた。,"When the soldier puts away his knife, Mao gulps and gazed at me from close up.",
 788,line,蒼,「茉緒、やめろ、どうせ仮想だ……。指を切られようが、目をえぐられようが、永久的な損傷にはならない……」,"""Mao, stop it, it's only virtual anyway... Even if they cut off my fingers or gouge out my eyes, it won't do any permanent damage...""",
 789,line,茉緒,「でも、痛みは本物なのよ！？あなただけにそんな思いはさせられないわよっ！」,"""But the pain is real, isn't it!? I can't let you be the only one to go through that!""",
-790,line,茉緒,「いいの……。あなたには何度も命を助けて貰っているし、あんな奴に初めてを奪われるぐらいなら……」,,"FLAG: left in Japanese, review by hand"
+790,line,茉緒,「いいの……。あなたには何度も命を助けて貰っているし、あんな奴に初めてを奪われるぐらいなら……」,"""It's okay... You've saved my life so many times, and rather than have my first taken by a man like that...""",
 791,line,茉緒,「ううん、あなたなら、きっと後悔しない……。無論、こんなのはあなただって嫌だと思うけど……」,"""No, if it's you, I'm sure I won't regret it... Of course, I know that you must hate this, too...""",
 792,line,,目を涙でいっぱいにしながら、俺の頬を両手で包む。,"With her eyes full of tears, she takes my cheeks in both hands.",
 793,line,,茉緒の指が震えていた。,Mao's fingers were trembling.,
@@ -726,10 +726,10 @@
 813,line,蒼,〔大丈夫……俺に任せてくれ……〕,〔It's all right... Leave it to me...〕,
 814,line,茉緒,〔あっ……………………うん……〕,〔Ah...... yeah...〕,
 815,line,,茉緒が小さく頷き、俺は限りなくゼロに近い距離を縮めた。,"Mao gives a small nod, and I closed the distance that was already next to nothing.",
-816,line,茉緒,「んっ……」,,"FLAG: left in Japanese, review by hand"
+816,line,茉緒,「んっ……」,"""Nn...""",
 817,line,,唇が触れる。,Our lips touch.,
 818,line,,今の状況で強いストレスを感じているせいだろうか。,Maybe it's because I'm under such strong stress in this situation.,
-819,line,,みずみずしく柔らかな感触はざらついて、ひび割れる寸前だった。,,"FLAG: left in Japanese, review by hand"
+819,line,,みずみずしく柔らかな感触はざらついて、ひび割れる寸前だった。,"Her lips were moist and soft, yet rough and on the verge of cracking.",
 820,line,茉緒,〔ごめんなさい……無理矢理こんなことさせて……〕,〔I'm sorry... for forcing you to do this...〕,
 821,line,蒼,〔前に言っただろ？俺は異性とのコミュニケーションを学ぶために入ったって。茉緒に初めてを奪ってもらえるのなら本望だ〕,"〔I told you before, didn't I? That I entered the academy to learn how to communicate with the opposite sex. If you're the one who takes my first, I couldn't ask for more.〕",
 822,line,茉緒,〔バカ……〕,〔Idiot...〕,
@@ -739,53 +739,53 @@
 826,line,蒼,〔今は俺だけを見てくれ。茉緒の初めてを嫌なものにしたくない〕,〔Just look at me now. I don't want your first time to be something unpleasant.〕,
 827,line,茉緒,〔うん……〕,〔Yeah...〕,
 828,line,,ただ唇を重ねるだけのキス。拙くてたどたどしいけど、相手を労る想いは伝わる。,"A kiss that is nothing but lips touching lips. It's clumsy and awkward, but the wish to be kind to the other comes across.",
-829,line,,今この瞬間だけは浸っていたいと、どちらからでもなく、より深く繋がろうとする。,,"FLAG: left in Japanese, review by hand"
-830,line,茉緒,「んぁ……んっ……」,,"FLAG: left in Japanese, review by hand"
-831,line,,固く閉じた唇が解かれて、ぴったりと重なった。,,"FLAG: left in Japanese, review by hand"
-832,line,,だが、俺は加減が分からなかったせいで、お互いの歯をぶつけてしまう。,,"FLAG: left in Japanese, review by hand"
+829,line,,今この瞬間だけは浸っていたいと、どちらからでもなく、より深く繋がろうとする。,"Wanting to linger in just this moment, neither of us leading, we try to connect more deeply.",
+830,line,茉緒,「んぁ……んっ……」,"""Nnh... nn...""",
+831,line,,固く閉じた唇が解かれて、ぴったりと重なった。,"Her tightly closed lips loosen, and press perfectly together.",
+832,line,,だが、俺は加減が分からなかったせいで、お互いの歯をぶつけてしまう。,"But because I didn't know how to moderate myself, our teeth knock together.",
 833,line,茉緒,〔本当に初めて、なんだ……〕,〔It really is your first time...〕,
 834,line,蒼,〔残念ながらな〕,"〔Unfortunately, yes.〕",
 835,line,茉緒,〔ううん、なんだか嬉しい……あなたのそういう顔、初めて見た気がするから……〕,"〔No, I'm kind of happy... I have the feeling that it's the first time I've seen you make a face like that...〕",
 836,line,蒼,〔茉緒のもな……〕,"〔I could say the same about you, Mao...〕",
 837,line,,周りにいる兵士の退屈そうな空気が伝わる。,I can sense that the soldiers around us are bored.,
-838,line,,俺はより深く繋がろうと、唇の先にある口内まで舌を進ませる。,,"FLAG: left in Japanese, review by hand"
-839,line,茉緒,「ちゅっ、ん、んっ……ぁ……！？」,,"FLAG: left in Japanese, review by hand"
-840,line,,茉緒はどうすればいいのか分からないのか、自分の舌を引っ込めたまま、目をぱちくりさせた。,,"FLAG: left in Japanese, review by hand"
-841,line,茉緒,「ふわっ、はっ……待っ……そう……んっ、んんっ……！」,,"FLAG: left in Japanese, review by hand"
-842,line,,口内は緊張で乾ききって、舌で触れるだけでも傷つけてしまいそうだった。,,"FLAG: left in Japanese, review by hand"
-843,line,,俺は粘膜を濡らすように撫でながら、茉緒が受け入れてくるまで待つ。,,"FLAG: left in Japanese, review by hand"
-844,line,茉緒,「そ、ぅ……ん、ダメ……んぁ……んっ、んふっ……」,,"FLAG: left in Japanese, review by hand"
-845,line,,茉緒の体から次第に力が抜けて、瞳がとろんとした色に変わる。,,"FLAG: left in Japanese, review by hand"
-846,line,茉緒,〔蒼、教えて……どうすればいいのか、私に……〕,,"FLAG: left in Japanese, review by hand"
-847,line,,俺が崩れ落ちないように抱き留めると、そのまま身を委ねてきた。,,"FLAG: left in Japanese, review by hand"
-848,line,茉緒,「ちゅっ、んんっ……これで……いいの……？」,,"FLAG: left in Japanese, review by hand"
-849,line,蒼,「ああ、このまま一緒に……」,,"FLAG: left in Japanese, review by hand"
-850,line,茉緒,「ん、わかっ……はふ、ちゅっ……」,,"FLAG: left in Japanese, review by hand"
-851,line,,茉緒の舌がこちらまで伸びて、同じように口内を慈しもうとしてきた。,,"FLAG: left in Japanese, review by hand"
-852,line,,最初はおずおずと、それでも一生懸命に真似てくる。,,"FLAG: left in Japanese, review by hand"
-853,line,茉緒,「はっ、んぁっ……ちゅっ……ぷぁ……ふっ……」,,"FLAG: left in Japanese, review by hand"
-854,line,,お互いが邪魔をするも、今度は蛇のように絡めていた。,,"FLAG: left in Japanese, review by hand"
-855,line,,ざらつきとヌメリが交互に伝わって、その度に甘い感覚が走る。,,"FLAG: left in Japanese, review by hand"
-856,line,茉緒,「んはっ、あぁぁぁ……ぁ……」,,"FLAG: left in Japanese, review by hand"
-857,line,,俺は唇に隙間を空けて、切れかけていた酸素を取り込む。,,"FLAG: left in Japanese, review by hand"
-858,line,茉緒,「ごめん……なさい……私……わたっ、ん、んんんっ……！」,,"FLAG: left in Japanese, review by hand"
-859,line,,唾液が舌先からつぅーっと糸を引いて、垂れるよりも早く舌を絡める。,,"FLAG: left in Japanese, review by hand"
-860,line,蒼,「言わなくても分かってる」,,"FLAG: left in Japanese, review by hand"
-861,line,茉緒,「そうっ……ん、ちゅっ……そうっ……んっ、あ、ダメ……ん、んんんっ……」,,"FLAG: left in Japanese, review by hand"
+838,line,,俺はより深く繋がろうと、唇の先にある口内まで舌を進ませる。,"To connect more deeply, I push my tongue further, into the mouth just past her lips.",
+839,line,茉緒,「ちゅっ、ん、んっ……ぁ……！？」,"""Chu, nn, nn... ah...!?""",
+840,line,,茉緒はどうすればいいのか分からないのか、自分の舌を引っ込めたまま、目をぱちくりさせた。,"Maybe not knowing what to do, Mao keeps her own tongue pulled back and blinks in surprise.",
+841,line,茉緒,「ふわっ、はっ……待っ……そう……んっ、んんっ……！」,"""Fwa, hah... Wait... like that... nn, nnn...!""",
+842,line,,口内は緊張で乾ききって、舌で触れるだけでも傷つけてしまいそうだった。,"Her mouth is completely dry from tension, and even touching it with my tongue felt like it might hurt her.",
+843,line,,俺は粘膜を濡らすように撫でながら、茉緒が受け入れてくるまで待つ。,"I stroke to moisten her mucous membrane, waiting for Mao to accept me.",
+844,line,茉緒,「そ、ぅ……ん、ダメ……んぁ……んっ、んふっ……」,"""L-Like that... nn, don't... nnh... nn, nfu...""",
+845,line,,茉緒の体から次第に力が抜けて、瞳がとろんとした色に変わる。,"Strength gradually drains from Mao's body, and her eyes take on a dreamy, melting look.",
+846,line,茉緒,〔蒼、教えて……どうすればいいのか、私に……〕,"〔Sou, teach me... how I should do this...〕",
+847,line,,俺が崩れ落ちないように抱き留めると、そのまま身を委ねてきた。,"When I hold her so she won't collapse, she entrusts herself to me.",
+848,line,茉緒,「ちゅっ、んんっ……これで……いいの……？」,"""Chu, nnn... Is this... okay...?""",
+849,line,蒼,「ああ、このまま一緒に……」,"""Yeah, just like this, together...""",
+850,line,茉緒,「ん、わかっ……はふ、ちゅっ……」,"""Mm, I got it... hafu, chu...""",
+851,line,,茉緒の舌がこちらまで伸びて、同じように口内を慈しもうとしてきた。,"Mao's tongue reaches out to mine, trying to caress the inside of my mouth in the same way.",
+852,line,,最初はおずおずと、それでも一生懸命に真似てくる。,"At first timidly, but she still imitates me with all her might.",
+853,line,茉緒,「はっ、んぁっ……ちゅっ……ぷぁ……ふっ……」,"""Ha, nnh... chu... pwa... fu...""",
+854,line,,お互いが邪魔をするも、今度は蛇のように絡めていた。,"Though we get in each other's way, this time our tongues intertwine like snakes.",
+855,line,,ざらつきとヌメリが交互に伝わって、その度に甘い感覚が走る。,"The rough and slimy sensations alternate, and each time a sweet feeling runs through me.",
+856,line,茉緒,「んはっ、あぁぁぁ……ぁ……」,"""Nha, aaaaa... ah...""",
+857,line,,俺は唇に隙間を空けて、切れかけていた酸素を取り込む。,I open a small gap between our lips and take in the oxygen I was about to run out of.,
+858,line,茉緒,「ごめん……なさい……私……わたっ、ん、んんんっ……！」,"""I'm... sorry... I... I j-just, nn, nnnn...!""",
+859,line,,唾液が舌先からつぅーっと糸を引いて、垂れるよりも早く舌を絡める。,"Saliva stretches in a thin thread from the tip of her tongue, and before it can drip, our tongues entwine again.",
+860,line,蒼,「言わなくても分かってる」,"""I know without you saying it.""",
+861,line,茉緒,「そうっ……ん、ちゅっ……そうっ……んっ、あ、ダメ……ん、んんんっ……」,"""Yes... nn, chu... yes... nn, ah, no... nn, nnnn...""",
 862,line,,茉緒は俺を傷つけまいと要求に従い、初めての口付けを許している。,"Mao is obeying their demand so that they won't hurt me, and is letting me have her first kiss.",
 863,line,,ただの責任感であって、それ以外の何でもない。,It's nothing but a sense of responsibility and nothing more.,
 864,line,,だけど、この胸に沸き上がる感情は何だろうか。,But what is this emotion that wells up in my chest?,
-865,line,蒼,〔悪い……今はもう止められそうにない……〕,,"FLAG: left in Japanese, review by hand"
-866,line,茉緒,〔ううん、大丈夫……今はこうしなきゃいけないだけ……きっとそうだから……〕,,"FLAG: left in Japanese, review by hand"
-867,line,,{秘話|チャント}の声ですら熱に浮かされている。,,"FLAG: left in Japanese, review by hand"
-868,line,,いつまでもこうしていたい。俺たちはいつしか人目を忘れて没頭していた。,,"FLAG: left in Japanese, review by hand"
-869,line,茉緒,「ぷあぁっ……はっ、はぁ……あっ、ぁ……」,,"FLAG: left in Japanese, review by hand"
-870,line,,俺たちは潤んだ瞳で見つめ合い、責任感以外の何かで再び口付けしようとする。,,"FLAG: left in Japanese, review by hand"
-871,line,,この胸の高まりが極限状態によるものではないとかすかに感じながら……。,,"FLAG: left in Japanese, review by hand"
+865,line,蒼,〔悪い……今はもう止められそうにない……〕,〔Sorry... I don't think I can stop now...〕,
+866,line,茉緒,〔ううん、大丈夫……今はこうしなきゃいけないだけ……きっとそうだから……〕,"〔No, it's okay... We just have to do this now... I'm sure that's all it is...〕",
+867,line,,{秘話|チャント}の声ですら熱に浮かされている。,Even our chant voices are feverish.,
+868,line,,いつまでもこうしていたい。俺たちはいつしか人目を忘れて没頭していた。,"I want to stay like this forever. Before we knew it, we had forgotten the eyes on us and were absorbed in each other.",
+869,line,茉緒,「ぷあぁっ……はっ、はぁ……あっ、ぁ……」,"""Pwaah... hah, haa... ah, ah...""",
+870,line,,俺たちは潤んだ瞳で見つめ合い、責任感以外の何かで再び口付けしようとする。,"We gaze at each other with moist eyes and try to kiss again, driven by something other than a sense of responsibility.",
+871,line,,この胸の高まりが極限状態によるものではないとかすかに感じながら……。,Faintly feeling that this tightness in my chest isn't just from the extreme situation...,
 874,line,,突然、天井の一角が抜け落ちて、黒い影が室内に飛び込んでくる。,"Suddenly, a corner of the ceiling caves in, and a black shadow leaps into the room.",
 876,line,,月詠だった。兵士達が反応する間もなく、手にした刀が一閃した。,"It was Tsukuyomi. Before the soldiers have time to react, the sword in her hand flashed.",
 877,line,府嶽兵士,「……あっ？,"""...Huh?",
-878,continued,府嶽兵士,"　ああああぁあっ……！？」","Aaaaaagh...!?""",
+878,continued,府嶽兵士,　ああああぁあっ……！？」,"Aaaaaagh...!?""",
 880,line,,兵士の腕が切り飛ばされ、一拍遅れて室内に悲鳴が響く。,"The soldier's arm is cut off and sent flying, and a moment later, a scream rings out in the room.",
 881,line,,血をまき散らしながら、床の上をのたうち回っている。,"He's writhing on the floor, spraying blood everywhere.",
 882,line,,直後、もうさらに一人が斬り倒されていた。,"Right after that, yet another one had been cut down.",
@@ -795,7 +795,7 @@
 887,line,,俺は手中に銃を実体化させ、残る一人に背後から狙いをつける。,I materialize a gun in my hand and take aim at the last one from behind.,
 890,line,,室内に静寂が訪れた。,Silence fell over the room.,
 891,line,月詠,「お二人とも大丈夫ですか？」,"""Are you both all right?""",
-892,line,茉緒,「ええ、ありがとう……。蒼のおかげで貞操はなんとか無事よ」,,"FLAG: left in Japanese, review by hand"
+892,line,茉緒,「ええ、ありがとう……。蒼のおかげで貞操はなんとか無事よ」,"""Yes, thank you... Thanks to Sou, my chastity is somehow intact.""",
 893,line,蒼,「おかげで助かった……。が、どうして俺たちの居場所がわかったんだ？」,"""You saved us... But how did you know where we were?""",
 894,line,妖精,「えへへ、勿論、私が連れてきたんですよ。やってみれば、なんでもできるものなんですね……？」,"""Ehehe, I brought her here, of course. You can do anything if you just try, can't you...?""",
 895,line,,妖精は折れ曲がった針金を片手に微笑んでいた。,"The Fairy was smiling, with a bent piece of wire in one hand.",

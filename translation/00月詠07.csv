@@ -115,7 +115,7 @@
 136,line,ユーリ,「だったら、一緒に戦ってやりなよ。適当に戦って、親父さんや姫さんに恩を売っておくのも悪くない選択かもね」,"""Then go ahead and fight alongside them. Fighting a little and having your dad and the princess owe you one might not be a bad choice, either.""",
 137,line,ユーリ,「心配しなくても、兄貴をこんな僻地で死なせやしない。だから、平凡な家庭を築く夢は捨てるんじゃないよ」,"""Don't worry, I won't let you die in a backwater like this, aniki. So don't you throw away your dream of having an ordinary family.""",
 138,line,蒼,「ユーリこそどうしてそこまで俺に付き合ってくれるんだ？俺はお前に何もお返しなんかできないのに……」,"""And why do you go this far for me, Yuri? I can't give you anything in return...""",
-139,line,ユーリ,「あたしゃ好き勝手に生きているだけだから気にしないで。こうして恩義を売って、兄貴の童貞を頂くのが目的だから」,,"FLAG: left in Japanese, review by hand"
+139,line,ユーリ,「あたしゃ好き勝手に生きているだけだから気にしないで。こうして恩義を売って、兄貴の童貞を頂くのが目的だから」,"""I'm just living however I please, so don't worry about it. My goal is to do you this favor and take your virginity in return, aniki.""",
 140,line,ユーリ,「だから、気にしなくていいんだよ？あたしゃどうせ長生きできないし、正直、あたしもあいつらに思い入れができちゃったみたいだしね」,"""So you don't have to worry about it, okay? I won't live long anyway, and honestly, it looks like I've grown attached to them, too.""",
 141,line,,ユーリが笑ってみせるが、その愛らしさが俺には悲しく感じられた。,"Yuri puts on a smile, but to me, its loveliness felt sad.",
 142,line,ユーリ,「ま、あたしはともかく、もう一人の同居人のことはもう少し気にした方がいいかもね」,"""Well, never mind me, but maybe you should pay a bit more attention to the other person who's living with us.""",
@@ -273,11 +273,11 @@
 308,line,ユーリ,「しかし、お兄ちゃんも月詠ちゃんも吹っ切れたみたいだね。顔付きが前より、なんかすっきりしているよぉ？」,"""But it looks like you've both put something behind you, onii-chan and Tsukuyomi-chan. Your faces look kinda fresher than before, you know?""",
 309,line,蒼,「まあな。吹っ切れたと言うか、腹をくくったと言うべきか……」,"""I guess. You could say we've put it behind us, or that we've resigned ourselves to it...""",
 310,line,ユーリ,「うんうん、愛の力って偉大なんだねぇ……。,"""Yeah, yeah, the power of love is great, isn't it...",
-311,continued,ユーリ,月詠ちゃんにお兄ちゃんの童貞を譲ってあげた甲斐があったよ」,,"FLAG: left in Japanese, review by hand"
+311,continued,ユーリ,月詠ちゃんにお兄ちゃんの童貞を譲ってあげた甲斐があったよ」,"It was worth giving Tsukuyomi-chan your virginity, onii-chan.""",
 312,line,学園生,「えっ？　ええええ～～～っ！？」,"""Huh? Whaaaaat~~!?""",
 313,line,,ユーリの言葉に反応して、周りから驚きの声が響き渡る。,"In response to Yuri's words, cries of surprise ring out all around.",
 314,line,茉緒,「まさか、ついに居候させている立場を利用して、月詠によからぬ真似をしたんじゃないでしょうね！？」,"""Don't tell me you finally took advantage of the fact that she's living in your house and did something indecent to Tsukuyomi!?""",
-315,line,博巳,「まさか、蒼くんも童貞だったの……？」,,"FLAG: left in Japanese, review by hand"
+315,line,博巳,「まさか、蒼くんも童貞だったの……？」,"""No way, Sou-kun was a virgin, too...?""",
 316,line,蒼,「こらっ！　ユーリの言葉を真に受けるなっ！月詠からも何か言ってくれ！」,"""Hey! Don't take what Yuri says seriously! Tsukuyomi, you say something, too!""",
 317,line,月詠,「え？　ええっ？　あ、あの……！た、確かに抱きしめて頂きましたが……！け、決して、蒼様は立場を悪用などは……！」,"""Huh? Whaat? U-Um...! I-It is true that he held me in his arms, but...! Sou-sama would n-never abuse his position or...!""",
 318,line,,……だめだ。先ほどの凛々しさを忘れて動揺しまくっている。,...It's no use. She has forgotten the dignity of a moment ago and is completely flustered.,
@@ -289,7 +289,7 @@
 324,line,蒼,「うわ、なんでお前が食いつく？」,"""Whoa, why are you so eager about it?""",
 325,line,茉緒,「月詠、したの？」,"""Did you do it, Tsukuyomi?""",
 326,line,月詠,「い、いえ……。残念ながら、そこまでは……。{1}って、いえ、決して望んでなどおりませんがっ！」,"""N-No... Unfortunately, it did not go that far... {1}I mean, no, it is not as if I had wished for it at all!""",
-327,line,ユーリ,「兄貴、馬鹿なの、不能なの、立たなかったの！？なんで、わざわざ時間を作ってやったのに、処女膜をぶち抜いて孕ませてこなかったんだよっ！」,,"FLAG: left in Japanese, review by hand"
+327,line,ユーリ,「兄貴、馬鹿なの、不能なの、立たなかったの！？なんで、わざわざ時間を作ってやったのに、処女膜をぶち抜いて孕ませてこなかったんだよっ！」,"""Aniki, are you stupid, impotent, or did it not get hard!? Why didn't you break her hymen and knock her up when I went out of my way to give you the time!?""",
 328,line,奈々夏,「ちょっ……！？」,"""Wh-!?""",
 329,line,蒼,「お、おい……お前、素が出てるぞっ！」,"""H-Hey... You're falling out of character!""",
 330,line,ヴィルヘルム,《お前ら、そこらへんにしておけ……。お前らの初陣を、海神のお偉いさん一同が作戦室から見守っているのだぞ？》,"《That's enough, all of you... You do know that Watatsumi's assembled bigwigs are watching over your first battle from the operations room?》",
@@ -344,7 +344,7 @@
 384,line,下級生,「は～～い」,"""Okaaay~~""",
 385,line,,女の子たちが笑いながら去って行く。,"The girls leave, laughing.",
 386,line,,ホッと吐息を漏らしていると、今度はユーリが突っ込んできた。,"Just as I was letting out a sigh of relief, Yuri was the next to have a go at me.",
-387,line,ユーリ,「お兄ちゃぁん、人気者でよかったねぇ？ねえねえ、いっそロリコンに目覚めてみる？」,,"FLAG: left in Japanese, review by hand"
+387,line,ユーリ,「お兄ちゃぁん、人気者でよかったねぇ？ねえねえ、いっそロリコンに目覚めてみる？」,"""Onii-chaaan, it's great being popular, isn't it? Hey, hey, why not just awaken to being a lolicon?""",
 388,line,蒼,「残念ながら、お前を含めてそっち方面に興味はない。,"""Unfortunately, I have no interest in that sort of thing, and that includes you.",
 389,continued,蒼,……と言うか、そう言うお前もずいぶんと慕われているみたいじゃないか」,"...Anyway, it looks like you're pretty popular with them yourself.""",
 390,line,,ユーリの胸には四つの花弁がつきだした奇妙な花が付いていた。,On Yuri's chest was a curious flower with four petals sticking out.,

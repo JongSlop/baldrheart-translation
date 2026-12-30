@@ -76,13 +76,13 @@
 89,line,,その事は、姫と同様に何も覚えていない。機密に関わる存在なのか、彼女の情報すら入手できない。,"Just like with the princess, I don't remember anything about her. Maybe because she has to do with secrets, I can't even get any information about her.",
 90,line,,それでも、俺には何か因縁があって戦ったのは覚えている。,"Still, I do remember that some kind of fate bound me to her and that I fought her.",
 91,line,,俺はあいつを倒し、代償に何かを奪われたのだ。,"I defeated her, and in return, something was taken from me.",
-93,line,みさき,「蒼は私と愛し合っちゃったんだよ？だから、消えちゃう前に、あなたの一番大切なものも貰っていくね……？」,,"FLAG: left in Japanese, review by hand"
+93,line,みさき,「蒼は私と愛し合っちゃったんだよ？だから、消えちゃう前に、あなたの一番大切なものも貰っていくね……？」,"You went and made love with me, Sou, didn't you? So before I vanish, I'll take the thing you hold most dear, too, okay...?",
 94,line,,それは呪いのようなものかもしれない。だとすれば、ここに座していても失ったものは取り戻せない。,"It might be something like a curse. If so, I can't get back what I've lost by sitting here.",
 95,line,,俺は前に進みたかった。海神を離れ、真の意味での自分探しの旅に出たかったのだ。,I wanted to move forward. I wanted to leave Watatsumi and go on a journey to find myself in the true sense of the word.,
 97,line,,離脱した後、俺は二人にしばしの別れを告げる。,"After I've logged out, I say goodbye to the two of them for a while.",
 98,line,,すでに旅支度は調えてあった。あとはＧ４Ｃに気付かれる前に、船に乗り込むだけだった。,I'd already prepared for the journey. All that was left was to board the ship before G4C notices it.,
 99,line,月詠,「蒼様、やはり、私もお供させてもらえませんか？」,"""Sou-sama, may I really not come with you?""",
-100,line,ユーリ,「やっと相棒から義理の妹に昇格したのに置いていくなんて酷いよ。{1}{2}これからは溜まった性欲をどう処理するのさ？」,,"FLAG: left in Japanese, review by hand"
+100,line,ユーリ,「やっと相棒から義理の妹に昇格したのに置いていくなんて酷いよ。{1}{2}これからは溜まった性欲をどう処理するのさ？」,"I finally got promoted from partner to sister-in-law, and you're leaving me behind? That's cruel.{1}{2} How are you going to handle your pent-up libido from now on?",
 101,line,蒼,「お前に処理してもらった覚えは無い。記憶が欠けていても、それは無いと断言できる」,"""I don't remember ever having you take care of that. Even if my memories are missing, I can say for certain that that never happened.""",
 102,line,トリックスター,《黙って行かせてやれ。お前等全員、統合の監視対象だって忘れるな。三人で動けば脱出に気付かれる可能性が高くなる》,"《Shut up and let him go. Don't forget that all of ya are being watched by the Union. If the three of ya move together, they're more likely to notice the escape.》",
 103,line,トリックスター,《伍長、そろそろ時間だ。今晩、出発する船に偽名で船室を取ってある》,"《Corporal, it's about time. I've booked ya a cabin under a false name on the ship that's leavin' tonight.》",
@@ -105,11 +105,11 @@
 121,line,,月詠が笑顔で断言してくれて、おかげで心の迷いが少しだけ軽くなる。,"Tsukuyomi asserts this with a smile, and thanks to that, the doubt in my heart becomes just a little lighter.",
 122,line,蒼,「ありがとうよ。だったら、いずれ、手がかりも見つかりそうだ」,"""Thank you. If so, it looks like I'll find a clue before long, too.""",
 123,line,月詠,「困った事があれば、いつでも呼んで下さい。世界中のどこに居ても必ず駆けつけますから」,"""If you are ever in trouble, please call me anytime. Wherever in the world you are, I will come running without fail.""",
-124,line,ユーリ,「そうそう、抜きたくなったら言ってよね？{1}{2}そうだ！　出発の門出を祝って、これから三人でホテルに行って子種を……！」,,"FLAG: left in Japanese, review by hand"
+124,line,ユーリ,「そうそう、抜きたくなったら言ってよね？{1}{2}そうだ！　出発の門出を祝って、これから三人でホテルに行って子種を……！」,"Right, right, tell me when you want to let it out, okay?{1}{2} Oh! To celebrate your departure, let's all three go to a hotel and make a baby...!",
 126,line,カンナ,「時間が無いと言っている。このビッチ」,"""I'm telling you that there's no time. You bitch.""",
-127,line,ユーリ,「てめえ、何をしれっと、巣穴から這い出しているんだよ！{1}{2}それともカンナも４Ｐに混じりてえのかよ！？」,,"FLAG: left in Japanese, review by hand"
-128,line,カンナ,「やあん。,,"FLAG: left in Japanese, review by hand"
-129,continued,カンナ,混じりたいのは否定しないけど……」,,"FLAG: left in Japanese, review by hand"
+127,line,ユーリ,「てめえ、何をしれっと、巣穴から這い出しているんだよ！{1}{2}それともカンナも４Ｐに混じりてえのかよ！？」,"You, what are you doing crawling out of your hole so casually!{1}{2} Or do you want to join the foursome too, Kanna!?",
+128,line,カンナ,「やあん。,Yaahn.,
+129,continued,カンナ,混じりたいのは否定しないけど……」,"I won't deny that I want to join, but...",
 130,line,,カンナとユーリが空気も読まずにじゃれている。きっと、湿っぽい顔を見せたくはないのだろう。,Kanna and Yuri are fooling around without reading the mood. They surely don't want to show me tearful faces.,
 131,line,,だから、俺もあえて明るく微笑んで別れを告げる。,"So I, too, deliberately smile brightly and say goodbye.",
 132,continued,,三人に見送られて、俺は街路を歩き始めた。,"With the three of them seeing me off, I began to walk down the street.",
